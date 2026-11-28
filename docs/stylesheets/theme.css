@@ -924,32 +924,6 @@ body {
   padding: 3.5rem 1.2rem 3.8rem;
 }
 
-.vb-kicker {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
-  margin: 0 0 1.3rem;
-  padding: 0.3rem 0.8rem 0.3rem 0.6rem;
-  border-radius: 999px;
-  font-family: var(--md-code-font-family);
-  font-size: 0.62rem;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: #bfe6ff;
-  background: rgba(61, 178, 255, 0.08);
-  box-shadow: inset 0 0 0 1px rgba(61, 178, 255, 0.28);
-}
-
-.vb-led {
-  width: 0.45rem;
-  height: 0.45rem;
-  border-radius: 50%;
-  background: var(--vb-radar);
-  box-shadow: 0 0 0 3px rgba(75, 227, 160, 0.2), 0 0 10px rgba(75, 227, 160, 0.9);
-  animation: vb-pulso 2s ease-in-out infinite;
-}
-
 .vb-home .vb-hero__titulo {
   font-size: clamp(2.1rem, 4.4vw, 3.4rem);
   line-height: 1.02;
@@ -1197,16 +1171,9 @@ body {
   }
 }
 
-@keyframes vb-pulso {
-  50% {
-    opacity: 0.45;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
   .vb-radar__varredura,
-  .vb-alvo,
-  .vb-led {
+  .vb-alvo {
     animation: none;
   }
 
