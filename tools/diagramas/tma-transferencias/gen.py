@@ -31,8 +31,16 @@ INK, MUTED = "#1e293b", "#64748b"
 PALETA = ["#2563eb", "#16a34a", "#c2410c", "#9333ea", "#0891b2"]
 # a mesma cor para o mesmo órgão nos dois mapas
 COR_ORGAO = {"ACC Curitiba": "#2563eb", "ACC Brasília": "#16a34a", "APP Rio": "#c2410c"}
-AERODROMOS = {"SBGR": (-46.4731, -23.4356), "SBSP": (-46.6564, -23.6261),
-              "SBKP": (-47.1345, -23.0074), "SBSJ": (-45.8615, -23.2292)}
+# Por TMA (escolhida pelo nome da página): nome e aeródromos de referência
+TMAS = {
+    "SBXP": {"nome": "TMA São Paulo",
+             "aerodromos": {"SBGR": (-46.4731, -23.4356), "SBSP": (-46.6564, -23.6261),
+                            "SBKP": (-47.1345, -23.0074), "SBSJ": (-45.8615, -23.2292)}},
+    "SBWH": {"nome": "TMA Belo Horizonte",
+             "aerodromos": {"SBCF": (-43.9719, -19.6244), "SBBH": (-43.9506, -19.8512)}},
+}
+TMA_ID = re.search(r"(SB[A-Z]{2})\.\w+\.md$", PAGE).group(1)
+AERODROMOS = TMAS[TMA_ID]["aerodromos"]
 FONT = 'font-family="Ubuntu Sans, Ubuntu, Segoe UI, Roboto, Arial, sans-serif"'
 
 
@@ -94,7 +102,8 @@ def main():
     tma = next(v for v in volumes if v["tipo"] == "tma" and v["nome"].endswith("1"))["contorno"]
     fixos = ler_fixos(SCT)
     linhas = ler_tabela(texto, "### Diretos nas saídas" if SAIDAS else "### Pontos e níveis de transferência")
-    destinos = {d.strip() for *_, dest, _ in linhas for d in dest.split(",")}
+    # "SBCF 16" (destino com a pista) conta como SBCF
+    destinos = {d.split()[0] for *_, dest, _ in linhas for d in dest.split(",")}
     seguintes = proximos(ESE, destinos, "SID:", True) if SAIDAS else proximos(ESE, destinos)
 
     orgaos = []
@@ -134,6 +143,7 @@ def main():
         out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="{INK}"/>')
         out.append(f'<text x="{x + 7:.1f}" y="{y + 4:.1f}" font-size="12" font-weight="700" fill="{MUTED}">{icao}</text>')
 
+    rotulos = []  # caixas já ocupadas
     for fx, info in por_fixo.items():
         x, y = pr(fixos[fx])
         k = [o for o, _ in orgaos].index(info["orgao"])
@@ -159,10 +169,19 @@ def main():
         # rótulo do lado de fora da TMA (oposto ao centro), independente da seta
         dc = math.hypot(cx - x, cy - y)
         rx, ry = (cx - x) / dc, (cy - y) / dc
-        lx, ly = x - rx * 16, y - ry * 16
         anchor = "end" if rx > 0.35 else "start" if rx < -0.35 else "middle"
         n = len(info["linhas"])
-        topo = ly - (n * 17 + 20) if ry > 0.35 else ly + 18 if ry < -0.35 else ly - (n * 17) / 2 - 4
+        largura = max([len(fx) * 11] + [len(d) * 7.5 + len(nv) * 8.5 + 6 for d, nv in info["linhas"]])
+        altura = n * 17 + 20
+        # afasta o rótulo para fora enquanto ele colide com outro já colocado
+        for passo in range(40):
+            lx, ly = x - rx * (16 + 14 * passo), y - ry * (16 + 14 * passo)
+            topo = ly - (n * 17 + 20) if ry > 0.35 else ly + 18 if ry < -0.35 else ly - (n * 17) / 2 - 4
+            esq = lx - largura if anchor == "end" else lx if anchor == "start" else lx - largura / 2
+            caixa = (esq, esq + largura, topo, topo + altura)
+            if not any(caixa[0] < c[1] and c[0] < caixa[1] and caixa[2] < c[3] and c[2] < caixa[3] for c in rotulos):
+                break
+        rotulos.append(caixa)
         out.append(f'<text x="{lx:.1f}" y="{topo + 14:.1f}" text-anchor="{anchor}" font-size="17" font-weight="800" fill="{c}" '
                    f'paint-order="stroke" stroke="#f8fafc" stroke-width="4">{fx}</text>')
         for j, (dest, nivel) in enumerate(info["linhas"]):
@@ -176,8 +195,9 @@ def main():
         out.append(f'<path d="M{W - 300},{ly - 5} h28" stroke="{cor[o]}" stroke-width="5"/>')
         rot = f"{o} ({c})" if c else o
         out.append(f'<text x="{W - 264}" y="{ly}" font-size="13" font-weight="700" fill="{INK}">{rot}</text>')
-    titulo = ("TMA São Paulo: fixos de direto das saídas" if SAIDAS
-              else "TMA São Paulo: pontos e níveis de transferência das chegadas")
+    nome_tma = TMAS[TMA_ID]["nome"]
+    titulo = (f"{nome_tma}: fixos de direto das saídas" if SAIDAS
+              else f"{nome_tma}: pontos e níveis de transferência das chegadas")
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" '
            f'aria-label="{titulo}" {FONT}>\n<title>{titulo}</title>\n' + "\n".join(out) + "\n</svg>\n")
     open(OUT, "w", encoding="utf-8").write(svg)

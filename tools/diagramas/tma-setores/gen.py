@@ -46,6 +46,14 @@ TMAS = {
         "final": lambda s: s["rot"] in ("RJ", "GL"),
         "cobertura": {"SBWJ_N_APP": ["SBWJ_GL_APP"], "SBWJ_S_APP": ["SBWJ_RJ_APP"]},
     },
+    # Setores do pacote (iguais aos da AIP: T1–T4 = 01–04, FCF = 05+06, FBH = 07+08)
+    "SBWH": {
+        "nome": "TMA Belo Horizonte",
+        "aerodromos": {"SBCF": (-43.9719, -19.6244), "SBBH": (-43.9506, -19.8512), "SBLS": (-43.8964, -19.6616)},
+        "cores": {"N": "#f472b6", "S": "#60a5fa", "APP": "#38bdf8"},
+        "final": lambda s: s["rot"].startswith("F"),
+        "cobertura": {},
+    },
 }
 AERODROMOS = {}
 INK, MUTED, BG = "#1e293b", "#64748b", "#f8fafc"
@@ -197,7 +205,9 @@ def mapa_setor(alvo, setores, tma, proj, caminho, W):
                f'paint-order="stroke" stroke="#fff" stroke-width="5">{alvo["rot"]}</text>')
     out.append(f'<text x="{x:.1f}" y="{y + 22:.1f}" text-anchor="middle" font-size="14" font-weight="700" fill="{INK}" '
                f'paint-order="stroke" stroke="#fff" stroke-width="4">{nivel(alvo["min"])} – {nivel(alvo["max"])}</text>')
-    usados = [(x, y)]  # posições já ocupadas por rótulos
+    # caixas (x0, x1, y0, y1) já ocupadas por rótulos: começa pelo nome do setor e os limites
+    meia = max(16 * len(alvo["rot"]), 8 * len(f'{nivel(alvo["min"])} – {nivel(alvo["max"])}')) / 2
+    usados = [(x - meia, x + meia, y - 22, y + 27)]
     for f, poli, pts in sorted(tomadas, key=lambda t: sum(p[1] for p in t[2]) / len(t[2])):
         hx = sum(p[0] for p in pts) / len(pts)
         hy = sum(p[1] for p in pts) / len(pts)
@@ -208,9 +218,15 @@ def mapa_setor(alvo, setores, tma, proj, caminho, W):
         if lx + largura_txt > W - 8:  # não cabe à direita: vai para a esquerda
             lx, anchor = min(p[0] for p in pts) - 30, "end"
         ly = hy + 4
-        while any(abs(ly - uy) < 18 and abs(lx - ux) < largura_txt for ux, uy in usados):
+        def caixa(ly):
+            x0 = lx if anchor == "start" else lx - largura_txt
+            return (x0, x0 + largura_txt, ly - 13, ly + 5)
+
+        def colide(c):
+            return any(c[0] < u[1] and u[0] < c[1] and c[2] < u[3] and u[2] < c[3] for u in usados)
+        while colide(caixa(ly)):
             ly += 18
-        usados.append((lx, ly))
+        usados.append(caixa(ly))
         fim = lx - 4 if anchor == "start" else lx + 4
         out.append(f'<path d="M{hx:.1f},{hy:.1f} L{fim:.1f},{ly - 4:.1f}" stroke="{INK}" stroke-width="1.2"/>')
         out.append(f'<circle cx="{hx:.1f}" cy="{hy:.1f}" r="2.5" fill="{INK}"/>')

@@ -28,23 +28,47 @@ ESE, SCT = sys.argv[1], sys.argv[2]
 PAGE = sys.argv[3] if len(sys.argv) > 3 else "docs/MOP/terminais/sbcw-curitiba/SBXP.pt.md"
 OUT = sys.argv[4] if len(sys.argv) > 4 else "docs/MOP/terminais/sbcw-curitiba/img"
 
-ELEV = {"SBGR": 2461, "SBSP": 2634, "SBKP": 2170}
-# STAR com arco de point merge: fora do mapa, que mostra a operação do dia a dia
-ARCO = {"MOLLE1A", "MOLLE1B", "VUNOX1A", "VUNOX1C"}
-CONFIGS = {
-    "sudeste": {"titulo": "SBGR 10 · SBSP 17 · SBKP 15",
-                "pouso": {"SBGR": "10R", "SBSP": "17R", "SBKP": "15"},
-                "decolagem": {"SBGR": "10L", "SBSP": "17R", "SBKP": "15"}},
-    "noroeste": {"titulo": "SBGR 28 · SBSP 35 · SBKP 33",
-                 "pouso": {"SBGR": "28L", "SBSP": "35L", "SBKP": "33"},
-                 "decolagem": {"SBGR": "28R", "SBSP": "35L", "SBKP": "33"}},
+# Por TMA (escolhida pelo nome da página): elevações, configurações de pista, cores,
+# STAR com arco de point merge (fora do mapa, que mostra a operação do dia a dia),
+# topo da TMA e prefixo dos arquivos.
+TMAS = {
+    "SBXP": {
+        "nome": "TMA São Paulo",
+        "elev": {"SBGR": 2461, "SBSP": 2634, "SBKP": 2170},
+        "arco": {"MOLLE1A", "MOLLE1B", "VUNOX1A", "VUNOX1C"},
+        "topo": 24500,
+        "cor": {"SBGR": "#2563eb", "SBSP": "#0d9488", "SBKP": "#9333ea"},
+        "configs": {
+            "sudeste": {"titulo": "SBGR 10 · SBSP 17 · SBKP 15",
+                        "pouso": {"SBGR": "10R", "SBSP": "17R", "SBKP": "15"},
+                        "decolagem": {"SBGR": "10L", "SBSP": "17R", "SBKP": "15"}},
+            "noroeste": {"titulo": "SBGR 28 · SBSP 35 · SBKP 33",
+                         "pouso": {"SBGR": "28L", "SBSP": "35L", "SBKP": "33"},
+                         "decolagem": {"SBGR": "28R", "SBSP": "35L", "SBKP": "33"}},
+        },
+    },
+    "SBWH": {
+        "nome": "TMA Belo Horizonte",
+        "elev": {"SBCF": 2721, "SBBH": 2589},
+        "arco": set(),
+        "topo": 19500,
+        "cor": {"SBCF": "#2563eb", "SBBH": "#0d9488"},
+        "configs": {
+            "16-13": {"titulo": "SBCF 16 · SBBH 13",
+                      "pouso": {"SBCF": "16", "SBBH": "13"}, "decolagem": {"SBCF": "16", "SBBH": "13"}},
+            "34-31": {"titulo": "SBCF 34 · SBBH 31",
+                      "pouso": {"SBCF": "34", "SBBH": "31"}, "decolagem": {"SBCF": "34", "SBBH": "31"}},
+        },
+    },
 }
-COR = {"SBGR": "#2563eb", "SBSP": "#0d9488", "SBKP": "#9333ea"}
+TMA_ID = re.search(r"(SB[A-Z]{2})\.\w+\.md$", PAGE).group(1)
+CFG_TMA = TMAS[TMA_ID]
+ELEV, ARCO, CONFIGS, COR = CFG_TMA["elev"], CFG_TMA["arco"], CFG_TMA["configs"], CFG_TMA["cor"]
 INK, MUTED, RED = "#1e293b", "#64748b", "#dc2626"
 FONT = 'font-family="Ubuntu Sans, Ubuntu, Segoe UI, Roboto, Arial, sans-serif"'
 NM_POR_GRAU = 60.0
 AGRUPAR_NM = 3.0
-TOPO_TMA = 24500
+TOPO_TMA = CFG_TMA["topo"]
 LIMITE_PES = 4000
 ORANGE = "#ea580c"
 
@@ -88,8 +112,13 @@ def ler_procedimentos(path):
 def nome_star(chave):
     """'BUXUKxMOLLE1DxILSxY' -> ('BUXUK MOLLE1D', 'ILS'); só chaves com nome de STAR."""
     partes = chave.split("x")
-    aprox = partes[-2] if len(partes) >= 3 and partes[-2] in ("ILS", "RNP", "LOC", "VORDME") else None
-    corpo = partes[:-2] if aprox else partes
+    tipos = ("ILS", "RNP", "LOC", "VORDME")
+    if len(partes) >= 3 and partes[-2] in tipos:
+        aprox, corpo = partes[-2], partes[:-2]
+    elif len(partes) >= 2 and partes[-1] in tipos:  # 'AROVAxILMEP1AxLOC'
+        aprox, corpo = partes[-1], partes[:-1]
+    else:
+        aprox, corpo = None, partes
     if not any(re.fullmatch(r"[A-Z]{3,5}\d[A-Z]", p) for p in corpo):
         return None, None
     return " ".join(corpo), aprox
@@ -283,7 +312,7 @@ def svg_config(nome, cfg, chegadas, saidas, grupos, tma):
     lx += 104
     out.append(f'<circle cx="{lx + 10}" cy="{ly}" r="8" fill="{ORANGE}"/>')
     out.append(f'<text x="{lx + 24}" y="{ly + 4}" font-size="12" fill="{INK}">2000–4000 FT</text>')
-    titulo = f"TMA São Paulo: circulação {cfg['titulo']}"
+    titulo = f"{CFG_TMA['nome']}: circulação {cfg['titulo']}"
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" '
             f'aria-label="{titulo}" {FONT}>\n<title>{titulo}</title>\n' + "\n".join(out) + "\n</svg>\n")
 
@@ -300,7 +329,7 @@ def main():
         grupos = conflitos(chegadas, saidas, tma)
         # numera do norte para o sul, de oeste para leste
         grupos.sort(key=lambda g: (-round(g["p"][1] * 6), g["p"][0]))
-        open(f"{OUT}/sbxp-circulacao-{nome}.svg", "w", encoding="utf-8").write(
+        open(f"{OUT}/{TMA_ID.lower()}-circulacao-{nome}.svg", "w", encoding="utf-8").write(
             svg_config(nome, cfg, chegadas, saidas, grupos, tma))
         resumo[nome] = []
         for k, g in enumerate(grupos, 1):
