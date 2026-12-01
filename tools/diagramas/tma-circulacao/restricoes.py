@@ -1,4 +1,5 @@
-"""Restrições de altitude das cartas STAR e SID (AIRAC 2508A1 a 2610A1).
+"""Restrições de altitude das cartas STAR e SID (TMA São Paulo: AIRAC 2508A1 a 2610A1;
+TMA Belo Horizonte: AIRAC 2612A2).
 
 Chave: nome do procedimento como no pacote (sem a transição). Valor: fixo ->
 restrição. Formato: "<FL100" no nível ou abaixo, ">FL100" no nível ou acima,
@@ -46,6 +47,25 @@ STAR = {
                 "KP269": "7000-8000", "KP191": ">6500"},
     "UBKUP2A": {"KP201": "<FL170", "NILKA": ">FL120", "KP221": ">FL090", "KP222": "<7500", "UBKUP": ">6500",
                 "KP224": ">FL120", "KP223": "<FL090", "KP271": "=8000"},
+    # SBCF (TMA Belo Horizonte, AIRAC 2612A2)
+    "APORT1A": {"APORT": "<FL260", "CF119": ">FL160", "CF153": ">10000"},
+    "BOGUP1A": {"CF159": "<FL140", "CF161": ">FL120", "OSOMI": ">7000"},
+    "BOGUP1B": {"CF137": ">FL160", "CF136": ">FL140", "CF169": ">10000", "CF134": ">9000", "CF199": ">8000"},
+    "KIMUS2B": {"APORT": "<FL260", "CF151": "<FL220", "CF149": ">FL190", "CF148": ">FL150", "CF147": ">FL150",
+        "CF146": "<FL140", "CF144": ">FL110", "CF037": ">FL120", "CF047": "8000-9000", "VADON": ">7000"},
+    "KUBLU1A": {"KUBLU": "<FL210", "CF167": "<FL120", "CF158": ">10000", "AKPUV": "7000-8000"},
+    "KUBLU1B": {"CF141": "FL170-FL190", "CF138": ">FL150", "CF169": ">10000", "CF134": ">9000", "CF199": ">8000"},
+    "KUGUT2A": {"KIMUS": ">FL150", "CF162": ">FL150", "CF156": ">FL110", "CF172": ">10000"},
+    # SBBH
+    "ILMEP1A": {"ILMEP": "FL150-FL160", "BH137": "9000-10000", "BH136": ">7000", "TEDIP": ">6500"},
+    "ILMEP1B": {"ILMEP": "FL150-FL160", "BH152": "<10000", "BH144": "=8000", "GERBO": ">8000"},
+    "NELOD1A": {"BH142": "=10000", "BH163": "<10000", "NELOD": "=10000", "BH138": "=9000", "MUGIV": "=9000",
+        "TEDIP": ">6500"},
+    "NELOD1B": {"NIPDA": "FL150-FL170", "BH128": "<10000", "BH166": "<9000", "BH076": ">FL150", "BH163": "<10000",
+        "NEBUD": "<9000", "NELOD": "=8000", "TIDPA": ">8000"},
+    "UMGIV1A": {"UMGIV": ">FL150", "BH156": "<FL110", "BH154": ">10000", "BH153": "7000-8000", "EGUXA": "=6500"},
+    "UMGIV1B": {"UMGIV": ">FL150", "BH156": "<FL110", "BH141": ">10000", "BH147": "=8000", "BH118": "=8000",
+        "BH139": "=8000", "BH144": "=8000", "GERBO": ">8000"},
 }
 
 SID = {
@@ -94,6 +114,42 @@ SID = {
                 "KP247": ">FL110", "KP248": "<FL170"},
     "UGIKI1A": {"KP251": ">6000", "KP127": "8000-FL100", "MUDET": ">FL120", "GUABO": ">FL170"},
     "UGIKI1B": {"KP259": "7000-8000", "KP262": ">FL100", "KP127": "<FL110", "MUDET": ">FL120"},
+    # SBCF (TMA Belo Horizonte, AIRAC 2612A2)
+    "BIXEM1A": {"CF001": ">6000", "BIXEM": "8000-9000", "MUKAN": ">9000", "CF078": ">FL150", "TRIVI": ">FL120",
+        "CF076": ">FL140", "CF003": ">FL150", "CF187": ">FL170", "EGLEP": ">FL120", "CF073": ">FL150",
+        "LOGUP": ">FL170"},
+    "BUSUP1C": {"BUSUP": "<9000"},
+    "EKUBA1C": {"CF127": ">5500", "CF124": "<6000", "EKUBA": ">8000", "CF129": "<9000", "CF131": "<9000"},
+    "ENLUN1A": {"ENLUN": "<10000", "CF088": ">FL130", "CF186": ">FL180", "CF092": ">FL180", "CF089": ">FL160",
+        "CF143": "<FL110"},
+    "KUGUT1C": {"KUGUT": ">6500", "CF132": "=8000", "NEBUS": "=8000", "ESLUM": "<FL280"},
+    "NEBUS1A": {"VADON": ">8000", "CF079": ">9000", "NEBUS": ">FL110", "LITUK": "<FL140", "CF081": ">FL140",
+        "GAZAR": ">FL150", "ESLUM": "<FL280"},
+    "ARSEB1D": {"ARSEB": "6500-8000"},
+    "ISLEX1B": {"ISLEX": "<8000", "CF123": "<FL140", "CF184": ">FL160", "CF183": ">FL160", "CF182": ">FL160",
+        "CF109": "<FL120"},
+    "ISRUG1B": {"ISRUG": "<FL130"},
+    "MUKAN1B": {"CF104": ">7000", "MUKAN": ">8000", "EGLEP": ">FL120", "CF073": ">FL150", "LOGUP": ">FL170",
+        "CF107": ">FL120", "CF106": ">FL120", "CF003": ">FL150"},
+    "OPTIV1B": {"CF164": ">FL110", "MUGIV": ">FL120", "GELOR": ">FL150", "UGVUS": "<FL170", "ESLUM": "<FL280",
+        "CF112": ">FL110", "NEBUS": ">FL150", "LITUK": ">FL170"},
+    # SBBH
+    "ARMOM1A": {"BH088": "4800-7000", "NEBUS": "<7000", "BH089": "7500-8000", "ASBEG": "<9000", "BH097": "<10000",
+        "BH108": "FL130-FL140", "BH099": ">FL150", "BH101": ">FL200"},
+    "ASBEG1A": {"BH088": "4800-7000", "NEBUS": "<7000", "BH089": "7500-8000", "ASBEG": "<9000", "BH093": ">FL110",
+        "BH098": ">FL120", "BH096": ">FL130", "BUTAM": "<FL150"},
+    "NICAR1A": {"BH088": "4800-7000", "NEBUS": "<7000", "BH089": "7500-8000", "BH091": "<9000"},
+    "OPTUK1A": {"BH088": "4800-7000", "OPTUK": ">8000", "BH107": "FL110-FL120", "BH092": "<FL130", "BH169": "<FL140",
+        "BH171": "<FL160", "BH172": "<FL150", "BH168": "<FL140", "LOGUP": "<FL160", "BH106": ">9000",
+        "UGVUS": "FL140-FL150", "GAZAR": ">FL150", "ESLUM": "<FL280"},
+    "UTMEB1C": {"BH088": "4800-7000", "NEBUS": "<7000", "BH149": "=8000", "UTMEB": "=8000", "BH167": "=8000"},
+    "EROGA1B": {"BH109": ">4000", "BH111": ">5500", "BH121": ">7000", "IVROD": ">9000", "GELOR": "10000-FL110",
+        "BH126": "FL120-FL130", "BH127": "FL130-FL140", "EROGA": ">FL150", "BH128": ">FL170"},
+    "SIBON1B": {"BH109": ">4000", "BH111": ">5500", "SIBON": ">9000", "BH118": ">FL110", "BH119": ">FL130"},
+    "IVROD1B": {"BH109": ">4000", "BH111": ">5500", "BH121": ">7000", "IVROD": ">9000", "BH124": ">FL110",
+        "OGMOM": "<FL170", "GAZAR": ">FL150", "ESLUM": "<FL280"},
+    "TRIVI1B": {"BH109": ">4000", "BH111": ">5500", "TRIVI": "<7000", "BH113": "<7000", "BH114": "<9000",
+        "BH116": "<FL110"},
 }
 
 

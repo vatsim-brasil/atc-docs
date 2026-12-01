@@ -33,8 +33,8 @@
 <text x="324.2" y="621.7" text-anchor="end" font-size="13.5" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4">SBGR · SBSP · SBKP</text>
 <path d="M424.1,516.7 L399.9,579.2" stroke="#2563eb" stroke-width="5" marker-end="url(#s1)"/>
 <circle cx="395.2" cy="591.3" r="7" fill="#fff" stroke="#2563eb" stroke-width="3"/>
-<text x="387.9" y="637.5" text-anchor="end" font-size="17" font-weight="800" fill="#2563eb" paint-order="stroke" stroke="#f8fafc" stroke-width="4">UBSOD</text>
-<text x="387.9" y="655.5" text-anchor="end" font-size="13.5" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4">SBGR · SBSP</text>
+<text x="381.5" y="650.0" text-anchor="end" font-size="17" font-weight="800" fill="#2563eb" paint-order="stroke" stroke="#f8fafc" stroke-width="4">UBSOD</text>
+<text x="381.5" y="668.0" text-anchor="end" font-size="13.5" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4">SBGR · SBSP</text>
 <path d="M426.7,580.3 L421.0,647.0" stroke="#2563eb" stroke-width="5" marker-end="url(#s1)"/>
 <circle cx="419.9" cy="660.0" r="7" fill="#fff" stroke="#2563eb" stroke-width="3"/>
 <text x="415.4" y="707.4" text-anchor="middle" font-size="17" font-weight="800" fill="#2563eb" paint-order="stroke" stroke="#f8fafc" stroke-width="4">MADNI</text>

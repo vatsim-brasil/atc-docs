@@ -28,7 +28,7 @@
 <path d="M255.1,277.0 L370.7,277.0" stroke="#1e293b" stroke-width="1.2"/>
 <circle cx="255.1" cy="277.0" r="2.5" fill="#1e293b"/>
 <text x="374.7" y="281.0" text-anchor="start" font-size="12" font-weight="700" fill="#1e293b" paint-order="stroke" stroke="#fff" stroke-width="4">FGR 5500 FT – FL100</text>
-<path d="M274.2,323.4 L349.1,323.4" stroke="#1e293b" stroke-width="1.2"/>
+<path d="M274.2,323.4 L349.1,377.4" stroke="#1e293b" stroke-width="1.2"/>
 <circle cx="274.2" cy="323.4" r="2.5" fill="#1e293b"/>
-<text x="353.1" y="327.4" text-anchor="start" font-size="12" font-weight="700" fill="#1e293b" paint-order="stroke" stroke="#fff" stroke-width="4">FSP 5500 FT – FL100</text>
+<text x="353.1" y="381.4" text-anchor="start" font-size="12" font-weight="700" fill="#1e293b" paint-order="stroke" stroke="#fff" stroke-width="4">FSP 5500 FT – FL100</text>
 </svg>
