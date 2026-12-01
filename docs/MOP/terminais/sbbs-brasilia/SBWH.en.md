@@ -69,32 +69,40 @@ The **Helicopter routes (REH)** layer (23 routes) is off by default. Solid lines
 
 ## :material-view-grid-outline: APP Sectorization
 
-The APP is split into sectors, each with its own position and frequency in the package. The split is the same as in the AIP after the TMA-BH Project[^amdt]: sectors T1 to T4 are sectors 01 to 04, the Confins final joins sectors 05 and 06, and the Pampulha final joins sectors 07 and 08. Turn on the **APP sectors (elementary)** layer on the map to see them, or the **Combined SBWH_APP** layer to see the area the single position covers. Who takes over a closed sector is shown under [Combined positions](#combined-positions) and in the [coverage](#top-down-coverage) diagram.
+The APP is split into sectors, each with its own position and frequency in the package. The split is the same as in the AIP after the TMA-BH Project[^amdt]: sectors T1 to T4 are sectors 01 to 04, the Confins final joins sectors 05 and 06, and the Pampulha final joins sectors 07 and 08. Turn on the **APP sectors (elementary)** layer on the map to see them, or the layer of a combined position to see the consolidated area it covers. Who takes over a closed sector is shown under [Combined positions](#combined-positions) and in the [coverage](#top-down-coverage) diagram.
 
-Pick an area in the list: the whole TMA (one position for everything) or an elementary sector. The area is filled, with its vertical limits below the name; the rest of the TMA is grey. Hatched: the part of the sector that belongs to a final below the final's ceiling (FL090 at SBBH, FL110 at SBCF).
+Pick an area in the list: the whole TMA (one position for everything), a combined position or an elementary sector. The area is filled, with its vertical limits below the name; the rest of the TMA is grey. Hatched: the part of the sector that belongs to a final below the final's ceiling (FL090 at SBBH, FL110 at SBCF).
 
 <div class="setor-viewer" data-lang="en" markdown="block">
-<figure data-grupo="total" data-titulo="SBWH_APP" data-info="129.100 · takes over all sectors" markdown="span">
+<figure data-grupo="total" data-titulo="SBWH_APP" data-info="129.100 · takes over SBWH_N_APP, SBWH_S_APP" markdown="span">
   ![Combined position SBWH_APP: the whole Belo Horizonte TMA](img/sbwh-comb-app.svg){ loading=lazy }
+</figure>
+
+<figure data-grupo="comb" data-titulo="SBWH_N_APP" data-info="119.650 · takes over SBWH_T1_APP, SBWH_T2_APP, SBWH_T3A_APP" markdown="span">
+  ![Combined position SBWH_N_APP: sectors T1, T2 and T3A, to the west, north and northeast](img/sbwh-comb-n.svg){ loading=lazy }
+</figure>
+
+<figure data-grupo="comb" data-titulo="SBWH_S_APP" data-info="128.550 · takes over SBWH_T3B_APP, SBWH_T4_APP" markdown="span">
+  ![Combined position SBWH_S_APP: sectors T3B and T4, to the east and south](img/sbwh-comb-s.svg){ loading=lazy }
 </figure>
 
 <figure data-grupo="elem" data-titulo="T1" data-info="SBWH_T1_APP · 119.300 · 5500 FT – FL195" markdown="span">
   ![Sector T1 of Belo Horizonte APP, to the west, 5500 ft – FL195](img/sbwh-setor-t1.svg){ loading=lazy }
 </figure>
 
-<figure data-grupo="elem" data-titulo="T2" data-info="SBWH_T2_APP · 119.300 · 5500 FT – FL195" markdown="span">
+<figure data-grupo="elem" data-titulo="T2" data-info="SBWH_T2_APP · 119.325 · 5500 FT – FL195" markdown="span">
   ![Sector T2 of Belo Horizonte APP, to the north and northwest, 5500 ft – FL195](img/sbwh-setor-t2.svg){ loading=lazy }
 </figure>
 
-<figure data-grupo="elem" data-titulo="T3A" data-info="SBWH_T3A_APP · 119.650 · 5500 FT – FL195" markdown="span">
+<figure data-grupo="elem" data-titulo="T3A" data-info="SBWH_T3A_APP · 119.675 · 5500 FT – FL195" markdown="span">
   ![Sector T3A of Belo Horizonte APP, to the northeast, 5500 ft – FL195](img/sbwh-setor-t3a.svg){ loading=lazy }
 </figure>
 
-<figure data-grupo="elem" data-titulo="T3B" data-info="SBWH_T3B_APP · 120.200 · 5500 FT – FL195" markdown="span">
+<figure data-grupo="elem" data-titulo="T3B" data-info="SBWH_T3B_APP · 120.225 · 5500 FT – FL195" markdown="span">
   ![Sector T3B of Belo Horizonte APP, to the east, 5500 ft – FL195](img/sbwh-setor-t3b.svg){ loading=lazy }
 </figure>
 
-<figure data-grupo="elem" data-titulo="T4" data-info="SBWH_T4_APP · 128.550 · 5500 FT – FL195" markdown="span">
+<figure data-grupo="elem" data-titulo="T4" data-info="SBWH_T4_APP · 128.575 · 5500 FT – FL195" markdown="span">
   ![Sector T4 of Belo Horizonte APP, to the south, 5500 ft – FL195](img/sbwh-setor-t4.svg){ loading=lazy }
 </figure>
 
@@ -110,27 +118,30 @@ Pick an area in the list: the whole TMA (one position for everything) or an elem
 | Sector | Position | Frequency | Limits | Role |
 | :---: | --- | --- | --- | --- |
 | **T1** | `SBWH_T1_APP` | **119.300** | 5500 FT – FL195 | **West feeder**: SBBH arrivals from the northwest (UMGIV) and departures to the west and southwest (DEUCA, MIMIP, OLEAR) |
-| **T2** | `SBWH_T2_APP` | **119.300** | 5500 FT – FL195 | **North feeder**: SBCF arrivals from the northwest and northeast (BOGUP, KUBLU) and departures to the north (GIMPO, PABES, RORIP) |
-| **T3A** | `SBWH_T3A_APP` | **119.650** | 5500 FT – FL195 | **Northeast sector**: departures to the northeast and east (ANSEM, EGBIG, KADOR, TILTA) |
-| **T3B** | `SBWH_T3B_APP` | **120.200** | 5500 FT – FL195 | **East feeder**: arrivals from the east via NIPDA (SBCF and SBBH) and departures to the east (MEXUS, UGULO, PANAS) |
-| **T4** | `SBWH_T4_APP` | **128.550** | 5500 FT – FL195 | **South feeder**: arrivals from the south and southeast (APORT, ILMEP, CF036, BH163) and departures to the south (GAZAR, MAVGU) |
+| **T2** | `SBWH_T2_APP` | **119.325** | 5500 FT – FL195 | **North feeder**: SBCF arrivals from the northwest and northeast (BOGUP, KUBLU) and departures to the north (GIMPO, PABES, RORIP) |
+| **T3A** | `SBWH_T3A_APP` | **119.675** | 5500 FT – FL195 | **Northeast sector**: departures to the northeast and east (ANSEM, EGBIG, KADOR, TILTA) |
+| **T3B** | `SBWH_T3B_APP` | **120.225** | 5500 FT – FL195 | **East feeder**: arrivals from the east via NIPDA (SBCF and SBBH) and departures to the east (MEXUS, UGULO, PANAS) |
+| **T4** | `SBWH_T4_APP` | **128.575** | 5500 FT – FL195 | **South feeder**: arrivals from the south and southeast (APORT, ILMEP, CF036, BH163) and departures to the south (GAZAR, MAVGU) |
 | **FCF** | `SBCF_F_APP` | **119.100** | 5500 FT – FL110 | **Final** for SBCF (and SBLS), along the 16/34 axis |
 | **FBH** | `SBBH_F_APP` | **120.200** | 5500 FT – FL090 | **Final** for SBBH, along the 13/31 axis |
 
 - **Feeder:** receives arrivals from the ACC, builds the sequence and hands the aircraft to the final already spaced and descending. It also handles the departures that cross it. In the TMA-BH all T sectors go from 5500 ft to FL195; there is no separate high layer.
 - **Final:** receives from the feeders, adjusts the spacing on final and transfers to the Tower. The Confins final goes up to **FL110** and the Pampulha final up to **FL090**; above that, the area belongs to the sector below.
-- **Final closed:** the part of the final inside each T sector goes to that sector (FBH, for example, is split among T1, T3B and T4).
+- **Final closed:** the part of the final inside each T sector goes to that sector and, with it closed, to its combined position (FBH, for example, is split between T1, under `SBWH_N_APP`, and T3B and T4, under `SBWH_S_APP`).
 - **Belo Horizonte TMA 2** (4100 to 5500 ft), where the REAs and REHs are, has no sector of its own: it belongs to `SBWH_APP` (see [VFR circulation](#vfr-circulation)).
 
 !!! question "To review"
-    - In the package, **T1 and T2** share the same frequency (**119.300**), and so do **T3B and FBH** (**120.200**). The AIP also lists **129.400**, which no package position uses. Confirm whether this is intended.
-    - With `SBWH_APP` offline, **Belo Horizonte TMA 2** goes straight to the ACC (`SBBS_E_CTR`), even with T sectors open.
+    - With `SBWH_APP` offline, **Belo Horizonte TMA 2** goes straight to the ACC (`SBBS_E_CTR`), even with T sectors or the N and S combined positions open.
 
 ### Combined positions
 
 | Position | Frequency | Takes over |
 | --- | --- | --- |
-| `SBWH_APP` | **129.100** | `SBWH_T1_APP`, `SBWH_T2_APP`, `SBWH_T3A_APP`, `SBWH_T3B_APP`, `SBWH_T4_APP`, `SBBH_F_APP`, `SBCF_F_APP` |
+| `SBWH_APP` | **129.100** | `SBWH_N_APP`, `SBWH_S_APP` |
+| `SBWH_N_APP` | **119.650** | `SBWH_T1_APP`, `SBWH_T2_APP`, `SBWH_T3A_APP` |
+| `SBWH_S_APP` | **128.550** | `SBWH_T3B_APP`, `SBWH_T4_APP` |
+
+The finals (`SBCF_F_APP` and `SBBH_F_APP`) are not part of any combination: when closed, each part goes to the T sector below it, or to the combined position covering it.
 
 ## :material-headset: ATC Units
 
@@ -184,9 +195,9 @@ Read from bottom to top: when a position is offline, the airspace falls to the n
 The package splits the TMA into seven sectors, but on the network there is almost always a single controller, on `SBWH_APP`. Opening sectors follows the VATSIM Brasil [ATC Sector Opening Policy](https://vatsim.com.br/documentos/politica-de-abertura-de-setores-atc){ target="_blank" }.
 
 !!! warning "There is no formal opening sequence"
-    The sectors to open are set by the **Operations Department**, under the policy. Do not open a sector on your own just because traffic has picked up.
+    The sectors to open are set by the **Operations Department**, under the policy. Do not open a sector or a combined position on your own just because traffic has picked up.
 
-With sectors open, `SBWH_APP` takes over the closed ones (see [APP Sectorization](#app-sectorization), [Combined positions](#combined-positions) and the [coverage](#top-down-coverage) diagram).
+With any combination open, each position takes over the sectors of the closed positions below it: `SBWH_N_APP` the west, north and northeast (T1, T2, T3A), `SBWH_S_APP` the east and south (T3B, T4), and `SBWH_APP` everything (see [APP Sectorization](#app-sectorization), [Combined positions](#combined-positions) and the [coverage](#top-down-coverage) diagram).
 
 ### Lagoa Santa inside the TMA
 
@@ -692,7 +703,7 @@ Belo Horizonte Control, PR-MWN, REH SUL, position BH SHOPPING, maintaining 4400 
 - The Belo Horizonte CTR excludes the Confins CTR.
 - SBLS is a military aerodrome (PAMALS); civil aviation requires authorization from the PAMALS director.
 - ATZs have no class published in the AIP (ENR 2.2).
-- Volumes, sectors and map follow the TMA-BH Project ([AIC N 25/26](https://publicacoes.decea.mil.br/publicacao/aic-n-2526){ target="_blank" }), effective with the 26 NOV 2026 AIRAC, which also revised the SIDs, STARs and IACs. The 28 NOV 2026 SBBS sector package has the same lateral limits as the AIP for the TMA, CTRs and ATZs, plus the APP sectorization.
+- Volumes, sectors and map follow the TMA-BH Project ([AIC N 25/26](https://publicacoes.decea.mil.br/publicacao/aic-n-2526){ target="_blank" }), effective with the 26 NOV 2026 AIRAC, which also revised the SIDs, STARs and IACs. The 1 DEC 2026 SBBS sector package has the same lateral limits as the AIP for the TMA, CTRs and ATZs, plus the APP sectorization.
 
 ---
 
@@ -707,7 +718,7 @@ Back to the Brasília FIR [terminals overview](index.en.md).
 [^aic2726]: [AIC N 27/26](https://publicacoes.decea.mil.br/publicacao/aic-n-2726){ target="_blank" }, items 2 to 5 and Annexes A and B.
 
 <!--
-Daqui pra baixo, é o mapa. Contornos da AIP AMDT 2612A1 (ENR 2.1 e 2.2, 26 NOV 2026, Projeto TMA-BH), em [longitude, latitude]. A Belo Horizonte 1 é a união dos setores. Setores do pacote SBBS de 28 NOV 2026 (iguais aos da AIP): cada setor T é o setor elementar inteiro (com a parte das finais), e cada final é a união das suas partes nos setores T.
+Daqui pra baixo, é o mapa. Contornos da AIP AMDT 2612A1 (ENR 2.1 e 2.2, 26 NOV 2026, Projeto TMA-BH), em [longitude, latitude]. A Belo Horizonte 1 é a união dos setores. Setores do pacote SBBS de 1º DEZ 2026 (iguais aos da AIP): cada setor T é o setor elementar inteiro (com a parte das finais), e cada final é a união das suas partes nos setores T.
 -->
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
@@ -768,7 +779,7 @@ var grupoTma = L.featureGroup();
 var grupoCtr = L.featureGroup();
 
 // Setores do APP (só nas TMAs setorizadas), agrupados por posição
-const setores = [{"posicao": "SBWH_T1_APP", "freq": "119.300", "lim": "5500 FT – FL195", "contorno": [[-44.16444, -19.81056], [-44.47194, -20.34583], [-44.55556, -20.19194], [-44.60111, -20.065], [-44.73611, -19.685], [-44.77083, -19.5875], [-44.72806, -19.43556], [-44.645, -19.21556], [-44.075, -19.54], [-44.03028, -19.59417], [-43.92028, -19.72722]]}, {"posicao": "SBWH_T2_APP", "freq": "119.300", "lim": "5500 FT – FL195", "contorno": [[-44.03028, -19.59417], [-44.075, -19.54], [-44.645, -19.21556], [-44.61139, -19.12611], [-44.42583, -18.99861], [-44.28361, -18.93917], [-44.12167, -18.87139], [-43.97444, -18.87472], [-43.82583, -18.89306], [-43.58333, -18.92278], [-43.53639, -18.96222]]}, {"posicao": "SBWH_T3A_APP", "freq": "119.650", "lim": "5500 FT – FL195", "contorno": [[-43.92028, -19.72722], [-44.03028, -19.59417], [-43.53639, -18.96222], [-43.45528, -19.04167], [-43.37333, -19.13806], [-43.25278, -19.27972], [-43.16389, -19.52056]]}, {"posicao": "SBWH_T3B_APP", "freq": "120.200", "lim": "5500 FT – FL195", "contorno": [[-43.70556, -19.98583], [-43.92028, -19.72722], [-43.16389, -19.52056], [-43.11694, -19.65639], [-43.13528, -19.97417], [-43.15722, -20.01389]]}, {"posicao": "SBWH_T4_APP", "freq": "128.550", "lim": "5500 FT – FL195", "contorno": [[-43.15722, -20.01389], [-43.23472, -20.15444], [-43.4575, -20.49667], [-43.86639, -20.55944], [-44.33528, -20.48639], [-44.43556, -20.41278], [-44.47194, -20.34583], [-44.16444, -19.81056], [-43.92028, -19.72722], [-43.70556, -19.98583]]}, {"posicao": "SBBH_F_APP", "freq": "120.200", "lim": "5500 FT – FL090", "contorno": [[-44.05639, -19.78806], [-43.93972, -19.83], [-43.58056, -19.95833], [-43.62333, -20.18111], [-44.02278, -20.03889], [-44.07917, -20.01861], [-44.29056, -20.03139], [-44.38167, -19.78722], [-44.07278, -19.77028]]}, {"posicao": "SBCF_F_APP", "freq": "119.100", "lim": "5500 FT – FL110", "contorno": [[-43.58056, -19.95833], [-43.93972, -19.83], [-44.05639, -19.78806], [-44.07278, -19.77028], [-44.09833, -19.74194], [-44.34556, -19.4675], [-44.08472, -19.25639], [-43.8375, -19.53028], [-43.73417, -19.64417], [-43.53389, -19.71583]]}];
+const setores = [{"posicao": "SBWH_T1_APP", "freq": "119.300", "lim": "5500 FT – FL195", "contorno": [[-44.16444, -19.81056], [-44.47194, -20.34583], [-44.55556, -20.19194], [-44.60111, -20.065], [-44.73611, -19.685], [-44.77083, -19.5875], [-44.72806, -19.43556], [-44.645, -19.21556], [-44.075, -19.54], [-44.03028, -19.59417], [-43.92028, -19.72722]]}, {"posicao": "SBWH_T2_APP", "freq": "119.325", "lim": "5500 FT – FL195", "contorno": [[-44.03028, -19.59417], [-44.075, -19.54], [-44.645, -19.21556], [-44.61139, -19.12611], [-44.42583, -18.99861], [-44.28361, -18.93917], [-44.12167, -18.87139], [-43.97444, -18.87472], [-43.82583, -18.89306], [-43.58333, -18.92278], [-43.53639, -18.96222]]}, {"posicao": "SBWH_T3A_APP", "freq": "119.675", "lim": "5500 FT – FL195", "contorno": [[-43.92028, -19.72722], [-44.03028, -19.59417], [-43.53639, -18.96222], [-43.45528, -19.04167], [-43.37333, -19.13806], [-43.25278, -19.27972], [-43.16389, -19.52056]]}, {"posicao": "SBWH_T3B_APP", "freq": "120.225", "lim": "5500 FT – FL195", "contorno": [[-43.70556, -19.98583], [-43.92028, -19.72722], [-43.16389, -19.52056], [-43.11694, -19.65639], [-43.13528, -19.97417], [-43.15722, -20.01389]]}, {"posicao": "SBWH_T4_APP", "freq": "128.575", "lim": "5500 FT – FL195", "contorno": [[-43.15722, -20.01389], [-43.23472, -20.15444], [-43.4575, -20.49667], [-43.86639, -20.55944], [-44.33528, -20.48639], [-44.43556, -20.41278], [-44.47194, -20.34583], [-44.16444, -19.81056], [-43.92028, -19.72722], [-43.70556, -19.98583]]}, {"posicao": "SBBH_F_APP", "freq": "120.200", "lim": "5500 FT – FL090", "contorno": [[-44.05639, -19.78806], [-43.93972, -19.83], [-43.58056, -19.95833], [-43.62333, -20.18111], [-44.02278, -20.03889], [-44.07917, -20.01861], [-44.29056, -20.03139], [-44.38167, -19.78722], [-44.07278, -19.77028]]}, {"posicao": "SBCF_F_APP", "freq": "119.100", "lim": "5500 FT – FL110", "contorno": [[-43.58056, -19.95833], [-43.93972, -19.83], [-44.05639, -19.78806], [-44.07278, -19.77028], [-44.09833, -19.74194], [-44.34556, -19.4675], [-44.08472, -19.25639], [-43.8375, -19.53028], [-43.73417, -19.64417], [-43.53389, -19.71583]]}];
 const paletaSetores = ['#60a5fa', '#f472b6', '#a3e635', '#fb923c', '#a78bfa', '#2dd4bf', '#fbbf24', '#f87171', '#34d399', '#e879f9', '#38bdf8', '#fda4af', '#818cf8'];
 var grupoSetores = L.featureGroup();
 setores.forEach(function (s, k) {
@@ -780,7 +791,9 @@ setores.forEach(function (s, k) {
 
 // Combined positions ("Combined positions" table): each one becomes a layer with the consolidated area
 const combinadas = {
-    "SBWH_APP": { "freq": "129.100", "assume": ["SBWH_T1_APP", "SBWH_T2_APP", "SBWH_T3A_APP", "SBWH_T3B_APP", "SBWH_T4_APP", "SBBH_F_APP", "SBCF_F_APP"], "cor": "#38bdf8" }
+    "SBWH_APP": { "freq": "129.100", "assume": ["SBWH_N_APP", "SBWH_S_APP"], "cor": "#38bdf8" },
+    "SBWH_N_APP": { "freq": "119.650", "assume": ["SBWH_T1_APP", "SBWH_T2_APP", "SBWH_T3A_APP"], "cor": "#f472b6" },
+    "SBWH_S_APP": { "freq": "128.550", "assume": ["SBWH_T3B_APP", "SBWH_T4_APP"], "cor": "#60a5fa" }
 };
 function expandir(posicao) {
     if (!combinadas[posicao]) return [posicao];

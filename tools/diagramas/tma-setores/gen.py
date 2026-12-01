@@ -50,7 +50,7 @@ TMAS = {
     "SBWH": {
         "nome": "TMA Belo Horizonte",
         "aerodromos": {"SBCF": (-43.9719, -19.6244), "SBBH": (-43.9506, -19.8512), "SBLS": (-43.8964, -19.6616)},
-        "cores": {"APP": "#38bdf8"},
+        "cores": {"N": "#f472b6", "S": "#60a5fa", "APP": "#38bdf8"},
         "final": lambda s: s["rot"].startswith("F"),
         "cobertura": {},
     },
