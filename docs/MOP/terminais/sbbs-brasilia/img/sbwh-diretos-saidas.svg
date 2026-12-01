@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 760" width="940" height="760" role="img" aria-label="TMA Belo Horizonte: fixos de direto das saídas" font-family="Ubuntu Sans, Ubuntu, Segoe UI, Roboto, Arial, sans-serif">
+<title>TMA Belo Horizonte: fixos de direto das saídas</title>
+<rect width="940" height="760" rx="12" fill="#f8fafc"/>
+<defs><marker id="s0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#16a34a"/></marker><marker id="s1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker></defs>
+<path d="M346.5,291.2 L333.6,327.4 L326.9,352.4 L332.3,368.5 L353.3,431.0 L360.3,451.9 L373.3,477.3 L379.0,488.3 L394.5,500.4 L467.3,512.4 L530.7,502.1 L565.2,445.8 L577.3,422.6 L580.7,416.1 L583.5,363.7 L576.2,341.4 L562.4,301.7 L543.7,278.4 L531.0,262.5 L518.4,249.4 L511.2,242.9 L473.5,238.1 L450.5,235.0 L427.6,234.5 L402.5,245.6 L380.5,255.4 L351.7,276.4 Z" fill="#e2e8f0" stroke="#1e293b" stroke-width="2.6" stroke-linejoin="round"/>
+<circle cx="450.9" cy="358.5" r="4" fill="#1e293b"/>
+<text x="457.9" y="362.5" font-size="12" font-weight="700" fill="#64748b">SBCF</text>
+<circle cx="454.2" cy="395.8" r="4" fill="#1e293b"/>
+<text x="461.2" y="399.8" font-size="12" font-weight="700" fill="#64748b">SBBH</text>
+<path d="M368.8,432.8 L333.7,489.9" stroke="#16a34a" stroke-width="5" marker-end="url(#s0)"/>
+<circle cx="326.9" cy="500.9" r="7" fill="#fff" stroke="#16a34a" stroke-width="3"/>
+<text x="316.6" y="545.1" text-anchor="end" font-size="17" font-weight="800" fill="#16a34a" paint-order="stroke" stroke="#f8fafc" stroke-width="4">DEUCA</text>
+<text x="316.6" y="563.1" text-anchor="end" font-size="13.5" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4">SBCF · SBBH</text>
+<path d="M374.6,390.0 L320.2,350.8" stroke="#16a34a" stroke-width="5" marker-end="url(#s0)"/>
+<circle cx="309.7" cy="343.2" r="7" fill="#fff" stroke="#16a34a" stroke-width="3"/>
+<text x="293.7" y="343.6" text-anchor="end" font-size="17" font-weight="800" fill="#16a34a" paint-order="stroke" stroke="#f8fafc" stroke-width="4">MIMIP</text>
+<text x="293.7" y="361.6" text-anchor="end" font-size="13.5" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4">SBCF · SBBH</text>
+<path d="M275.2,433.3 L216.3,465.2" stroke="#16a34a" stroke-width="5" marker-end="url(#s0)"/>
+<circle cx="204.9" cy="471.4" r="7" fill="#fff" stroke="#16a34a" stroke-width="3"/>
+<text x="190.5" y="510.3" text-anchor="end" font-size="17" font-weight="800" fill="#16a34a" paint-order="stroke" stroke="#f8fafc" stroke-width="4">OLEAR</text>
+<text x="190.5" y="528.3" text-anchor="end" font-size="13.5" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4">SBCF · SBBH</text>
+<path d="M421.0,324.4 L387.1,266.6" stroke="#16a34a" stroke-width="5" marker-end="url(#s0)"/>
+<circle cx="380.5" cy="255.4" r="7" fill="#fff" stroke="#16a34a" stroke-width="3"/>
+<text x="370.9" y="219.6" text-anchor="end" font-size="17" font-weight="800" fill="#16a34a" paint-order="stroke" stroke="#f8fafc" stroke-width="4">GIMPO</text>
+<text x="370.9" y="237.6" text-anchor="end" font-size="13.5" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4">SBCF · SBBH</text>
+<path d="M470.3,183.6 L493.3,120.6" stroke="#16a34a" stroke-width="5" marker-end="url(#s0)"/>
+<circle cx="497.7" cy="108.4" r="7" fill="#fff" stroke="#16a34a" stroke-width="3"/>
+<text x="500.6" y="69.7" text-anchor="middle" font-size="17" font-weight="800" fill="#16a34a" paint-order="stroke" stroke="#f8fafc" stroke-width="4">PABES</text>
+<text x="500.6" y="87.7" text-anchor="middle" font-size="13.5" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4">SBCF · SBBH</text>
+<path d="M399.7,177.3 L382.5,112.6" stroke="#16a34a" stroke-width="5" marker-end="url(#s0)"/>
+<circle cx="379.2" cy="100.0" r="7" fill="#fff" stroke="#16a34a" stroke-width="3"/>
+<text x="374.7" y="61.6" text-anchor="middle" font-size="17" font-weight="800" fill="#16a34a" paint-order="stroke" stroke="#f8fafc" stroke-width="4">RORIP</text>
+<text x="374.7" y="79.6" text-anchor="middle" font-size="13.5" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4">SBCF · SBBH</text>
+<path d="M538.3,278.4 L561.8,215.7" stroke="#16a34a" stroke-width="5" marker-end="url(#s0)"/>
+<circle cx="566.3" cy="203.5" r="7" fill="#fff" stroke="#16a34a" stroke-width="3"/>
+<text x="576.0" y="167.8" text-anchor="start" font-size="17" font-weight="800" fill="#16a34a" paint-order="stroke" stroke="#f8fafc" stroke-width="4">ANSEM</text>
+<text x="576.0" y="185.8" text-anchor="start" font-size="13.5" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4">SBCF · SBBH</text>
+<path d="M550.0,285.8 L589.0,231.3" stroke="#16a34a" stroke-width="5" marker-end="url(#s0)"/>
+<circle cx="596.5" cy="220.8" r="7" fill="#fff" stroke="#16a34a" stroke-width="3"/>
+<text x="659.9" y="139.6" text-anchor="start" font-size="17" font-weight="800" fill="#16a34a" paint-order="stroke" stroke="#f8fafc" stroke-width="4">EGBIG</text>
+<text x="659.9" y="157.6" text-anchor="start" font-size="13.5" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4">SBCF · SBBH</text>
+<path d="M574.4,295.1 L625.7,252.0" stroke="#16a34a" stroke-width="5" marker-end="url(#s0)"/>
+<circle cx="635.6" cy="243.6" r="7" fill="#fff" stroke="#16a34a" stroke-width="3"/>
+<text x="649.4" y="212.4" text-anchor="start" font-size="17" font-weight="800" fill="#16a34a" paint-order="stroke" stroke="#f8fafc" stroke-width="4">KADOR</text>
+<text x="649.4" y="230.4" text-anchor="start" font-size="13.5" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4">SBCF · SBBH</text>
+<path d="M495.4,345.3 L551.6,308.8" stroke="#16a34a" stroke-width="5" marker-end="url(#s0)"/>
+<circle cx="562.5" cy="301.7" r="7" fill="#fff" stroke="#16a34a" stroke-width="3"/>
+<text x="577.0" y="272.0" text-anchor="start" font-size="17" font-weight="800" fill="#16a34a" paint-order="stroke" stroke="#f8fafc" stroke-width="4">TILTA</text>
+<text x="577.0" y="290.0" text-anchor="start" font-size="13.5" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4">SBCF</text>
+<path d="M584.2,379.0 L638.5,339.7" stroke="#16a34a" stroke-width="5" marker-end="url(#s0)"/>
+<circle cx="649.0" cy="332.1" r="7" fill="#fff" stroke="#16a34a" stroke-width="3"/>
+<text x="664.9" y="332.0" text-anchor="start" font-size="17" font-weight="800" fill="#16a34a" paint-order="stroke" stroke="#f8fafc" stroke-width="4">MEXUS</text>
+<text x="664.9" y="350.0" text-anchor="start" font-size="13.5" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4">SBCF · SBBH</text>
+<path d="M595.5,429.6 L662.1,422.3" stroke="#16a34a" stroke-width="5" marker-end="url(#s0)"/>
+<circle cx="675.0" cy="420.9" r="7" fill="#fff" stroke="#16a34a" stroke-width="3"/>
+<text x="690.3" y="427.1" text-anchor="start" font-size="17" font-weight="800" fill="#16a34a" paint-order="stroke" stroke="#f8fafc" stroke-width="4">UGULO</text>
+<text x="690.3" y="445.1" text-anchor="start" font-size="13.5" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4">SBCF · SBBH</text>
+<path d="M672.8,351.1 L725.0,309.0" stroke="#2563eb" stroke-width="5" marker-end="url(#s1)"/>
+<circle cx="735.1" cy="300.9" r="7" fill="#fff" stroke="#2563eb" stroke-width="3"/>
+<text x="750.8" y="299.5" text-anchor="start" font-size="17" font-weight="800" fill="#2563eb" paint-order="stroke" stroke="#f8fafc" stroke-width="4">PANAS</text>
+<text x="750.8" y="317.5" text-anchor="start" font-size="13.5" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4">SBBH</text>
+<path d="M468.8,432.5 L467.5,499.5" stroke="#2563eb" stroke-width="5" marker-end="url(#s1)"/>
+<circle cx="467.2" cy="512.5" r="7" fill="#fff" stroke="#2563eb" stroke-width="3"/>
+<text x="468.6" y="560.4" text-anchor="middle" font-size="17" font-weight="800" fill="#2563eb" paint-order="stroke" stroke="#f8fafc" stroke-width="4">GAZAR</text>
+<text x="468.6" y="578.4" text-anchor="middle" font-size="13.5" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4">SBCF · SBBH</text>
+<path d="M446.1,583.3 L427.0,647.5" stroke="#2563eb" stroke-width="5" marker-end="url(#s1)"/>
+<circle cx="423.3" cy="660.0" r="7" fill="#fff" stroke="#2563eb" stroke-width="3"/>
+<text x="421.7" y="707.9" text-anchor="middle" font-size="17" font-weight="800" fill="#2563eb" paint-order="stroke" stroke="#f8fafc" stroke-width="4">MAVGU</text>
+<text x="421.7" y="725.9" text-anchor="middle" font-size="13.5" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4">SBCF · SBBH</text>
+<path d="M640,709 h28" stroke="#16a34a" stroke-width="5"/>
+<text x="676" y="714" font-size="13" font-weight="700" fill="#1e293b">ACC Brasília (SBBS_CTR)</text>
+<path d="M640,731 h28" stroke="#2563eb" stroke-width="5"/>
+<text x="676" y="736" font-size="13" font-weight="700" fill="#1e293b">ACC Curitiba (SBCW_CTR)</text>
+</svg>

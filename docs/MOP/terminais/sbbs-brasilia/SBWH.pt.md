@@ -16,6 +16,7 @@ tags:
 | **Indicativo** | Controle Belo Horizonte |
 | **Frequência** | **129.100** MHz[^pacote] |
 | **Vigilância ATS** | Radar |
+| **Altitude de transição** | **10000 pés** em toda a TMA[^cartas] |
 | **Aeródromos na TMA** | [SBCF](../../aerodromos/sbbs-brasilia/twr/SBCF.pt.md), [SBBH](../../aerodromos/sbbs-brasilia/twr/SBBH.pt.md), [SBLS](../../aerodromos/sbbs-brasilia/afis/SBLS.pt.md) |
 
 ## :material-monitor-dashboard: Informações Úteis
@@ -66,6 +67,71 @@ A camada **Rotas de helicópteros (REH)** (23 rotas) fica desligada por padrão.
 | ATZ Confins | GND – 4500 FT | — |
 | ATZ Lagoa Santa | GND – 4500 FT | — |
 
+## :material-view-grid-outline: Setorização do APP
+
+O APP é dividido em setores, cada um com posição e frequência próprias no pacote. A divisão é a mesma da AIP com o Projeto TMA-BH[^amdt]: os setores T1 a T4 são os setores 01 a 04, a final de SBCF junta os setores 05 e 06 e a final de SBBH junta os setores 07 e 08. Ligue a camada **Setores do APP (elementares)** no mapa para vê-los, ou a camada **Combinada SBWH_APP** para ver a área que a posição única assume. Quem assume um setor fechado está em [Posições combinadas](#posicoes-combinadas) e no diagrama de [cobertura](#cobertura-top-down).
+
+Escolha a área na lista: o setor total (uma posição para toda a TMA) ou um setor elementar. A área está preenchida, com os limites verticais abaixo do nome; o resto da TMA aparece em cinza. Hachurado: parte do setor que, abaixo do teto da final (FL090 em SBBH, FL110 em SBCF), pertence a uma final.
+
+<div class="setor-viewer" data-lang="pt" markdown="block">
+<figure data-grupo="total" data-titulo="SBWH_APP" data-info="129.100 · assume todos os setores" markdown="span">
+  ![Posição combinada SBWH_APP: toda a TMA Belo Horizonte](img/sbwh-comb-app.svg){ loading=lazy }
+</figure>
+
+<figure data-grupo="elem" data-titulo="T1" data-info="SBWH_T1_APP · 119.300 · 5500 FT – FL195" markdown="span">
+  ![Setor T1 do APP Belo Horizonte, a oeste, de 5500 pés – FL195](img/sbwh-setor-t1.svg){ loading=lazy }
+</figure>
+
+<figure data-grupo="elem" data-titulo="T2" data-info="SBWH_T2_APP · 119.300 · 5500 FT – FL195" markdown="span">
+  ![Setor T2 do APP Belo Horizonte, ao norte e noroeste, de 5500 pés – FL195](img/sbwh-setor-t2.svg){ loading=lazy }
+</figure>
+
+<figure data-grupo="elem" data-titulo="T3A" data-info="SBWH_T3A_APP · 119.650 · 5500 FT – FL195" markdown="span">
+  ![Setor T3A do APP Belo Horizonte, a nordeste, de 5500 pés – FL195](img/sbwh-setor-t3a.svg){ loading=lazy }
+</figure>
+
+<figure data-grupo="elem" data-titulo="T3B" data-info="SBWH_T3B_APP · 120.200 · 5500 FT – FL195" markdown="span">
+  ![Setor T3B do APP Belo Horizonte, a leste, de 5500 pés – FL195](img/sbwh-setor-t3b.svg){ loading=lazy }
+</figure>
+
+<figure data-grupo="elem" data-titulo="T4" data-info="SBWH_T4_APP · 128.550 · 5500 FT – FL195" markdown="span">
+  ![Setor T4 do APP Belo Horizonte, ao sul, de 5500 pés – FL195](img/sbwh-setor-t4.svg){ loading=lazy }
+</figure>
+
+<figure data-grupo="elem" data-titulo="FCF" data-info="SBCF_F_APP · 119.100 · 5500 FT – FL110" markdown="span">
+  ![Setor FCF, final de Confins, do APP Belo Horizonte, de 5500 pés – FL110](img/sbwh-setor-fcf.svg){ loading=lazy }
+</figure>
+
+<figure data-grupo="elem" data-titulo="FBH" data-info="SBBH_F_APP · 120.200 · 5500 FT – FL090" markdown="span">
+  ![Setor FBH, final da Pampulha, do APP Belo Horizonte, de 5500 pés – FL090](img/sbwh-setor-fbh.svg){ loading=lazy }
+</figure>
+</div>
+
+| Setor | Posição | Frequência | Limites | Função |
+| :---: | --- | --- | --- | --- |
+| **T1** | `SBWH_T1_APP` | **119.300** | 5500 FT – FL195 | **Alimentador oeste**: chegadas de SBBH do noroeste (UMGIV) e saídas para oeste e sudoeste (DEUCA, MIMIP, OLEAR) |
+| **T2** | `SBWH_T2_APP` | **119.300** | 5500 FT – FL195 | **Alimentador norte**: chegadas de SBCF do noroeste e nordeste (BOGUP, KUBLU) e saídas para o norte (GIMPO, PABES, RORIP) |
+| **T3A** | `SBWH_T3A_APP` | **119.650** | 5500 FT – FL195 | **Setor nordeste**: saídas para nordeste e leste (ANSEM, EGBIG, KADOR, TILTA) |
+| **T3B** | `SBWH_T3B_APP` | **120.200** | 5500 FT – FL195 | **Alimentador leste**: chegadas do leste por NIPDA (SBCF e SBBH) e saídas para leste (MEXUS, UGULO, PANAS) |
+| **T4** | `SBWH_T4_APP` | **128.550** | 5500 FT – FL195 | **Alimentador sul**: chegadas do sul e sudeste (APORT, ILMEP, CF036, BH163) e saídas para o sul (GAZAR, MAVGU) |
+| **FCF** | `SBCF_F_APP` | **119.100** | 5500 FT – FL110 | **Final** de SBCF (e SBLS), ao longo do eixo 16/34 |
+| **FBH** | `SBBH_F_APP` | **120.200** | 5500 FT – FL090 | **Final** de SBBH, ao longo do eixo 13/31 |
+
+- **Alimentador:** recebe do ACC as chegadas, monta a sequência e entrega a aeronave à final já espaçada, descendo. Também cuida das saídas que passam por ele. Na TMA-BH, todos os setores T vão de 5500 pés ao FL195; não há camada alta separada.
+- **Final:** recebe dos alimentadores, ajusta o espaçamento na final e transfere para a Torre. A final de SBCF vai até **FL110** e a de SBBH até **FL090**; acima disso, a área volta a ser do setor de baixo.
+- **Final fechada:** a parte da final que fica dentro de cada setor T passa para o próprio setor (a FBH, por exemplo, se divide entre T1, T3B e T4).
+- **TMA Belo Horizonte 2** (4100 a 5500 pés), onde ficam as REA e REH, não tem setor próprio: é do `SBWH_APP` (ver [circulação VFR](#circulacao-vfr)).
+
+!!! question "Revisar"
+    - No pacote, **T1 e T2** usam a mesma frequência (**119.300**), e **T3B e FBH** também (**120.200**). A AIP lista ainda a **129.400**, que nenhuma posição do pacote usa. Confirmar se é intencional.
+    - Com o `SBWH_APP` desconectado, a **TMA Belo Horizonte 2** passa direto para o ACC (`SBBS_E_CTR`), mesmo com setores T abertos.
+
+### Posições combinadas
+
+| Posição | Frequência | Assume |
+| --- | --- | --- |
+| `SBWH_APP` | **129.100** | `SBWH_T1_APP`, `SBWH_T2_APP`, `SBWH_T3A_APP`, `SBWH_T3B_APP`, `SBWH_T4_APP`, `SBBH_F_APP`, `SBCF_F_APP` |
+
 ## :material-headset: Órgãos ATC
 
 | Código | Abrev. | Indicativo de Chamada | Frequência | Observações |
@@ -111,6 +177,292 @@ Leia de baixo para cima: com a posição desconectada, o espaço aéreo passa pa
         classDef grpctr fill:none,stroke:#8a56c9,stroke-dasharray:4 3
     ```
 
+---
+
+## :material-account-group-outline: Abertura das posições
+
+O pacote divide a TMA em sete setores, mas na rede quase sempre há um só controlador, no `SBWH_APP`. A abertura de setores segue a [Política de Abertura de Setores ATC](https://vatsim.com.br/documentos/politica-de-abertura-de-setores-atc){ target="_blank" } da VATSIM Brasil.
+
+!!! warning "Não há sequência formal de abertura"
+    Os setores a abrir são definidos pela **Gerência de Operações**, conforme a política. Não abra um setor por conta própria só porque o movimento aumentou.
+
+Com setores abertos, o `SBWH_APP` assume os que estiverem fechados (ver [Setorização do APP](#setorizacao-do-app), [Posições combinadas](#posicoes-combinadas) e o diagrama de [cobertura](#cobertura-top-down)).
+
+### Lagoa Santa dentro da TMA
+
+SBLS fica a 5 NM de SBCF, dentro da CTR Confins, e tem só posição de Rádio no pacote. Com a Rádio desconectada, o APP (ou a posição que o cobre) presta o serviço de informação de voo na ATZ.
+
+| Aeródromo | Limites | Posição | Indicativo | Frequência |
+| :--- | :--- | :--- | :--- | :---: |
+| **SBLS** (Lagoa Santa) | ATZ GND – 4500 FT | `SBLS_R_TWR` | Rádio Lagoa Santa | **122.850** |
+
+- SBLS é aeródromo militar (PAMALS). O pacote traz aproximações RNP para as duas pistas (a da 13 a partir de AKPUV, OSOMI e TISLO, os mesmos IAF de SBCF 16) e só a OMNI para as saídas.
+- Coordene com a Rádio as saídas IFR e as chegadas, e com a Torre Confins qualquer tráfego de SBLS no eixo de SBCF.
+
+---
+
+## :material-cog-outline: Configuração da TMA
+
+A TMA trabalha com as pistas em uso nos dois aeródromos principais. Cada Torre escolhe a pista pelo vento e pelas regras da página do aeródromo. O APP precisa saber a combinação, porque ela define as STAR, as SID e as aproximações em uso.
+
+| Aeródromo | Configurações | Preferencial | Detalhes |
+| :---: | :--- | :--- | :--- |
+| **SBCF** | **16** ou **34** | 16, com vento de cauda até 7 kt e pista seca | [SBCF](../../aerodromos/sbbs-brasilia/twr/SBCF.pt.md#sistema-preferencial-de-pistas) |
+| **SBBH** | **13** ou **31** | Nenhuma: segue o vento | [SBBH](../../aerodromos/sbbs-brasilia/twr/SBBH.pt.md) |
+
+As duas pistas são quase paralelas (16/34 e 13/31), e na prática os dois aeródromos operam juntos para o **sul** (**SBCF 16 · SBBH 13**) ou para o **norte** (**SBCF 34 · SBBH 31**).
+
+!!! warning "SBBH 31 sem aproximação direta"
+    A única IAC da RWY 31 de SBBH é a **RNP A**, que termina em circuito ou na **trajetória visual prescrita** (pontos de referência visuais até a pista). Não há mínimos para aproximação direta. Com teto ou visibilidade abaixo dos mínimos de circular (**MDA 3390 pés**, **3700 m** para CAT C), a pista 31 não recebe chegadas IFR: combine com a Torre o uso da 13.
+
+---
+
+## :material-airplane-landing: Chegadas
+
+As STAR mudam com frequência, por isso esta página não as lista uma a uma. Consulte sempre a carta vigente na aba **Cartas Aeronáuticas**, em [Informações Úteis](#informacoes-uteis). As cartas abaixo são da AIRAC de 26 NOV 2026, que trouxe as STAR do Projeto TMA-BH[^cartas].
+
+- Todas as STAR são **RNAV 1** (GNSS ou DME/DME/IRU); as **NELOD** de SBBH exigem **GNSS**. Aeronave sem GNSS só voa a STAR com vigilância ATS.
+- **Aeronave sem RNAV, ou que não vai voar a STAR:** trate caso a caso. Em geral, dê **proas diretas** para o IAF ou **vetore** até a final, com nível e velocidade explícitos.
+- A STAR depende da **pista em uso**: a letra **A** é da 16 (SBCF) ou 13 (SBBH), a letra **B** da 34 ou 31. Se a pista mudar, autorize de novo a STAR da nova pista.
+- As STAR de **SBBH** são só para aeronaves **CAT A, B e C**.
+- Respeite as restrições de nível da carta. Ao vetorar para fora da STAR, a aeronave deixa de cumpri-las: dê nível e velocidade explicitamente.
+- As STAR terminam no **IAF** do procedimento de aproximação. Depois dele, autorize a aproximação ou vetore para a final.
+
+| Entrada | SBCF 16 | SBCF 34 | SBBH 13 | SBBH 31 |
+| :--- | :--- | :--- | :--- | :--- |
+| **Noroeste** (VULAD, REINA, NITGI, GEVMI, LUVSU) | BOGUP 1A → OSOMI | BOGUP 1B → CF199 | UMGIV 1A → EGUXA | UMGIV 1B → GERBO |
+| **Nordeste** (USVOL, ISNEM, OPTEB) | KUBLU 1A → AKPUV | KUBLU 1B → CF199 | — | — |
+| **Sul** (AROVA, KIBAP) | APORT 1A → CF153 | KIMUS 2B → VADON | ILMEP 1A → TEDIP | ILMEP 1B → GERBO |
+| **Leste e sudeste** (NIPDA, PULKU, TOKUR, DAKDA) | KUGUT 2A → CF172 | KIMUS 2B → VADON | NELOD 1A → TEDIP | NELOD 1B → TIDPA |
+
+Não há STAR do nordeste para SBBH: essas chegadas são vetoradas ou entram pela NELOD (NIPDA).
+
+### Esperas
+
+As esperas publicadas nas STAR (curso de aproximação e sentido das curvas):
+
+| Aeródromo | Fixo | STAR | Curso | Curvas |
+| :---: | :---: | :--- | :---: | :---: |
+| SBCF | **CF161** | BOGUP 1A | 146° | Esquerda |
+| SBCF | **CF137** | BOGUP 1B | 146° | Esquerda |
+| SBCF | **CF167** | KUBLU 1A | 242° | Direita |
+| SBCF | **CF141** | KUBLU 1B | 242° | Direita |
+| SBCF | **CF119** | APORT 1A | 044° | Direita |
+| SBCF | **CF151**, **CF036**, **CF142** | KIMUS 2B | 082°, 359°, 271° | Esquerda, esquerda, direita |
+| SBCF | **KUGUT** | KUGUT 2A | 342° | Direita |
+| SBBH | **BH156** | UMGIV 1A, 1B | 164° | Esquerda |
+| SBBH | **BH137** | ILMEP 1A | 052° | Esquerda |
+| SBBH | **BH152** | ILMEP 1B | 081° | Esquerda |
+| SBBH | **BH142**, **BH163** | NELOD 1A | 255°, 360° | Esquerda |
+| SBBH | **BH128**, **BH163** | NELOD 1B | 229°, 360° | Direita, esquerda |
+
+As arremetidas terminam em espera em **VADON** (SBCF 16, 8000 pés), **OSOMI** (SBCF 34, 7000 pés) e **PUMAT** (SBBH 31, 7000 pés). Na SBBH 13, a arremetida sobe para 8000 pés na proa 134 e aguarda instruções.
+
+### Aproximações mais usadas
+
+Procedimento de aproximação (IAC) normal de cada pista, a alternativa RNP e os de uso especial. O **IAF** é onde a STAR termina; a aproximação começa ali.
+
+=== "SBCF"
+    | Pista | Padrão | IAF | Alternativa RNP | Outros |
+    | :---: | :--- | :---: | :--- | :--- |
+    | **16** | **ILS X** (GNSS, RNP 1 ou RNAV 1) | OSOMI, AKPUV, TISLO | RNP Z | **Das STAR APORT e KUGUT:** ILS Y, RNP Y ou RNP X, a partir de CF153 ou CF172 (RF requerido). Sem GNSS: ILS Z ou LOC Z (arco DME de AKPUV e TISLO) e VOR |
+    | **34** | **ILS X** (GNSS, RNP 1 ou RNAV 1) | KUGUT, VADON | RNP Z | **Das STAR BOGUP e KUBLU:** ILS Y ou RNP Y, a partir de CF199 (RF requerido). Sem GNSS: ILS Z ou LOC Z e VOR (só por KUGUT) |
+
+    - As duas pistas têm ILS CAT I (DA 200 pés). A arremetida da 16 sobe para **8000 pés** e vai para VADON; a da 34 sobe para **7000 pés** e vai para OSOMI.
+    - As RNP X usam rampa de 2,8°; as Y e Z, de 3,0°. As cartas não dizem quando preferir uma ou outra.
+    - **NAV APV 16 e 34:** uso exclusivo dos F-39 (CAT E). Não autorize para outras aeronaves.
+
+=== "SBBH"
+    | Pista | Padrão | IAF | Alternativa | Outros |
+    | :---: | :--- | :---: | :--- | :--- |
+    | **13** | **RNP Z** (LNAV, rampa de 3,5°) | EGUXA, TEDIP | — | Sem GNSS: **LOC** (arco DME a partir de TEDIP). Não há ILS |
+    | **31** | **RNP A** (circular ou trajetória visual prescrita) | GERBO, TIDPA | — | Só circular (MDA 3390 pés); não há aproximação direta |
+
+    - Todas as IAC de SBBH são só para **CAT A, B e C**.
+    - Na **RNP A 31**, a aeronave em trajetória visual que arremete vai direto para BH037 (no mínimo 3500 pés), sobe para 7000 pés e espera em PUMAT.
+
+- **Sem GNSS:** as versões convencionais usam VOR, LOC e DME e servem para aeronaves que não podem voar RNAV.
+
+<small>Fonte: cartas IAC de SBCF e SBBH no AISWEB (AIRAC AMDT 2612A2). As cartas não dizem qual procedimento é o padrão; o critério usado aqui é ILS CAT I a partir do IAF em que a STAR termina, ou RNP onde não há ILS.</small>
+
+---
+
+## :material-airplane-takeoff: Saídas
+
+As SID também mudam com frequência e não são listadas uma a uma. Consulte a carta vigente na aba **Cartas Aeronáuticas**.
+
+- Todas as SID são **RNAV 1**, exceto a **OMNI** de cada aeródromo. A NICAR 1A e a EROGA 1B de SBBH exigem **GNSS**. Na OMNI a aeronave sobe na proa da pista até a altitude da carta e **aguarda instrução**: vetore assim que ela chamar.
+    - **SBCF OMNI:** proa 162 (RWY 16) ou 342 (RWY 34). Na 16, curva à direita a partir de 3300 pés e à esquerda só a partir de 4700 pés.
+    - **SBBH OMNI:** proa 134 até 5000 pés (RWY 13) ou 314 até 3600 pés (RWY 31), e depois curva para qualquer lado.
+- A SID depende da **pista em uso** e do **fixo de saída** do plano de voo.
+- As SID de **SBBH** são só para aeronaves **CAT A, B e C** e pedem gradientes de 6,1 a 6,5% no início.
+- Quem não puder cumprir as restrições de altitude ou o gradiente da SID avisa o ATC **antes da decolagem**.
+- Suba as saídas para o **nível de cruzeiro** sempre que possível: libere a subida acima das restrições da SID assim que não houver conflito com as chegadas.
+
+| Saída | SBCF 16 | SBCF 34 | SBBH 13 | SBBH 31 |
+| :--- | :--- | :--- | :--- | :--- |
+| **Oeste e sudoeste** (DEUCA, MIMIP, OLEAR) | BIXEM 1A; EKUBA 1C | MUKAN 1B | OPTUK 1A; UTMEB 1C (DEUCA, KONPO) | SIBON 1B |
+| **Norte** (GIMPO, PABES, RORIP) | ENLUN 1A (PABES, RORIP); BIXEM 1A (GIMPO); BUSUP 1C | ARSEB 1D; ISRUG 1B; ISLEX 1B (PABES) | ARMOM 1A | TRIVI 1B |
+| **Nordeste** (ANSEM, EGBIG, KADOR, TILTA) | ENLUN 1A | ISLEX 1B | ASBEG 1A | EROGA 1B |
+| **Leste** (MEXUS, UGULO, PANAS) | ENLUN 1A (MEXUS); NEBUS 1A (UGULO) | ISLEX 1B (MEXUS); OPTIV 1B (UGULO) | NICAR 1A | EROGA 1B |
+| **Sul** (GAZAR, MAVGU) | NEBUS 1A; KUGUT 1C | OPTIV 1B | OPTUK 1A; UTMEB 1C (GAZAR) | IVROD 1B |
+
+- **SID "baixas"** (BUSUP 1C, EKUBA 1C e KUGUT 1C em SBCF, UTMEB 1C em SBBH): limitam a aeronave a **8000 ou 9000 pés** no início da saída; acima disso, a subida depende de instrução do APP. As cartas não dizem quando usá-las no lugar da SID normal: é escolha do ATC.
+
+**Próximo órgão pela direção de saída:**
+
+- **Oeste, norte, nordeste e leste:** ACC Brasília.
+- **Sul e sudeste** (GAZAR, MAVGU, PANAS): ACC Curitiba. O limite das FIR passa pelo sul da TMA: parte do setor T4 já fica na FIR Curitiba.
+
+!!! question "Revisar"
+    A escolha entre a SID normal e a "baixa" (sufixo C) para o mesmo fixo não está escrita em nenhuma carta. O texto acima supõe uso a critério do APP; confirmar com a Gerência de Operações.
+
+---
+
+## :material-call-split: Circulação na TMA
+
+As STAR e as SID da TMA se cruzam em vários pontos. As cartas separam a maioria desses cruzamentos **na vertical**: a chegada passa por cima ou por baixo da saída graças às restrições de nível. Essa separação depende de as duas aeronaves cumprirem as restrições. Com **direto**, **vetor** ou **restrição cancelada**, ela pode acabar.
+
+Os mapas abaixo mostram as chegadas (linha cheia) e as saídas (tracejado) nas duas configurações, com os **pontos de conflito potencial**: cruzamentos em que os níveis previstos pelas cartas ficam a menos de 4000 pés um do outro.
+
+- :material-circle:{ style="color:#dc2626" } **Vermelho:** menos de 2000 pés. A separação vertical da carta é pequena; trate como conflito.
+- :material-circle:{ style="color:#ea580c" } **Laranja:** de 2000 a 4000 pés. Separado pela carta, mas a margem some com um direto ou uma subida liberada.
+
+=== "SBCF 16 · SBBH 13"
+    <figure markdown="span">
+      ![Circulação na TMA Belo Horizonte com SBCF 16 e SBBH 13: chegadas e saídas dos dois aeródromos e sete pontos de conflito potencial](img/sbwh-circulacao-16-13.svg){ loading=lazy }
+    </figure>
+
+    | Ponto | Chegada | Saída | Nível previsto (chegada / saída) |
+    | :---: | :--- | :--- | :--- |
+    | **1** | SBCF KUBLU 1A | SBCF BUSUP 1C | FL120 / FL120 |
+    | **2** | SBBH UMGIV 1A | SBCF EKUBA 1C | FL110 / FL125 |
+    | **3** | SBBH ILMEP 1A | SBBH OPTUK 1A | FL105 / FL125 |
+    | **4** | SBBH NELOD 1A | SBBH OPTUK 1A | 9000 FT / 9000 FT |
+    | **5** | SBBH NELOD 1A | SBBH UTMEB 1C, SBCF KUGUT 1C | 9500 FT / 7500 FT–FL110 |
+    | **6** | SBBH NELOD 1A | SBBH NICAR 1A | FL100 / FL105 |
+    | **7** | SBBH ILMEP 1A | SBBH UTMEB 1C | FL120 / 9000 FT |
+
+=== "SBCF 34 · SBBH 31"
+    <figure markdown="span">
+      ![Circulação na TMA Belo Horizonte com SBCF 34 e SBBH 31: chegadas e saídas dos dois aeródromos e dois pontos de conflito potencial](img/sbwh-circulacao-34-31.svg){ loading=lazy }
+    </figure>
+
+    | Ponto | Chegada | Saída | Nível previsto (chegada / saída) |
+    | :---: | :--- | :--- | :--- |
+    | **1** | SBBH ILMEP 1B, UMGIV 1B | SBBH EROGA 1B | 8000 FT / FL110 |
+    | **2** | SBBH NELOD 1B | SBBH EROGA 1B | FL100 / FL125 |
+
+!!! tip "Nos pontos de conflito"
+    - Antes de dar **direto** ou **cancelar restrição** a uma aeronave que passa por um ponto marcado, confira o tráfego no outro fluxo.
+    - Prefira manter as restrições da carta perto desses pontos e libere a subida ou a descida **depois** do cruzamento.
+    - Com as posições divididas, os pontos que ficam na divisa de dois setores pedem **coordenação** entre eles.
+    - Com SBCF 16 e SBBH 13, o sudeste da TMA (pontos 4 a 6) concentra as chegadas NELOD de SBBH e as saídas para o sul e o leste dos dois aeródromos.
+
+<small>Como os mapas são feitos: as rotas vêm das SID e STAR do pacote de setores. O nível previsto em cada cruzamento é uma **estimativa**: a chegada desce a 3° até a cabeceira e a saída sobe a 500 pés por NM, sempre presas às restrições das cartas (AIRAC AMDT 2612A2). Cruzamentos a menos de 5 NM da cabeceira ficam com a Torre e não aparecem.</small>
+
+---
+
+## :material-swap-horizontal: Transferências
+
+Regras gerais no [Manual de Coordenação e Transferência](../../../documentos/manuais/coordenacao-transferencia/02-transferencia.pt.md#quem-entrega-a-quem-e-quando). Na TMA-BH:
+
+| De | Para | Quando | Como a aeronave chega |
+| :--- | :--- | :--- | :--- |
+| **ACC** | **APP** | No limite da TMA, sobre o fixo de entrada da STAR | Autorizada na STAR, no nível de [transferência](#pontos-e-niveis-de-transferencia) do fixo |
+| **APP** | **ACC** | Ao se aproximar do limite da TMA (lateral ou FL195) | Na SID, subindo para o nível de cruzeiro sempre que possível |
+| **APP** | **TWR** | Estabilizada na final, em torno de **8 a 10 NM** da cabeceira | Separada da aeronave à frente na final |
+| **TWR** | **APP** | Logo após a decolagem | Na SID ou na proa da OMNI |
+| **Setor** | **Final** (`*_F_APP`) | Ao descer abaixo de FL110 (SBCF) ou FL090 (SBBH) perto do aeródromo | Na STAR, com a sequência montada |
+
+- Em SBCF, a Torre só manda chamar o APP quando instrui na decolagem. A chamada inicial é **só** "Controle Belo Horizonte, [indicativo]", sem mais nada[^ad20-cf].
+- Em SBCF, turbo-hélices e aviões a pistão esperam **vetor** ou **direto** para um fixo logo após a decolagem[^ad20-cf].
+
+### Pontos e níveis de transferência
+
+Chegadas para o APP Belo Horizonte. O órgão que entrega autoriza a descida para o **nível da tabela** e transfere a aeronave **sobre o fixo**; dali em diante, o APP continua a descida pela STAR.
+
+<figure markdown="span">
+  ![Mapa da TMA Belo Horizonte com os fixos de transferência das chegadas: ACC Brasília em BOGUP, UMGIV, KUBLU, APORT, ILMEP e NIPDA; ACC Curitiba em CF036 e BH163, cada um com o nível de descida por destino](img/sbwh-transferencias.svg){ loading=lazy }
+  <figcaption>Cada seta é um fixo de transferência, na cor do órgão que entrega. Abaixo do fixo, o destino e o nível para o qual a descida já vem autorizada.</figcaption>
+</figure>
+
+| De | Fixo | Destino | Descida autorizada para | STAR |
+| :--- | :---: | :---: | :---: | :--- |
+| **ACC Brasília** (`SBBS_CTR`) | **BOGUP** | SBCF 16 | **FL140** | BOGUP 1A |
+| **ACC Brasília** (`SBBS_CTR`) | **BOGUP** | SBCF 34 | **FL160** | BOGUP 1B |
+| **ACC Brasília** (`SBBS_CTR`) | **UMGIV** | SBBH | **FL150** | UMGIV 1A, 1B |
+| **ACC Brasília** (`SBBS_CTR`) | **KUBLU** | SBCF | **FL190** | KUBLU 1A, 1B |
+| **ACC Brasília** (`SBBS_CTR`) | **APORT** | SBCF | **FL190** | APORT 1A, KIMUS 2B |
+| **ACC Brasília** (`SBBS_CTR`) | **ILMEP** | SBBH | **FL160** | ILMEP 1A, 1B |
+| **ACC Brasília** (`SBBS_CTR`) | **NIPDA** | SBCF 16 | **FL150** | KUGUT 2A |
+| **ACC Brasília** (`SBBS_CTR`) | **NIPDA** | SBCF 34 | **FL120** | KIMUS 2B |
+| **ACC Brasília** (`SBBS_CTR`) | **NIPDA** | SBBH 13 | **10000 FT** | NELOD 1A |
+| **ACC Brasília** (`SBBS_CTR`) | **NIPDA** | SBBH 31 | **FL170** | NELOD 1B |
+| **ACC Curitiba** (`SBCW_CTR`) | **CF036** | SBCF | **FL150** | KUGUT 2A, KIMUS 2B (por TOKUR) |
+| **ACC Curitiba** (`SBCW_CTR`) | **BH163** | SBBH | **10000 FT** | NELOD 1A, 1B (por DAKDA) |
+
+As saídas não têm nível de transferência: o APP sobe a aeronave para o **nível de cruzeiro** sempre que possível e a transfere ao se aproximar do limite da TMA.
+
+!!! question "Revisar"
+    Não há carta de acordo publicada para a TMA-BH. Os níveis da tabela saem da **primeira restrição da STAR** no fixo ou logo depois dele, limitados a **FL190** (o topo da TMA é FL195). Confirmar com a Gerência de Operações.
+
+### Diretos nas saídas
+
+As SID terminam nos fixos abaixo, fora da TMA. Para acelerar o fluxo, o APP pode autorizar **direto** para eles quando o tráfego permitir; a aeronave deixa a SID e é transferida ao órgão da tabela ao se aproximar do limite da TMA.
+
+<figure markdown="span">
+  ![Mapa da TMA Belo Horizonte com os fixos de saída: DEUCA, MIMIP, OLEAR, GIMPO, PABES, RORIP, ANSEM, EGBIG, KADOR, TILTA, MEXUS e UGULO para o ACC Brasília; PANAS, GAZAR e MAVGU para o ACC Curitiba, cada um com os aeródromos de origem](img/sbwh-diretos-saidas.svg){ loading=lazy }
+  <figcaption>Cada seta sai da TMA para um fixo de saída, na cor do órgão que recebe. Abaixo do fixo, os aeródromos cujas saídas passam por ele.</figcaption>
+</figure>
+
+| Para | Fixo | Origem | SID |
+| :--- | :---: | :---: | :--- |
+| **ACC Brasília** (`SBBS_CTR`) | **DEUCA** | SBCF, SBBH | SBCF BIXEM 1A, EKUBA 1C, MUKAN 1B; SBBH OPTUK 1A, SIBON 1B, UTMEB 1C |
+| **ACC Brasília** (`SBBS_CTR`) | **MIMIP** | SBCF, SBBH | SBCF BIXEM 1A, EKUBA 1C, MUKAN 1B; SBBH OPTUK 1A, SIBON 1B |
+| **ACC Brasília** (`SBBS_CTR`) | **OLEAR** | SBCF, SBBH | SBCF BIXEM 1A, EKUBA 1C, MUKAN 1B; SBBH OPTUK 1A, SIBON 1B |
+| **ACC Brasília** (`SBBS_CTR`) | **GIMPO** | SBCF, SBBH | SBCF BIXEM 1A, ISRUG 1B; SBBH ARMOM 1A, TRIVI 1B |
+| **ACC Brasília** (`SBBS_CTR`) | **PABES** | SBCF, SBBH | SBCF ARSEB 1D, BUSUP 1C, ENLUN 1A, ISLEX 1B; SBBH ARMOM 1A, TRIVI 1B |
+| **ACC Brasília** (`SBBS_CTR`) | **RORIP** | SBCF, SBBH | SBCF ARSEB 1D, BUSUP 1C, ENLUN 1A, ISRUG 1B; SBBH ARMOM 1A, TRIVI 1B |
+| **ACC Brasília** (`SBBS_CTR`) | **ANSEM** | SBCF, SBBH | SBCF ENLUN 1A, ISLEX 1B; SBBH ASBEG 1A, EROGA 1B |
+| **ACC Brasília** (`SBBS_CTR`) | **EGBIG** | SBCF, SBBH | SBCF ENLUN 1A, ISLEX 1B; SBBH ASBEG 1A, EROGA 1B |
+| **ACC Brasília** (`SBBS_CTR`) | **KADOR** | SBCF, SBBH | SBCF ENLUN 1A, ISLEX 1B; SBBH ASBEG 1A, EROGA 1B |
+| **ACC Brasília** (`SBBS_CTR`) | **TILTA** | SBCF | SBCF ENLUN 1A |
+| **ACC Brasília** (`SBBS_CTR`) | **MEXUS** | SBCF, SBBH | SBCF ENLUN 1A, ISLEX 1B; SBBH EROGA 1B, NICAR 1A |
+| **ACC Brasília** (`SBBS_CTR`) | **UGULO** | SBCF, SBBH | SBCF NEBUS 1A, OPTIV 1B; SBBH EROGA 1B, NICAR 1A |
+| **ACC Curitiba** (`SBCW_CTR`) | **PANAS** | SBBH | SBBH EROGA 1B, NICAR 1A |
+| **ACC Curitiba** (`SBCW_CTR`) | **GAZAR** | SBCF, SBBH | SBCF KUGUT 1C, NEBUS 1A, OPTIV 1B; SBBH IVROD 1B, OPTUK 1A, UTMEB 1C |
+| **ACC Curitiba** (`SBCW_CTR`) | **MAVGU** | SBCF, SBBH | SBCF KUGUT 1C, NEBUS 1A, OPTIV 1B; SBBH IVROD 1B, OPTUK 1A |
+
+- Dê o direto só quando o fixo estiver no plano de voo da aeronave.
+- Antes do direto, confira os [pontos de conflito](#circulacao-na-tma) com as chegadas: o direto tira a aeronave das restrições da SID.
+- A UTMEB 1C também termina em **KONPO**, dentro da TMA, a sudoeste; dali a aeronave segue na aerovia.
+
+---
+
+## :material-speedometer: Velocidades e separação
+
+| Situação | Valor |
+| :--- | :--- |
+| Abaixo de FL100 | **250 kt** no máximo |
+| Pernas em curva (RF) das ILS Y e RNP de SBCF | **210 kt** no máximo (carta) |
+| Separação radar | **5 NM** ou **1000 pés** |
+| IFR na final RNP ou na saída das RWY 13/31 de SBBH × VFR nas REA e REH | Separação composta **2,5 NM × 500 pés**, só em VMC[^enr21] |
+
+A separação composta de SBBH não vale com degradação da frequência (TWR ou APP do setor) ou perda do contato radar, e **as SID OMNI não podem ser usadas** enquanto ela estiver sendo aplicada[^enr21].
+
+---
+
+## :material-clipboard-text-outline: Procedimentos especiais
+
+- **Arremetida fora do perfil em SBCF, com falha de comunicação:** subir para **8800 pés** (RWY 16) ou **6200 pés** (RWY 34) e voar para o IAF do procedimento em uso[^ad22-cf].
+- **Gradientes em SBCF 16:** a aeronave que arremete fora do perfil mantém no mínimo **2,7% até 8300 pés**; a que deixa o perfil da SID por instrução do ATC mantém no mínimo **3,6% até 6700 pés**[^ad22-cf].
+- **Planos AFIL:** o APP Belo Horizonte não aceita AFIL de aeronaves que decolam de aeródromos sem órgão ATS dentro da TMA e das CTR. Quem vai entrar no espaço controlado apresenta o plano antes[^ad22-cf].
+- **SBCF:** proibida a operação de aeronave sem rádio ou sem transponder, de planadores e de ultraleves motorizados[^ad20-cf].
+- **SBCF 34:** na aproximação, não confundir com SBLS, à direita da trajetória.
+
+---
+
 ## :material-airplane: Circulação VFR
 
 !!! abstract "Documentos de navegação visual"
@@ -135,7 +487,7 @@ Leia de baixo para cima: com a posição desconectada, o espaço aéreo passa pa
     - **Recomendadas** (classe D): ALFA a JULIET, perto dos aeródromos. O piloto chama o APP **antes de entrar** e só entra autorizado.
     - **Obrigatórias** (classe G): KILO a YANKEE, na periferia. Coordenação em FCA, sem vigilância ATS; o APP pode ser só monitorado.
 - **No mundo real**, o VFR fala com o APP-BH em **120.200** (primária) ou **128.550** (secundária), que também dão FIS e QNH.
-- **No pacote**, só existe `SBWH_APP` (**129.100**), que atende todo o VFR das REA e REH controladas. O piloto chama a posição **on-line**, não a frequência do mundo real. Sem o APP, quem assume é a próxima posição na [cobertura](#cobertura-top-down).
+- **No pacote** não há setor visual: a TMA Belo Horizonte 2 e as CTR, onde ficam as REA e REH, são do `SBWH_APP` (**129.100**). Acima de 5500 pés, o VFR nas REA está num setor T e fala com ele, se estiver aberto. O piloto chama a posição **on-line**, não a frequência do mundo real. Sem o APP, quem assume é a próxima posição na [cobertura](#cobertura-top-down).
 - Nas REA e REH classe D, o APP separa **IFR de VFR** e dá **informação de tráfego** entre VFR. Nos trechos classe G não há serviço de vigilância.
 
 ### Regras gerais para o VFR
@@ -330,17 +682,22 @@ Coordenação, PR-MWN, REA OSCAR, posição IBIRITÉ, mantendo 6000 pés, proa C
 - A CTR Belo Horizonte exclui a CTR Confins.
 - SBLS é aeródromo militar (PAMALS); a aviação civil depende de autorização do diretor do PAMALS.
 - As ATZs não têm classe publicada na AIP (ENR 2.2).
-- Volumes e mapa seguem o Projeto TMA-BH ([AIC N 25/26](https://publicacoes.decea.mil.br/publicacao/aic-n-2526){ target="_blank" }), em vigor na AIRAC de 26 NOV 2026, que também revisa as SID, STAR e IAC. O pacote de setores da VATSIM ainda pode trazer os contornos antigos da TMA e das CTR.
+- Volumes, setores e mapa seguem o Projeto TMA-BH ([AIC N 25/26](https://publicacoes.decea.mil.br/publicacao/aic-n-2526){ target="_blank" }), em vigor na AIRAC de 26 NOV 2026, que também revisou as SID, STAR e IAC. O pacote de setores SBBS de 28 NOV 2026 traz os mesmos limites laterais da AIP para a TMA, as CTR e as ATZ, e a setorização do APP.
 
 ---
 
 Voltar para a [visão geral das terminais](index.pt.md) da FIR Brasília.
 
 [^pacote]: Frequência no pacote de setores da VATSIM Brasil.
+[^amdt]: AIP Brasil, AMDT AIRAC 2612A1 (26 NOV 2026), ENR 2.1 e ENR 2.2.
+[^cartas]: Cartas STAR, SID e IAC de SBCF e SBBH no [AISWEB](https://aisweb.decea.mil.br/?i=aerodromos&codigo=SBCF){ target="_blank" } (AIRAC AMDT 2612A2, 26 NOV 2026).
+[^ad20-cf]: [AIP Brasil, AD 2 SBCF 2.20](https://aisweb.decea.mil.br/?i=publicacoes&p=aip){ target="_blank" }, regulamentos do aeroporto (AMDT 2612A1).
+[^ad22-cf]: [AIP Brasil, AD 2 SBCF 2.22](https://aisweb.decea.mil.br/?i=publicacoes&p=aip){ target="_blank" }, procedimentos de voo (AMDT 2612A1).
+[^enr21]: [AIP Brasil, ENR 2.1](https://aisweb.decea.mil.br/?i=publicacoes&p=aip){ target="_blank" }, TMA Belo Horizonte, e AD 2 SBBH 2.22 (AMDT 2612A1).
 [^aic2726]: [AIC N 27/26](https://publicacoes.decea.mil.br/publicacao/aic-n-2726){ target="_blank" }, itens 2 a 5 e Anexos A e B.
 
 <!--
-Daqui pra baixo, é o mapa. Contornos da AIP AMDT 2612A1 (ENR 2.1 e 2.2, 26 NOV 2026, Projeto TMA-BH), em [longitude, latitude]. A Belo Horizonte 1 é a união dos setores 01 a 04.
+Daqui pra baixo, é o mapa. Contornos da AIP AMDT 2612A1 (ENR 2.1 e 2.2, 26 NOV 2026, Projeto TMA-BH), em [longitude, latitude]. A Belo Horizonte 1 é a união dos setores. Setores do pacote SBBS de 28 NOV 2026 (iguais aos da AIP): cada setor T é o setor elementar inteiro (com a parte das finais), e cada final é a união das suas partes nos setores T.
 -->
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
@@ -401,7 +758,7 @@ var grupoTma = L.featureGroup();
 var grupoCtr = L.featureGroup();
 
 // Setores do APP (só nas TMAs setorizadas), agrupados por posição
-const setores = [];
+const setores = [{"posicao": "SBWH_T1_APP", "freq": "119.300", "lim": "5500 FT – FL195", "contorno": [[-44.16444, -19.81056], [-44.47194, -20.34583], [-44.55556, -20.19194], [-44.60111, -20.065], [-44.73611, -19.685], [-44.77083, -19.5875], [-44.72806, -19.43556], [-44.645, -19.21556], [-44.075, -19.54], [-44.03028, -19.59417], [-43.92028, -19.72722]]}, {"posicao": "SBWH_T2_APP", "freq": "119.300", "lim": "5500 FT – FL195", "contorno": [[-44.03028, -19.59417], [-44.075, -19.54], [-44.645, -19.21556], [-44.61139, -19.12611], [-44.42583, -18.99861], [-44.28361, -18.93917], [-44.12167, -18.87139], [-43.97444, -18.87472], [-43.82583, -18.89306], [-43.58333, -18.92278], [-43.53639, -18.96222]]}, {"posicao": "SBWH_T3A_APP", "freq": "119.650", "lim": "5500 FT – FL195", "contorno": [[-43.92028, -19.72722], [-44.03028, -19.59417], [-43.53639, -18.96222], [-43.45528, -19.04167], [-43.37333, -19.13806], [-43.25278, -19.27972], [-43.16389, -19.52056]]}, {"posicao": "SBWH_T3B_APP", "freq": "120.200", "lim": "5500 FT – FL195", "contorno": [[-43.70556, -19.98583], [-43.92028, -19.72722], [-43.16389, -19.52056], [-43.11694, -19.65639], [-43.13528, -19.97417], [-43.15722, -20.01389]]}, {"posicao": "SBWH_T4_APP", "freq": "128.550", "lim": "5500 FT – FL195", "contorno": [[-43.15722, -20.01389], [-43.23472, -20.15444], [-43.4575, -20.49667], [-43.86639, -20.55944], [-44.33528, -20.48639], [-44.43556, -20.41278], [-44.47194, -20.34583], [-44.16444, -19.81056], [-43.92028, -19.72722], [-43.70556, -19.98583]]}, {"posicao": "SBBH_F_APP", "freq": "120.200", "lim": "5500 FT – FL090", "contorno": [[-44.05639, -19.78806], [-43.93972, -19.83], [-43.58056, -19.95833], [-43.62333, -20.18111], [-44.02278, -20.03889], [-44.07917, -20.01861], [-44.29056, -20.03139], [-44.38167, -19.78722], [-44.07278, -19.77028]]}, {"posicao": "SBCF_F_APP", "freq": "119.100", "lim": "5500 FT – FL110", "contorno": [[-43.58056, -19.95833], [-43.93972, -19.83], [-44.05639, -19.78806], [-44.07278, -19.77028], [-44.09833, -19.74194], [-44.34556, -19.4675], [-44.08472, -19.25639], [-43.8375, -19.53028], [-43.73417, -19.64417], [-43.53389, -19.71583]]}];
 const paletaSetores = ['#60a5fa', '#f472b6', '#a3e635', '#fb923c', '#a78bfa', '#2dd4bf', '#fbbf24', '#f87171', '#34d399', '#e879f9', '#38bdf8', '#fda4af', '#818cf8'];
 var grupoSetores = L.featureGroup();
 setores.forEach(function (s, k) {
@@ -409,6 +766,38 @@ setores.forEach(function (s, k) {
     L.polygon(s.contorno.map(paraLatLng), { color: cor, fillColor: cor, weight: 2, fillOpacity: 0.2 })
         .bindPopup('<b>' + s.posicao + '</b><br>' + s.freq + ' MHz<br>' + s.lim)
         .addTo(grupoSetores);
+});
+
+// Posições combinadas (tabela "Posições combinadas"): cada uma vira uma camada com a área consolidada
+const combinadas = {
+    "SBWH_APP": { "freq": "129.100", "assume": ["SBWH_T1_APP", "SBWH_T2_APP", "SBWH_T3A_APP", "SBWH_T3B_APP", "SBWH_T4_APP", "SBBH_F_APP", "SBCF_F_APP"], "cor": "#38bdf8" }
+};
+function expandir(posicao) {
+    if (!combinadas[posicao]) return [posicao];
+    return combinadas[posicao].assume.reduce(function (r, p) { return r.concat(expandir(p)); }, []);
+}
+function pes(t) {
+    return t.indexOf('FL') === 0 ? 100 * parseInt(t.slice(2), 10) : parseInt(t, 10);
+}
+function nivel(ft) {
+    return ft >= 10000 ? 'FL' + String(ft / 100).padStart(3, '0') : ft + ' FT';
+}
+var gruposCombinados = {};
+Object.keys(combinadas).forEach(function (nome) {
+    var c = combinadas[nome];
+    var membros = setores.filter(function (s) { return expandir(nome).indexOf(s.posicao) >= 0; });
+    var lim = membros.map(function (s) { return s.lim.split(' – ').map(pes); });
+    var texto = nivel(Math.min.apply(null, lim.map(function (l) { return l[0]; }))) + ' – ' +
+        nivel(Math.max.apply(null, lim.map(function (l) { return l[1]; })));
+    // Polígonos opacos da mesma cor num painel próprio, com a transparência no painel: as divisas internas somem
+    var grupo = L.featureGroup();
+    membros.forEach(function (s) {
+        L.polygon(s.contorno.map(paraLatLng), { pane: 'comb-' + nome, color: c.cor, fillColor: c.cor, weight: 2, fillOpacity: 1 })
+            .bindPopup('<b>' + nome + '</b><br>' + c.freq + ' MHz<br>' + texto + '<br>Assume ' +
+                membros.map(function (m) { return m.posicao; }).join(', '))
+            .addTo(grupo);
+    });
+    gruposCombinados[nome] = grupo;
 });
 
 volumes.forEach(function (v) {
@@ -499,17 +888,26 @@ var mapa = L.map('mapa-tma', {
 
 mapa.fitBounds(grupoTma.getBounds().extend(grupoCtr.getBounds()), { padding: [20, 20] });
 
-L.control.layers({
-    "Claro": tileMapaClaro,
-    "Escuro": tileMapaEscuro,
-    "Arcgis Satélite": tileMapaSatelite
-}, {
+var camadas = {
     "TMAs": grupoTma,
     "CTRs": grupoCtr,
     "Limite da FIR": grupoFir,
     "Corredores visuais (REA)": grupoRea,
-    "Rotas de helicópteros (REH)": grupoReh
-}).addTo(mapa);
+    "Rotas de helicópteros (REH)": grupoReh,
+    "Setores do APP (elementares)": grupoSetores
+};
+Object.keys(gruposCombinados).forEach(function (nome) {
+    // Dentro do overlayPane, que o CSS do Leaflet protege do max-width do tema
+    var painel = mapa.createPane('comb-' + nome, mapa.getPane('overlayPane'));
+    painel.style.opacity = 0.35;
+    camadas['Combinada ' + nome] = gruposCombinados[nome];
+});
+
+L.control.layers({
+    "Claro": tileMapaClaro,
+    "Escuro": tileMapaEscuro,
+    "Arcgis Satélite": tileMapaSatelite
+}, camadas).addTo(mapa);
 
 // Rótulos dos corredores só com zoom suficiente para não embolar
 function detalheRea() {
