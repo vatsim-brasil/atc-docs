@@ -59,7 +59,7 @@ The **Helicopter routes (REH)** layer (23 routes) is off by default. Solid lines
 
 | Volume | Limits | Class |
 | --- | --- | :---: |
-| Belo Horizonte 2 | 4100 FT – 5500 FT | <span class="classe-badge classe-c">C</span> |
+| [Belo Horizonte 2](#vfr-circulation) (Visual sector) | 4100 FT – 5500 FT | <span class="classe-badge classe-c">C</span> |
 | Belo Horizonte 1 | 5500 FT – FL195 | <span class="classe-badge classe-a">A</span> <span class="classe-badge classe-c">C</span> |
 | Belo Horizonte CTR | GND – 5500 FT | <span class="classe-badge classe-c">C</span> |
 | Confins CTR | GND – 5500 FT | <span class="classe-badge classe-d">D</span> |
@@ -74,7 +74,7 @@ The APP is split into sectors, each with its own position and frequency in the p
 Pick an area in the list: the whole TMA (one position for everything), a combined position or an elementary sector. The area is filled, with its vertical limits below the name; the rest of the TMA is grey. Hatched: the part of the sector that belongs to a final below the final's ceiling (FL090 at SBBH, FL110 at SBCF).
 
 <div class="setor-viewer" data-lang="en" markdown="block">
-<figure data-grupo="total" data-titulo="SBWH_APP" data-info="129.100 · takes over SBWH_N_APP, SBWH_S_APP" markdown="span">
+<figure data-grupo="total" data-titulo="SBWH_APP" data-info="129.100 · takes over SBWH_N_APP, SBWH_S_APP, SBWH_V_APP" markdown="span">
   ![Combined position SBWH_APP: the whole Belo Horizonte TMA](img/sbwh-comb-app.svg){ loading=lazy }
 </figure>
 
@@ -124,20 +124,18 @@ Pick an area in the list: the whole TMA (one position for everything), a combine
 | **T4** | `SBWH_T4_APP` | **128.575** | 5500 FT – FL195 | **South feeder**: arrivals from the south and southeast (APORT, ILMEP, CF036, BH163) and departures to the south (GAZAR, MAVGU) |
 | **FCF** | `SBCF_F_APP` | **119.100** | 5500 FT – FL110 | **Final** for SBCF (and SBLS), along the 16/34 axis |
 | **FBH** | `SBBH_F_APP` | **120.200** | 5500 FT – FL090 | **Final** for SBBH, along the 13/31 axis |
+| **V** | `SBWH_V_APP` | **120.225** | 4100 FT – 5500 FT | **Visual sector**: Belo Horizonte TMA 2 and the VFR corridors |
 
 - **Feeder:** receives arrivals from the ACC, builds the sequence and hands the aircraft to the final already spaced and descending. It also handles the departures that cross it. In the TMA-BH all T sectors go from 5500 ft to FL195; there is no separate high layer.
 - **Final:** receives from the feeders, adjusts the spacing on final and transfers to the Tower. The Confins final goes up to **FL110** and the Pampulha final up to **FL090**; above that, the area belongs to the sector below.
 - **Final closed:** the part of the final inside each T sector goes to that sector and, with it closed, to its combined position (FBH, for example, is split between T1, under `SBWH_N_APP`, and T3B and T4, under `SBWH_S_APP`).
-- **Belo Horizonte TMA 2** (4100 to 5500 ft), where the REAs and REHs are, has no sector of its own: it belongs to `SBWH_APP` (see [VFR circulation](#vfr-circulation)).
-
-!!! question "To review"
-    - With `SBWH_APP` offline, **Belo Horizonte TMA 2** goes straight to the ACC (`SBBS_E_CTR`), even with T sectors or the N and S combined positions open.
+- **Visual sector:** controls VFR traffic on the REAs and REHs of Belo Horizonte TMA 2 (4100 to 5500 ft), below the other sectors. It doesn't show in the selector above because it is on another layer; see [VFR circulation](#vfr-circulation) and the **Visual corridors (REA)** layer on the map.
 
 ### Combined positions
 
 | Position | Frequency | Takes over |
 | --- | --- | --- |
-| `SBWH_APP` | **129.100** | `SBWH_N_APP`, `SBWH_S_APP` |
+| `SBWH_APP` | **129.100** | `SBWH_N_APP`, `SBWH_S_APP`, `SBWH_V_APP` |
 | `SBWH_N_APP` | **119.650** | `SBWH_T1_APP`, `SBWH_T2_APP`, `SBWH_T3A_APP` |
 | `SBWH_S_APP` | **128.550** | `SBWH_T3B_APP`, `SBWH_T4_APP` |
 
@@ -192,12 +190,12 @@ Read from bottom to top: when a position is offline, the airspace falls to the n
 
 ## :material-account-group-outline: Opening positions
 
-The package splits the TMA into seven sectors, but on the network there is almost always a single controller, on `SBWH_APP`. Opening sectors follows the VATSIM Brasil [ATC Sector Opening Policy](https://vatsim.com.br/documentos/politica-de-abertura-de-setores-atc){ target="_blank" }.
+The package splits the TMA into seven sectors and a visual sector, but on the network there is almost always a single controller, on `SBWH_APP`. Opening sectors follows the VATSIM Brasil [ATC Sector Opening Policy](https://vatsim.com.br/documentos/politica-de-abertura-de-setores-atc){ target="_blank" }.
 
 !!! warning "There is no formal opening sequence"
     The sectors to open are set by the **Operations Department**, under the policy. Do not open a sector or a combined position on your own just because traffic has picked up.
 
-With any combination open, each position takes over the sectors of the closed positions below it: `SBWH_N_APP` the west, north and northeast (T1, T2, T3A), `SBWH_S_APP` the east and south (T3B, T4), and `SBWH_APP` everything (see [APP Sectorization](#app-sectorization), [Combined positions](#combined-positions) and the [coverage](#top-down-coverage) diagram).
+With any combination open, each position takes over the sectors of the closed positions below it: `SBWH_N_APP` the west, north and northeast (T1, T2, T3A), `SBWH_S_APP` the east and south (T3B, T4), `SBWH_V_APP` Belo Horizonte TMA 2, and `SBWH_APP` everything (see [APP Sectorization](#app-sectorization), [Combined positions](#combined-positions) and the [coverage](#top-down-coverage) diagram).
 
 ### Lagoa Santa inside the TMA
 
@@ -498,7 +496,7 @@ The SBBH composite separation does not apply with degraded frequency (TWR or the
     - **Recommended** (class D): ALFA to JULIET, close to the aerodromes. The pilot calls the APP **before entering** and enters only when cleared.
     - **Mandatory** (class G): KILO to YANKEE, around the edge. Coordination on an FCA, no ATS surveillance; the APP may just be monitored.
 - **In the real world**, VFR traffic talks to Belo Horizonte APP on **120.200** (primary) or **128.550** (secondary), which also give FIS and QNH.
-- **In the package** there is no visual sector: Belo Horizonte TMA 2 and the CTRs, where the REAs and REHs are, belong to `SBWH_APP` (**129.100**). Above 5500 ft, VFR traffic on the REAs is inside a T sector and talks to it, if it is open. Pilots call the position that is **online**, not the real-world frequency. Without the APP, the next position in the [coverage](#top-down-coverage) takes over.
+- **On the network**, VFR traffic in Belo Horizonte TMA 2 talks to the **Visual sector** (`SBWH_V_APP`, **120.225**); without it, to `SBWH_APP` (**129.100**). In the CTRs, the Tower handles it. Above 5500 ft, VFR traffic on the REAs is inside a T sector and talks to it, if it is open. Pilots call the position that is **online**, not the real-world frequency. Without the APP, the next position in the [coverage](#top-down-coverage) takes over.
 - On class D REAs and REHs, the APP separates **IFR from VFR** and gives **traffic information** between VFR flights. Class G segments have no surveillance service.
 
 ### General VFR rules
@@ -747,7 +745,7 @@ const cores = {"A": "#f87171", "C": "#fbbf24", "D": "#2dd4bf", "\u2014": "#94a3b
 
 const volumes = [
     {"tipo": "tma", "id": "SBWH", "nome": "Belo Horizonte 1", "posicao": "SBWH_APP", "freq": "129.100", "lim": "5500 FT – FL195", "classe": "A/C", "link": "", "contorno": [[-44.645, -19.21556], [-44.72806, -19.43556], [-44.77083, -19.5875], [-44.73611, -19.685], [-44.60111, -20.065], [-44.55556, -20.19194], [-44.47194, -20.34583], [-44.43556, -20.41278], [-44.33528, -20.48639], [-43.86639, -20.55944], [-43.4575, -20.49667], [-43.23472, -20.15444], [-43.15722, -20.01389], [-43.13528, -19.97417], [-43.11694, -19.65639], [-43.16389, -19.52056], [-43.25278, -19.27972], [-43.37333, -19.13806], [-43.45528, -19.04167], [-43.53639, -18.96222], [-43.58333, -18.92278], [-43.82583, -18.89306], [-43.97444, -18.87472], [-44.12167, -18.87139], [-44.28361, -18.93917], [-44.42583, -18.99861], [-44.61139, -19.12611]]},
-    {"tipo": "tma", "id": "SBWH", "nome": "Belo Horizonte 2", "posicao": "SBWH_APP", "freq": "129.100", "lim": "4100 FT – 5500 FT", "classe": "C", "link": "", "contorno": [[-44.320556, -19.979444], [-43.980556, -19.929167], [-43.946667, -20.048889], [-43.793611, -20.103611], [-43.522778, -19.902222], [-43.486667, -19.501944], [-43.943056, -19.166111], [-44.239444, -19.225], [-44.379444, -19.294444], [-44.414444, -19.517222], [-44.418056, -19.577222], [-44.391667, -19.6675], [-44.379722, -19.716667], [-44.355833, -19.839722], [-44.341389, -19.895556]]},
+    {"tipo": "tma", "id": "SBWH", "nome": "Belo Horizonte 2", "posicao": "SBWH_V_APP", "freq": "120.225", "lim": "4100 FT – 5500 FT", "classe": "C", "link": "", "contorno": [[-44.320556, -19.979444], [-43.980556, -19.929167], [-43.946667, -20.048889], [-43.793611, -20.103611], [-43.522778, -19.902222], [-43.486667, -19.501944], [-43.943056, -19.166111], [-44.239444, -19.225], [-44.379444, -19.294444], [-44.414444, -19.517222], [-44.418056, -19.577222], [-44.391667, -19.6675], [-44.379722, -19.716667], [-44.355833, -19.839722], [-44.341389, -19.895556]]},
     {"tipo": "ctr", "id": "SBWH", "nome": "Confins CTR", "posicao": "SBCF_TWR", "freq": "118.200", "lim": "GND – 5500 FT", "classe": "D", "link": "", "contorno": [[-43.965833, -19.39], [-44.199444, -19.581389], [-43.988056, -19.810833], [-43.852222, -19.793889], [-43.694167, -19.739444], [-43.657778, -19.725278]]},
     {"tipo": "ctr", "id": "SBWH", "nome": "Belo Horizonte CTR", "posicao": "SBBH_TWR", "freq": "118.000", "lim": "GND – 5500 FT", "classe": "C", "link": "", "contorno": [[-44.199444, -19.581389], [-43.988056, -19.810833], [-43.852222, -19.793889], [-43.694167, -19.739444], [-43.657778, -19.725278], [-43.7525, -19.944722], [-43.854444, -19.993056], [-43.9475, -19.979444], [-43.959167, -19.938333], [-44.18, -19.859167]]},
     {"tipo": "ctr", "id": "SBWH", "nome": "Confins ATZ", "posicao": "SBCF_TWR", "freq": "118.200", "lim": "GND – 4500 FT", "classe": "—", "link": "", "contorno": [[-43.973889, -19.509722], [-43.888889, -19.601667], [-43.935278, -19.64], [-43.939722, -19.652222], [-43.899167, -19.696389], [-43.951667, -19.738333], [-44.083056, -19.596389]]},
@@ -791,7 +789,7 @@ setores.forEach(function (s, k) {
 
 // Combined positions ("Combined positions" table): each one becomes a layer with the consolidated area
 const combinadas = {
-    "SBWH_APP": { "freq": "129.100", "assume": ["SBWH_N_APP", "SBWH_S_APP"], "cor": "#38bdf8" },
+    "SBWH_APP": { "freq": "129.100", "assume": ["SBWH_N_APP", "SBWH_S_APP", "SBWH_V_APP"], "cor": "#38bdf8" },
     "SBWH_N_APP": { "freq": "119.650", "assume": ["SBWH_T1_APP", "SBWH_T2_APP", "SBWH_T3A_APP"], "cor": "#f472b6" },
     "SBWH_S_APP": { "freq": "128.550", "assume": ["SBWH_T3B_APP", "SBWH_T4_APP"], "cor": "#60a5fa" }
 };
