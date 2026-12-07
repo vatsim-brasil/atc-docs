@@ -105,7 +105,8 @@ def _eh_entrada(file):
 
 def _git(*args):
     return subprocess.run(
-        ["git", *args], capture_output=True, text=True, check=True
+        # git emite UTF-8; sem encoding explícito o Windows decodifica em cp1252
+        ["git", *args], capture_output=True, encoding="utf-8", check=True
     ).stdout
 
 
