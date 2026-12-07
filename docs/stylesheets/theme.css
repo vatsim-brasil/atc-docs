@@ -929,51 +929,177 @@ body {
   color: var(--color-on-ink-muted);
 }
 
-.md-footer-meta {
-  background: var(--md-footer-bg-color--dark);
+/* Rodapé no estilo do site da VATBRZ: marca + três colunas do Portal,
+   barra inferior com aviso legal em mono e redes em botões redondos */
+.vb-footer {
+  position: relative;
+  color: var(--navy-300);
+  background: var(--vat-navy);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-.md-footer-meta__inner {
-  padding: 0.6rem 0.4rem;
+.vb-footer__main {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+  padding: 60px 0.8rem 44px;
 }
 
-/* Linha final do rodapé em mono, como no site da VATBRZ */
-.md-copyright {
+.vb-footer__brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.vb-footer__logo {
+  width: 132px;
+  height: auto;
+  object-fit: contain;
+}
+
+.vb-footer__flag {
+  display: inline-block;
+  flex-shrink: 0;
+  width: 20px;
+  height: 14px;
+  border-radius: 2px;
+  object-fit: cover;
+}
+
+.vb-footer__tagline {
+  max-width: 270px;
+  margin: 14px 0 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--navy-300);
+}
+
+.vb-footer__col h3 {
+  margin: 6px 0 18px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--vat-white);
+}
+
+.vb-footer__col a {
+  display: block;
+  width: fit-content;
+  margin-top: 11px;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--navy-300);
+  transition: color 0.12s var(--vb-ease);
+}
+
+.vb-footer__col a:hover,
+.vb-footer__col a:focus-visible {
+  color: var(--vat-white);
+}
+
+.vb-footer__bottom-wrap {
+  padding: 20px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.vb-footer__bottom {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0.8rem;
+}
+
+.vb-footer__legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  align-items: baseline;
   font-family: var(--md-code-font-family);
-  font-size: 0.58rem;
-  letter-spacing: 0.01em;
-  color: var(--color-on-ink-muted);
+  font-size: 12.5px;
+  color: var(--navy-300);
 }
 
-.md-footer-meta {
-  border-top: 1px solid var(--vb-on-ink-line);
+.vb-footer__legal p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  opacity: 0.85;
 }
 
-/* Redes sociais em botões quadrados com contorno */
-.md-social {
-  gap: 0.4rem;
+.vb-footer__social {
+  display: flex;
+  flex-shrink: 0;
+  gap: 10px;
+  align-items: center;
 }
 
-.md-social__link {
+.vb-footer__social a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 1.8rem;
-  height: 1.8rem;
-  margin: 0;
-  border-radius: var(--vb-radius-sm);
-  box-shadow: inset 0 0 0 1px var(--vb-on-ink-line);
-  color: var(--color-on-ink);
-  transition: background-color var(--vb-dur) var(--vb-ease), box-shadow var(--vb-dur) var(--vb-ease);
+  width: 36px;
+  height: 36px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 999px;
+  color: var(--vat-white);
+  transition: color 0.12s var(--vb-ease), background-color 0.12s var(--vb-ease),
+    border-color 0.12s var(--vb-ease), transform 0.12s var(--vb-ease);
 }
 
-.md-social__link svg {
-  max-height: 0.85rem;
+.vb-footer__social svg {
+  width: 17px;
+  height: 17px;
+  fill: currentColor;
 }
 
-.md-social__link:hover {
-  background: rgba(255, 255, 255, 0.08);
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.3);
+.vb-footer__social a:hover,
+.vb-footer__social a:focus-visible {
+  color: var(--vat-navy);
+  background: var(--vat-green);
+  border-color: var(--vat-green);
+}
+
+.vb-footer__social a:active {
+  transform: translateY(1px);
+}
+
+@media screen and (max-width: 800px) {
+  .vb-footer__main {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    padding-top: 48px;
+    padding-bottom: 38px;
+  }
+
+  .vb-footer__brand {
+    grid-column: 1 / -1;
+  }
+
+  .vb-footer__bottom {
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+}
+
+@media screen and (max-width: 560px) {
+  .vb-footer__main {
+    grid-template-columns: 1fr 1fr;
+    gap: 28px 20px;
+    padding-top: 40px;
+    padding-bottom: 32px;
+  }
+
+  .vb-footer__tagline {
+    max-width: none;
+  }
+
+  .vb-footer__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 }
 
 /* Botão "voltar ao topo" */
@@ -2435,4 +2561,10 @@ body {
   color: var(--md-typeset-a-color);
   font-family: var(--md-code-font-family);
   white-space: nowrap;
+}
+
+/* Card do repositório desativado (ver overrides/partials/source.html) */
+.md-header__source,
+.md-nav__source {
+  display: none;
 }
