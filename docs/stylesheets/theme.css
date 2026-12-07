@@ -192,19 +192,49 @@ body {
    3. Cabeçalho e abas
    -------------------------------------------------------------------------- */
 
-.md-header {
-  background: var(--vat-navy);
-  box-shadow: none;
+/* Barra do topo como no site da VATBRZ: branca e translúcida no tema claro,
+   navy no escuro. Cabeçalho e abas formam um bloco só. */
+[data-md-color-scheme="default"] {
+  --vb-hdr-bg: rgba(255, 255, 255, 0.86);
+  --vb-hdr-fg: var(--vat-navy);
+  --vb-hdr-muted: var(--navy-500);
+  --vb-hdr-line: var(--navy-200);
+  --vb-hdr-hover: var(--navy-50);
+  --vb-hdr-accent: var(--vat-blue-electric);
+  --vb-hdr-search: var(--navy-50);
+  --vb-hdr-search-hover: var(--navy-100);
 }
 
+[data-md-color-scheme="slate"] {
+  --vb-hdr-bg: rgba(10, 18, 56, 0.9);
+  --vb-hdr-fg: var(--vat-white);
+  --vb-hdr-muted: var(--navy-300);
+  --vb-hdr-line: var(--color-border-ink);
+  --vb-hdr-hover: rgba(255, 255, 255, 0.05);
+  --vb-hdr-accent: var(--vb-light-blue);
+  --vb-hdr-search: rgba(255, 255, 255, 0.07);
+  --vb-hdr-search-hover: rgba(255, 255, 255, 0.11);
+}
+
+.md-header,
 .md-header[data-md-color-scheme="slate"],
 .md-header[data-md-color-scheme="default"] {
-  background: var(--vat-navy);
-  color: var(--color-on-ink);
+  background: var(--vb-hdr-bg);
+  color: var(--vb-hdr-fg);
+  box-shadow: none;
+  -webkit-backdrop-filter: blur(14px) saturate(1.2);
+  backdrop-filter: blur(14px) saturate(1.2);
+}
+
+/* Sem a barra de abas (telas menores), a linha fica sob o próprio cabeçalho */
+@media screen and (max-width: 76.234375em) {
+  .md-header {
+    box-shadow: inset 0 -1px 0 var(--vb-hdr-line);
+  }
 }
 
 .md-header--shadow {
-  box-shadow: 0 10px 30px -18px rgba(5, 10, 45, 0.7);
+  box-shadow: 0 8px 24px -18px rgba(5, 10, 45, 0.45);
 }
 
 .md-header__title {
@@ -216,11 +246,24 @@ body {
   height: 1.6rem;
 }
 
-/* Hairline sob a barra de abas, como nas superfícies navy do design system */
+/* Logo colorido no cabeçalho branco; branco no escuro e na gaveta do menu */
+.vb-logo--cor {
+  display: none;
+}
+
+[data-md-color-scheme="default"] .md-header .vb-logo--cor {
+  display: block;
+}
+
+[data-md-color-scheme="default"] .md-header .vb-logo--branca {
+  display: none;
+}
+
+/* As abas ficam dentro do cabeçalho (navigation.tabs.sticky): fundo herdado */
 .md-tabs {
-  background: var(--vat-navy);
-  color: var(--color-on-ink);
-  border-bottom: 1px solid var(--vb-on-ink-line);
+  background: transparent;
+  color: var(--vb-hdr-muted);
+  border-bottom: 1px solid var(--vb-hdr-line);
 }
 
 .md-tabs__list {
@@ -239,47 +282,59 @@ body {
   display: inline-flex;
   align-items: center;
   padding: 0 0.6rem;
-  font-size: 0.7rem;
+  font-size: 0.72rem;
   font-weight: 500;
   letter-spacing: 0;
-  color: var(--color-on-ink-muted);
+  color: var(--vb-hdr-muted);
   opacity: 1;
   border-radius: var(--vb-radius-sm) var(--vb-radius-sm) 0 0;
   transition: color var(--vb-dur-fast) var(--vb-ease), background-color var(--vb-dur-fast) var(--vb-ease);
 }
 
 .md-tabs__link:hover {
-  color: var(--color-on-ink);
-  background: rgba(255, 255, 255, 0.05);
+  color: var(--vb-hdr-fg);
+  background: var(--vb-hdr-hover);
 }
 
 .md-tabs__item--active .md-tabs__link {
   font-weight: 700;
-  color: var(--color-on-ink);
+  color: var(--vb-hdr-fg);
 }
 
-/* Aba ativa: sublinhado de 2.5px em verde radar (o azul elétrico some sobre navy) */
+/* Aba ativa: sublinhado de 2px no azul elétrico (azul claro no escuro) */
 .md-tabs__item--active .md-tabs__link::after {
   content: "";
   position: absolute;
   left: 0.6rem;
   right: 0.6rem;
   bottom: 0;
-  height: 2.5px;
+  height: 2px;
   border-radius: 2px 2px 0 0;
-  background: var(--vat-green);
+  background: var(--vb-hdr-accent);
 }
 
 /* Busca */
 .md-search__form {
   border-radius: var(--radius-full);
-  background: rgba(255, 255, 255, 0.07);
-  box-shadow: inset 0 0 0 1px var(--vb-on-ink-line);
+  background: var(--vb-hdr-search);
+  box-shadow: inset 0 0 0 1px var(--vb-hdr-line);
   transition: background-color var(--vb-dur) var(--vb-ease), box-shadow var(--vb-dur) var(--vb-ease);
 }
 
 .md-search__form:hover {
-  background: rgba(255, 255, 255, 0.11);
+  background: var(--vb-hdr-search-hover);
+}
+
+.md-header .md-search__input {
+  color: var(--vb-hdr-fg);
+}
+
+.md-header .md-search__input::placeholder {
+  color: var(--vb-hdr-muted);
+}
+
+.md-header .md-search__icon {
+  color: var(--vb-hdr-muted);
 }
 
 [data-md-toggle="search"]:checked ~ .md-header .md-search__form {
@@ -881,17 +936,43 @@ body {
   padding: 0.6rem 0.4rem;
 }
 
+/* Linha final do rodapé em mono, como no site da VATBRZ */
 .md-copyright {
-  font-size: 0.6rem;
+  font-family: var(--md-code-font-family);
+  font-size: 0.58rem;
+  letter-spacing: 0.01em;
+  color: var(--color-on-ink-muted);
+}
+
+.md-footer-meta {
+  border-top: 1px solid var(--vb-on-ink-line);
+}
+
+/* Redes sociais em botões quadrados com contorno */
+.md-social {
+  gap: 0.4rem;
 }
 
 .md-social__link {
-  border-radius: 8px;
-  transition: background-color 0.2s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.8rem;
+  height: 1.8rem;
+  margin: 0;
+  border-radius: var(--vb-radius-sm);
+  box-shadow: inset 0 0 0 1px var(--vb-on-ink-line);
+  color: var(--color-on-ink);
+  transition: background-color var(--vb-dur) var(--vb-ease), box-shadow var(--vb-dur) var(--vb-ease);
+}
+
+.md-social__link svg {
+  max-height: 0.85rem;
 }
 
 .md-social__link:hover {
   background: rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.3);
 }
 
 /* Botão "voltar ao topo" */
@@ -964,12 +1045,13 @@ body {
   mask-image: radial-gradient(ellipse at 70% 50%, #000 25%, transparent 72%);
 }
 
+/* Linha de sinal na base do hero: verde radar até o azul elétrico */
 .vb-hero::after {
   content: "";
   position: absolute;
   inset: auto 0 0;
-  height: 1px;
-  background: var(--vb-on-ink-line);
+  height: 2px;
+  background: linear-gradient(90deg, var(--vat-green), var(--vat-blue-electric));
 }
 
 /* Brilhos do Cruzeiro do Sul: estrela de quatro pontas, sempre verde radar,
@@ -1076,9 +1158,29 @@ body {
   margin: 0;
 }
 
+/* CTA principal do hero em verde radar com texto navy, como no site da VATBRZ */
+.vb-home .vb-hero .md-button--primary {
+  background: var(--vat-green);
+  border-color: var(--vat-green);
+  color: var(--vat-navy);
+  box-shadow: var(--shadow-accent);
+}
+
+.vb-home .vb-hero .md-button--primary:hover,
+.vb-home .vb-hero .md-button--primary:focus {
+  background: var(--green-700);
+  border-color: var(--green-700);
+  color: var(--vat-navy);
+}
+
+.vb-home .vb-hero .md-button--primary:focus-visible {
+  box-shadow: var(--shadow-accent), var(--ring-accent);
+}
+
 .vb-home .vb-hero .md-button:not(.md-button--primary) {
   color: var(--color-on-ink);
   border-color: rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.08);
   box-shadow: none;
 }
 
@@ -1777,6 +1879,11 @@ body {
   font-weight: 500;
   line-height: 1.45;
   text-wrap: pretty;
+}
+
+/* Home no tema claro: fundo navy-50 para os cartões brancos se destacarem */
+[data-md-color-scheme="default"] .md-container:has(.vb-home) {
+  background: var(--navy-50);
 }
 
 /* A home não usa as barras laterais nem o espaçamento do conteúdo */
