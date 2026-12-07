@@ -1,0 +1,229 @@
+/* VATBRZ Design System — tokens (cópia de "VATBRZ Design System/tokens.css", gerado a partir de tokens.json). Não edite aqui: atualize o design system e copie de novo. */
+:root, [data-theme="light"] {
+  --vat-navy: #050a2d; /* Primary brand colour: deep institutional navy. Ink for text, dark surfaces (hero, footer, event banners) and the VATBRZ department. */
+  --vat-blue-electric: #010edb; /* Primary brand colour: electric blue. Action and brand: primary buttons, links, focus ring, active tab. White text on it reads 10:1. */
+  --vat-white: #ffffff; /* Primary brand colour: white. Default page and card surface; text on navy and on electric blue. */
+  --vat-blue: #0054db; /* Secondary: sky blue. Info states and the Tecnologia department. */
+  --vat-green: #0ddb6e; /* Secondary: radar green, the Cruzeiro do Sul sparkle. Signal, online and accent fills with navy text (10.5:1). Never as text on white (1.9:1). Sparkles are always this green. */
+  --vat-yellow: #fedf00; /* Secondary: Brazil yellow. Highlight used sparingly; the Operações department. Navy text on it reads 14.5:1. */
+  --navy-950: #050a2d; /* Navy-tinted neutral ramp (never pure grey). Darkest step, same as vat-navy. */
+  --navy-900: #0a1238; /* Navy-tinted neutral ramp (never pure grey). Raised dark surfaces on the navy field. */
+  --navy-800: #141d49; /* Navy-tinted neutral ramp (never pure grey). Dark surface hover and dividers on navy. */
+  --navy-700: #232f60; /* Navy-tinted neutral ramp (never pure grey). Neutral badge text on navy-100 (10.6:1). */
+  --navy-600: #384677; /* Navy-tinted neutral ramp (never pure grey). Strong secondary text on light surfaces. */
+  --navy-500: #586691; /* Navy-tinted neutral ramp (never pure grey). Muted text (ink-muted) on white (5.6:1) and navy-50 (5.2:1). */
+  --navy-400: #828fb0; /* Navy-tinted neutral ramp (never pure grey). Subtle text (ink-subtle): 3.2:1 on white, 3.0:1 on navy-50, so only for 24px+ text or non-essential labels. */
+  --navy-300: #aab4cd; /* Navy-tinted neutral ramp (never pure grey). Strong borders; muted text on navy (9.3:1). */
+  --navy-200: #cfd5e3; /* Navy-tinted neutral ramp (never pure grey). Hairline borders (color-border) and scrollbar thumbs. */
+  --navy-100: #e7eaf2; /* Navy-tinted neutral ramp (never pure grey). Inset surfaces and the neutral badge fill. */
+  --navy-50: #f4f6fb; /* Navy-tinted neutral ramp (never pure grey). Sunken surfaces, ghost and secondary button hover wash. */
+  --electric-700: #010bb0; /* Electric blue one step darker: primary button hover (white text 12.5:1). */
+  --electric-50: #e9eafd; /* Electric blue wash: primary badge fill and hover wash; electric-blue text on it reads 8.5:1. */
+  --blue-700: #0043ae; /* Sky blue one step darker, for hover on blue fills. */
+  --blue-50: #e7f0fd; /* Sky blue wash: info badge fill; vat-blue text on it reads 5.6:1. */
+  --green-700: #0aae57; /* Radar green one step darker: accent hover, success colour, online/success badge text. As text it reads only 2.9:1 on white and 2.7:1 on green-50 (source value kept; below 4.5:1). */
+  --green-50: #e6fbf0; /* Radar green wash: online/success badge fill and accent wash. */
+  --yellow-700: #b8a100; /* Yellow one step darker: warning colour and warning badge text. Reads only 2.5:1 on yellow-50 and 2.6:1 as a fill under white text (source value kept; below 4.5:1). */
+  --yellow-50: #fffbe0; /* Yellow wash: warning badge fill. */
+  --func-danger: #db1023; /* Functional red, outside the brand: UI error and danger states only. White text on it reads 5.1:1. */
+  --func-danger-50: #fdeaec; /* Danger wash: danger badge fill; func-danger text on it reads 4.4:1, just under 4.5:1 (source value kept). */
+  --color-bg: var(--vat-white); /* Page background. */
+  --color-surface: var(--vat-white); /* Card and panel surface. */
+  --color-surface-sunken: var(--navy-50); /* Sunken sections and alternate rows. */
+  --color-surface-inset: var(--navy-100); /* Inset wells inside surfaces. */
+  --color-surface-ink: var(--vat-navy); /* Dark surfaces: footer, hero, event banners. */
+  --color-ink: var(--vat-navy); /* Body text and headings on color-bg, color-surface and color-surface-sunken (19:1). */
+  --color-ink-muted: var(--navy-500); /* Secondary text on color-bg and color-surface-sunken (5.6:1, 5.2:1). */
+  --color-ink-subtle: var(--navy-400); /* Tertiary labels and captions on color-bg (3.2:1): below 4.5:1, use for 24px+ text or non-essential hints only. */
+  --color-on-ink: var(--vat-white); /* Text on color-surface-ink (19:1). */
+  --color-on-ink-muted: var(--navy-300); /* Secondary text on color-surface-ink (9.3:1). */
+  --color-border: var(--navy-200); /* Hairline borders on cards, inputs and dividers. */
+  --color-border-strong: var(--navy-300); /* Stronger borders: secondary buttons, input outlines. */
+  --color-border-ink: rgba(255,255,255,0.14); /* Hairlines on dark (navy) surfaces. */
+  --color-primary: var(--vat-blue-electric); /* Primary action fill, links and the active tab indicator. */
+  --color-primary-hover: var(--electric-700); /* Hover on primary fills and links. */
+  --color-primary-wash: var(--electric-50); /* Hover wash and primary badge fill. */
+  --color-on-primary: var(--vat-white); /* Text and icons on color-primary (10:1). */
+  --color-accent: var(--vat-green); /* Accent fills (accent button, sparkles) with vat-navy text. */
+  --color-accent-hover: var(--green-700); /* Hover on accent fills. */
+  --color-accent-wash: var(--green-50); /* Accent wash and online badge fill. */
+  --color-online: var(--vat-green); /* Online presence: OnlineDot and live markers (a mark, not text). */
+  --color-success: var(--green-700); /* Success states. As text below 4.5:1 on white (see green-700). */
+  --color-success-wash: var(--green-50); /* Success badge fill. */
+  --color-info: var(--vat-blue); /* Info states. */
+  --color-info-wash: var(--blue-50); /* Info badge fill. */
+  --color-warning: var(--yellow-700); /* Warning states. As text below 4.5:1 (see yellow-700). */
+  --color-warning-wash: var(--yellow-50); /* Warning badge fill. */
+  --color-danger: var(--func-danger); /* Error and danger states, danger button fill. */
+  --color-danger-wash: var(--func-danger-50); /* Danger badge fill. */
+  --color-focus: var(--vat-blue-electric); /* Focus colour; the focus ring itself is the ring shadow. */
+  --dept-vatbrz: var(--vat-navy); /* Department colour: VATBRZ (institucional). Confirmed by the brand owner, Jul 2026. */
+  --dept-marketing: var(--vat-blue-electric); /* Department colour: Marketing e Eventos. */
+  --dept-tecnologia: var(--vat-blue); /* Department colour: Tecnologia. */
+  --dept-instrucao: var(--vat-green); /* Department colour: Instrução. */
+  --dept-operacoes: var(--vat-yellow); /* Department colour: Operações. */
+  --shadow-xs: 0 1px 2px rgba(5, 10, 45, 0.06); /* Secondary buttons, swatches. */
+  --shadow-sm: 0 1px 3px rgba(5, 10, 45, 0.08), 0 1px 2px rgba(5, 10, 45, 0.05); /* Cards at rest. */
+  --shadow-md: 0 4px 12px rgba(5, 10, 45, 0.08), 0 2px 4px rgba(5, 10, 45, 0.05); /* Raised cards, interactive card hover. */
+  --shadow-lg: 0 12px 28px rgba(5, 10, 45, 0.12), 0 4px 8px rgba(5, 10, 45, 0.06); /* Popovers and dropdowns. */
+  --shadow-xl: 0 24px 56px rgba(5, 10, 45, 0.16), 0 8px 16px rgba(5, 10, 45, 0.07); /* Modals (login). */
+  --shadow-primary: 0 6px 18px rgba(1, 14, 219, 0.28); /* Soft electric-blue glow under primary buttons. */
+  --shadow-accent: 0 6px 18px rgba(13, 219, 110, 0.30); /* Soft green glow under accent buttons. */
+  --ring: 0 0 0 3px rgba(1, 14, 219, 0.30); /* Focus ring: 3px electric blue at 30%, on every focus-visible element. Translucent, so it is lighter than a solid 3:1 ring (source value kept). */
+  --ring-accent: 0 0 0 3px rgba(13, 219, 110, 0.32); /* Focus ring on green (accent) controls. */
+}
+:root {
+  --space-0: 0; /* No space. */
+  --space-1: 0.25rem; /* 4px: icon-to-label gaps. */
+  --space-2: 0.5rem; /* 8px: tight stacks. */
+  --space-3: 0.75rem; /* 12px: control inner gaps. */
+  --space-4: 1rem; /* 16px: card padding (sm), stack gaps. */
+  --space-5: 1.5rem; /* 24px: card padding (md); the layout gutter. */
+  --space-6: 2rem; /* 32px: section gaps, hr margins. */
+  --space-7: 2.5rem; /* 40px. */
+  --space-8: 3rem; /* 48px: section padding. */
+  --space-9: 4rem; /* 64px: page section padding. */
+  --space-10: 5rem; /* 80px: hero padding. */
+  --space-12: 6rem; /* 96px. */
+  --space-16: 8rem; /* 128px: largest section breaks. */
+  --radius-xs: 4px; /* Focus outline corners, tiny chips. */
+  --radius-sm: 8px; /* Small controls, square buttons, data cells. */
+  --radius-md: 12px; /* Cards (small), inputs, rounded buttons. */
+  --radius-lg: 18px; /* Cards (Card component default). */
+  --radius-xl: 26px; /* Large panels and modals. */
+  --radius-2xl: 36px; /* Feature panels and hero cards. */
+  --radius-full: 999px; /* Pills: primary CTAs, badges, tags, avatars. */
+  --text-2xs: 0.6875rem; /* 11px: micro labels, only on data chips. */
+  --text-xs: 0.75rem; /* 12px: badges, eyebrows, captions. */
+  --text-sm: 0.875rem; /* 14px: small buttons, secondary copy. */
+  --text-base: 1rem; /* 16px: body and medium buttons. */
+  --text-md: 1.125rem; /* 18px: lead copy, large buttons. */
+  --text-lg: 1.375rem; /* 22px: card titles. */
+  --text-xl: 1.75rem; /* 28px: sub-section titles. */
+  --text-2xl: 2.25rem; /* 36px: section titles. */
+  --text-3xl: 3rem; /* 48px: page titles. */
+  --text-4xl: 4rem; /* 64px: large display. */
+  --text-5xl: 5.5rem; /* 88px: display hero. */
+  --fw-light: 300; /* Light, rare. */
+  --fw-regular: 400; /* Body copy. */
+  --fw-medium: 500; /* Emphasis in body, lead copy. */
+  --fw-semibold: 600; /* Buttons, badges, data values. */
+  --fw-bold: 700; /* Headings, eyebrows. */
+  --fw-extrabold: 800; /* Display and hero. */
+  --leading-tight: 1.05; /* Display. */
+  --leading-snug: 1.2; /* Headings. */
+  --leading-normal: 1.5; /* Body (document default). */
+  --leading-relaxed: 1.65; /* Long-form reading. */
+  --tracking-tighter: -0.03em; /* Display. */
+  --tracking-tight: -0.015em; /* Headings. */
+  --tracking-normal: 0em; /* Body. */
+  --tracking-wide: 0.04em; /* Spaced labels. */
+  --tracking-caps: 0.12em; /* Uppercase eyebrows and labels. */
+  --control-sm: 36px; /* Small buttons and inputs. */
+  --control-md: 44px; /* Default control height, the minimum hit target. */
+  --control-lg: 54px; /* Large buttons. */
+  --container-max: 1200px; /* Default page container. */
+  --container-wide: 1440px; /* Wide layouts. */
+  --font-sans: 'Ubuntu Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Ubuntu Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'Ubuntu Sans Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  --font-heading: 'Ubuntu Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'Ubuntu Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-data: 'Ubuntu Sans Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  --text-type-display: 800 5.5rem/1.05 var(--font-display); /* Hero and editorial moments: Ubuntu Sans ExtraBold (display is a weight, not a serif), text-5xl with leading-tight and tracking-tighter, as the vat-display helper. */
+  --text-heading-3xl: 700 3rem/1.2 var(--font-heading); /* Page titles. Headings are bold, leading-snug, tracking-tight (base h1–h6). */
+  --text-heading-2xl: 700 2.25rem/1.2 var(--font-heading); /* Section titles. */
+  --text-heading-xl: 700 1.75rem/1.2 var(--font-heading); /* Sub-section titles. */
+  --text-heading-lg: 700 1.375rem/1.2 var(--font-heading); /* Card and panel titles. */
+  --text-text-body-md: 400 1.125rem/1.5 var(--font-body); /* Lead paragraphs (text-md). */
+  --text-text-body: 400 1rem/1.5 var(--font-body); /* Body copy (text-base, leading-normal), the document default. */
+  --text-text-body-sm: 400 0.875rem/1.5 var(--font-body); /* Secondary copy and small buttons (text-sm). */
+  --text-text-caption: 400 0.75rem/1.5 var(--font-body); /* Captions, hints and badges (text-xs). */
+  --text-label-eyebrow: 700 0.75rem/1.5 var(--font-sans); /* Eyebrows and short labels, set uppercase, as the vat-eyebrow helper. Never a whole sentence. */
+  --text-data-mono: 600 1rem/1.5 var(--font-data); /* Aviation data (callsigns, ICAO codes, frequencies, squawks, levels, UTC) in Ubuntu Sans Mono with tabular figures, as the vat-data helper. */
+  --text-data-mono-micro: 600 0.6875rem/1.5 var(--font-data); /* Micro labels on data chips only (text-2xs). */
+}
+.type-display {
+  font-family: var(--font-display);
+  font-size: 5.5rem;
+  line-height: 1.05;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+.heading-3xl {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+.heading-2xl {
+  font-family: var(--font-heading);
+  font-size: 2.25rem;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+.heading-xl {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+.heading-lg {
+  font-family: var(--font-heading);
+  font-size: 1.375rem;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+.text-body-md {
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.text-body {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.text-body-sm {
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.text-caption {
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.label-eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  line-height: 1.5;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+.data-mono {
+  font-family: var(--font-data);
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+.data-mono-micro {
+  font-family: var(--font-data);
+  font-size: 0.6875rem;
+  line-height: 1.5;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}

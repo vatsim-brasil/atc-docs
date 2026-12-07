@@ -1201,9 +1201,9 @@ Clique em qualquer ponto do mapa abaixo para abrir diretamente o manual do aeró
 
         // Cores por categoria: internacional, doméstico controlado (TWR) e não controlado
         var categorias = {
-            intl:   { cor: '#2483c5', rotulo: 'Internacional' },
-            ctrl:   { cor: '#2e9e5b', rotulo: 'Doméstico controlado' },
-            unctrl: { cor: '#e8912d', rotulo: 'Doméstico não controlado' }
+            intl:   { cor: '#010edb', rotulo: 'Internacional' },
+            ctrl:   { cor: '#0aae57', rotulo: 'Doméstico controlado' },
+            unctrl: { cor: '#b8a100', rotulo: 'Doméstico não controlado' }
         };
 
         airports.forEach(function(ap) {
@@ -1225,7 +1225,7 @@ Clique em qualquer ponto do mapa abaixo para abrir diretamente o manual do aeró
             // Efeito de hover (aumenta o marcador)
             marker.on('mouseover', function(e) {
                 this.setRadius(9);
-                this.setStyle({ color: '#182061', fillColor: '#182061' });
+                this.setStyle({ color: '#050a2d', fillColor: '#050a2d' });
             });
             marker.on('mouseout', function(e) {
                 this.setRadius(7);

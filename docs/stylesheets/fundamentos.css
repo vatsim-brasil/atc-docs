@@ -60,12 +60,12 @@
   height: 100%;
   width: 0;
   border-radius: inherit;
-  background: linear-gradient(90deg, var(--vb-blue), var(--vb-cyan));
+  background: var(--color-primary);
   transition: width 0.4s var(--vb-ease);
 }
 
 .vb-progresso--completo .vb-progresso-cheio {
-  background: linear-gradient(90deg, var(--vb-green), var(--vb-radar));
+  background: var(--vat-green);
 }
 
 /* --------------------------------------------------------------------------

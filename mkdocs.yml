@@ -10,12 +10,12 @@ theme:
   name: material
   language: pt-BR
   custom_dir: overrides
-  logo: images/vatbrz-branca.png
+  logo: images/vatbrz-white.png
   icon:
     repo: fontawesome/brands/github
   font:
     text: "Ubuntu Sans"
-    code: "Ubuntu Mono"
+    code: "Ubuntu Sans Mono"
   palette:
     # Palette toggle for dark mode
     - media: "(prefers-color-scheme: dark)"
@@ -119,6 +119,8 @@ extra_javascript:
   - https://unpkg.com/leaflet@1.9.4/dist/leaflet.js
 
 extra_css:
+  # Tokens do VATBRZ Design System (cores, raios, sombras); o tema usa estas variáveis
+  - stylesheets/vatbrz-tokens.css
   - stylesheets/extra.css
   # theme.css vem por último para prevalecer sobre os estilos legados
   - stylesheets/theme.css
