@@ -1,5 +1,6 @@
 title: Novidades
 nav:
-  - ... | glob=index*.md
+  # AIRAC abre a seção; as novidades do portal vêm depois
   - airac
+  - ... | glob=index*.md
   - ...

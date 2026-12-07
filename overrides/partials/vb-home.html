@@ -2,7 +2,6 @@
   Home page body shared by home.html (pt) and home-en.html (en).
   Each wrapper passes its strings in `t`; counters are computed from the nav at build time.
 -#}
-{% import "partials/vb-novidades.html" as vn with context %}
 {% macro icon(name) %}{% include ".icons/" ~ name ~ ".svg" %}{% endmacro %}
 
 {% macro home(t) %}
@@ -144,23 +143,12 @@
     </div>
   </section>
 
-  <!-- Recent changes as flight strips -->
-  <section class="vb-secao md-grid">
-    <header class="vb-secao__cabecalho">
-      <p class="vb-rotulo">{{ t.novidades_rotulo }}</p>
-      <h2>{{ t.novidades_titulo }}</h2>
-    </header>
-
-    {{ vn.strips(novidades[:4]) }}
-
-    <p class="vb-secao__rodape">
-      <a href="{{ (prefix ~ 'novidades/') | url }}">{{ t.novidades_todas }} {{ icon("material/arrow-right") }}</a>
-    </p>
-  </section>
-
-  <section class="vb-aviso md-grid">
-    <span class="vb-aviso__icone">{{ icon("material/alert-octagon-outline") }}</span>
-    <p>{{ t.aviso }}</p>
+  <section class="vb-aviso md-grid" role="note" aria-labelledby="vb-aviso-titulo">
+    <span class="vb-aviso__icone">{{ icon("material/alert-outline") }}</span>
+    <div class="vb-aviso__texto">
+      <p class="vb-aviso__rotulo" id="vb-aviso-titulo">{{ t.aviso_rotulo }}</p>
+      <p>{{ t.aviso }}</p>
+    </div>
   </section>
 
 </div>

@@ -1469,7 +1469,7 @@ body {
   /* Texto do tipo: a cor da faixa escurecida com navy para ter contraste no branco */
   --vb-strip-texto: color-mix(in srgb, var(--vb-strip) 55%, var(--vat-navy));
   display: grid;
-  grid-template-columns: 4.6rem 6.4rem minmax(0, 1fr) auto;
+  grid-template-columns: 4.6rem 7.8rem minmax(0, 1fr) auto;
   align-items: center;
   border: 1px solid var(--vb-border);
   border-left: 0.35rem solid var(--vb-strip);
@@ -1718,30 +1718,65 @@ body {
   color: var(--md-default-fg-color--light);
 }
 
-/* Aviso de uso exclusivo em simulação */
+/* Aviso de uso exclusivo em simulação: faixa navy com destaque em amarelo Brasil */
 .vb-aviso {
   display: flex;
   align-items: center;
-  gap: 0.8rem;
-  margin-top: 3rem;
+  gap: 1.1rem;
+  margin-top: 3.4rem;
   margin-bottom: 3rem;
-  padding: 0.9rem 1.2rem;
-  border-radius: var(--vb-radius);
-  border: 1px solid var(--vb-border);
-  background: var(--vb-surface-2);
-  font-size: 0.7rem;
-  color: var(--md-default-fg-color--light);
+  padding: 1.1rem 1.4rem;
+  border-radius: var(--vb-radius-lg);
+  border: 1px solid rgba(254, 223, 0, 0.45);
+  background:
+    radial-gradient(28rem 10rem at 100% 0%, rgba(1, 14, 219, 0.35), transparent 70%),
+    var(--vat-navy);
+  box-shadow: var(--shadow-md);
+  color: var(--color-on-ink);
 }
 
 .vb-aviso p {
   margin: 0;
 }
 
+.vb-aviso__icone {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: var(--vb-radius);
+  background: var(--vat-yellow);
+  color: var(--vat-navy);
+}
+
 .vb-aviso__icone svg {
   display: block;
-  width: 1.3rem;
-  height: 1.3rem;
-  fill: var(--vb-red);
+  width: 1.4rem;
+  height: 1.4rem;
+  fill: currentColor;
+}
+
+.vb-aviso__texto {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.vb-aviso .vb-aviso__rotulo {
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--vat-yellow);
+}
+
+.vb-aviso__texto p:last-child {
+  font-size: 0.82rem;
+  font-weight: 500;
+  line-height: 1.45;
+  text-wrap: pretty;
 }
 
 /* A home não usa as barras laterais nem o espaçamento do conteúdo */
@@ -1819,7 +1854,8 @@ body {
   }
 
   .vb-aviso {
-    padding: 0.9rem 1rem;
+    align-items: flex-start;
+    padding: 1rem;
   }
 }
 
