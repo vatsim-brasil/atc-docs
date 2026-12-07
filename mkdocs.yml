@@ -186,6 +186,8 @@ plugins:
         fundamentos/treinamentoatc.md: https://atc.vatsim.com.br/fundamentos/controlador/ratings/
         en/fundamentos/treinamentoatc.md: https://atc.vatsim.com.br/en/fundamentos/controlador/ratings/
   - git-revision-date-localized:
+      # Desligue no servidor local com GIT_DATES=false (build bem mais rápido)
+      enabled: !ENV [GIT_DATES, true]
       enable_creation_date: true
       type: date
       locale: pt

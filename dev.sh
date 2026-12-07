@@ -41,4 +41,7 @@ echo -e "${GREEN}✅ Servidor iniciado com --dirtyreload (fast reload)${NC}"
 echo -e "${GREEN}📝 Editando arquivos em docs/ para ver mudanças em tempo real${NC}"
 echo ""
 
+# Sem as datas do git o build local fica bem mais rápido
+export GIT_DATES="${GIT_DATES:-false}"
+
 mkdocs serve --dirty --watch-theme --open
