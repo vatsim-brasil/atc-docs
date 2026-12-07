@@ -1028,53 +1028,86 @@ body {
   position: relative;
   overflow: hidden;
   color: var(--vb-hero-fg);
-  /* Campo navy com um gradiente contido navy → azul elétrico */
-  background:
-    radial-gradient(60rem 30rem at 78% 50%, rgba(1, 14, 219, 0.32), transparent 62%),
-    var(--vat-navy);
+    background: var(--vat-navy);
   isolation: isolate;
 }
 
-/* Motivo de varredura radar: anéis concêntricos discretos */
-.vb-hero::before {
-  content: "";
+/* Foto de fundo: aparece à direita, dessaturada e tingida de navy,
+   e se dissolve no campo liso sob o texto */
+.vb-hero__foto {
   position: absolute;
   inset: 0;
   z-index: -1;
-  background-image: repeating-radial-gradient(circle at 78% 50%, rgba(255, 255, 255, 0.05) 0 1px, transparent 1px 3.2rem);
-  -webkit-mask-image: radial-gradient(ellipse at 70% 50%, #000 25%, transparent 72%);
-  mask-image: radial-gradient(ellipse at 70% 50%, #000 25%, transparent 72%);
+  overflow: hidden;
 }
 
-/* Linha de sinal na base do hero: verde radar até o azul elétrico */
+.vb-hero__foto::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../images/home-hero.webp") 60% 40% / cover no-repeat;
+  filter: saturate(0.6) contrast(1.05) brightness(1);
+  transform: scale(1.02);
+}
+
+.vb-hero__foto::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    /* Base escura para o contador que sobrepõe o hero */
+    linear-gradient(0deg, var(--vat-navy) 0%, transparent 32%),
+    /* Topo levemente escurecido sob o cabeçalho */
+    linear-gradient(180deg, color-mix(in srgb, var(--vat-navy) 55%, transparent) 0%, transparent 28%),
+    /* Campo navy sob o texto, abrindo para a foto à direita */
+    linear-gradient(90deg,
+      var(--vat-navy) 0%,
+      var(--vat-navy) 30%,
+      color-mix(in srgb, var(--vat-navy) 78%, transparent) 44%,
+      color-mix(in srgb, var(--vat-navy) 28%, transparent) 70%,
+      color-mix(in srgb, var(--vat-navy) 45%, transparent) 100%),
+    /* Véu azul elétrico bem sutil para casar a foto com a paleta */
+    color-mix(in srgb, var(--vat-blue-electric) 12%, transparent);
+}
+
+/* Fio de base do hero: sinal verde que se apaga para a direita */
 .vb-hero::after {
   content: "";
   position: absolute;
   inset: auto 0 0;
-  height: 2px;
-  background: linear-gradient(90deg, var(--vat-green), var(--vat-blue-electric));
+  height: 1px;
+  background: linear-gradient(90deg, var(--vat-green), rgba(13, 219, 110, 0.25) 40%, var(--vb-on-ink-line));
 }
 
-/* Brilhos do Cruzeiro do Sul: estrela de quatro pontas, sempre verde radar,
-   inclinada ~15° para a direita */
-.vb-brilho {
-  position: absolute;
-  left: var(--x);
-  top: var(--y);
-  width: var(--s, 0.9rem);
-  aspect-ratio: 1;
-  background: var(--vat-green);
-  clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%);
-  transform: rotate(15deg);
-  pointer-events: none;
+.vb-hero__sobretitulo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0 0 1.4rem;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--vat-green);
+}
+
+/* Bandeira do Brasil, como no site da VATBRZ */
+.vb-bandeira {
+  display: inline-block;
+  flex: none;
+  width: 20px;
+  height: 14px;
+  border-radius: 2px;
+  object-fit: cover;
 }
 
 .vb-hero__grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.5fr) minmax(16rem, 1fr);
   align-items: center;
-  gap: 2rem;
-  padding: 3.5rem 1.2rem 3.8rem;
+  gap: 4rem;
+  min-height: 30rem;
+  padding: 5rem 1.2rem 5.6rem;
 }
 
 .vb-home .vb-hero__titulo {
@@ -1113,7 +1146,7 @@ body {
   color: var(--color-on-ink-muted);
   background: rgba(255, 255, 255, 0.06);
   box-shadow: inset 0 0 0 1px var(--vb-on-ink-line), 0 12px 32px -16px rgba(5, 10, 45, 0.8);
-  /* Painel de vidro sobre o hero radar (blur-glass do design system) */
+  /* Painel de vidro sobre o hero (blur-glass do design system) */
   -webkit-backdrop-filter: blur(14px) saturate(1.2);
   backdrop-filter: blur(14px) saturate(1.2);
   transition: box-shadow var(--vb-dur) var(--vb-ease), background-color var(--vb-dur) var(--vb-ease);
@@ -1191,40 +1224,112 @@ body {
   background: rgba(255, 255, 255, 0.07);
 }
 
-.vb-hero__relogio {
-  display: flex;
-  gap: 2rem;
-  margin: 2.2rem 0 0;
-  padding-top: 1.2rem;
-  border-top: 1px solid var(--vb-on-ink-line);
-  max-width: 28rem;
+/* Painel de referência operacional */
+.vb-painel {
+  justify-self: end;
+  width: 100%;
+  max-width: 20rem;
+  padding: 1.4rem 1.5rem 1.2rem;
+  border-radius: var(--vb-radius-lg);
+  background: color-mix(in srgb, var(--vat-navy) 55%, transparent);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.14),
+    0 24px 48px -24px rgba(0, 0, 0, 0.6);
+  -webkit-backdrop-filter: blur(16px) saturate(1.1);
+  backdrop-filter: blur(16px) saturate(1.1);
 }
 
-.vb-hero__relogio dt {
+.vb-painel__rotulo {
+  margin: 0 0 0.6rem;
   font-size: 0.56rem;
   font-weight: 700;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--color-on-ink-muted);
 }
 
-.vb-hero__relogio dd {
-  margin: 0.15rem 0 0;
+.vb-painel__lista {
+  margin: 0;
+}
+
+.vb-painel__item {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.7rem 0;
+  border-top: 1px solid var(--vb-on-ink-line);
+}
+
+.vb-painel__item:first-child {
+  border-top: 0;
+}
+
+.vb-painel__item dt {
+  font-size: 0.66rem;
+  color: var(--color-on-ink-muted);
+}
+
+.vb-painel__item dd {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
   font-family: var(--md-code-font-family);
-  font-size: 1.05rem;
+  font-size: 0.78rem;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
+  color: var(--color-on-ink);
+}
+
+.vb-painel__item dd small {
+  font-size: 0.58rem;
+  font-weight: 400;
+  color: var(--color-on-ink-muted);
+}
+
+.vb-painel__item--hora {
+  padding-bottom: 0.9rem;
+}
+
+.vb-painel__item--hora dd {
+  font-size: 1.6rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
   color: var(--vat-green);
 }
 
-/* Tela de radar */
-.vb-radar {
-  position: relative;
-  justify-self: end;
-  width: min(28rem, 100%);
-  aspect-ratio: 1;
+.vb-painel__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 0.5rem;
+  font-size: 0.66rem;
+  font-weight: 600;
+  color: var(--color-on-ink);
+  text-decoration: none;
+  opacity: 0.8;
+  transition: opacity var(--vb-dur) var(--vb-ease);
 }
 
+.vb-painel__link:hover,
+.vb-painel__link:focus-visible {
+  opacity: 1;
+  color: var(--color-on-ink);
+}
+
+.vb-painel__link svg {
+  width: 0.8rem;
+  height: 0.8rem;
+  fill: currentColor;
+  transition: transform var(--vb-dur) var(--vb-ease);
+}
+
+.vb-painel__link:hover svg {
+  transform: translateX(2px);
+}
+
+/* Tela de radar (usada pela página 404) */
 .vb-radar__tela {
   position: absolute;
   inset: 0;
@@ -1256,23 +1361,11 @@ body {
   stroke: rgba(13, 219, 110, 0.35);
 }
 
-.vb-radar__marcas text {
-  font-family: var(--md-code-font-family);
-  font-size: 11px;
-  fill: rgba(13, 219, 110, 0.5);
-}
-
 .vb-radar__aerovia {
   fill: none;
   stroke: rgba(128, 170, 237, 0.35);
   stroke-width: 1.2;
   stroke-dasharray: 2 6;
-}
-
-.vb-radar__final {
-  fill: none;
-  stroke: rgba(254, 223, 0, 0.45);
-  stroke-width: 1.2;
 }
 
 .vb-radar__varredura {
@@ -1308,14 +1401,6 @@ body {
 
 .vb-alvo span {
   white-space: nowrap;
-}
-
-.vb-alvo--alerta {
-  color: var(--vb-amber);
-}
-
-.vb-alvo--vfr i {
-  border-radius: 50%;
 }
 
 @keyframes vb-varredura {
@@ -1900,17 +1985,29 @@ body {
 @media screen and (max-width: 60em) {
   .vb-hero__grid {
     grid-template-columns: 1fr;
+    gap: 2.4rem;
     padding-top: 2.5rem;
-    padding-bottom: 3rem;
+    padding-bottom: 3.6rem;
   }
 
-  .vb-radar {
-    position: absolute;
-    right: -9rem;
-    top: 1rem;
-    width: 24rem;
-    opacity: 0.35;
-    z-index: -1;
+  .vb-hero__grid {
+    min-height: 0;
+  }
+
+  .vb-hero__foto::before {
+    background-position: 80% 40%;
+    opacity: 0.6;
+  }
+
+  .vb-hero__foto::after {
+    background:
+      linear-gradient(0deg, var(--vat-navy) 0%, transparent 40%),
+      color-mix(in srgb, var(--vat-navy) 72%, transparent);
+  }
+
+  .vb-painel {
+    justify-self: stretch;
+    max-width: 28rem;
   }
 
   .vb-alvo span {
