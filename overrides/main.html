@@ -3,6 +3,40 @@
 {% block extrahead %}
   {{ super() }}
   <script>
+    // Search only in the language being read. The i18n plugin builds a single
+    // index with both languages (English under "en/"); filter it before it
+    // reaches Material's search worker, and stem with that language only.
+    (function () {
+      var en = {{ (config.theme.language.startswith("en")) | tojson }};
+      var original = Worker.prototype.postMessage;
+      Worker.prototype.postMessage = function (mensagem) {
+        var dados = mensagem && mensagem.data;
+        if (dados && dados.config && Array.isArray(dados.docs)) {
+          var todos = {};
+          dados.docs.forEach(function (doc) { todos[doc.location] = doc; });
+          var docs = dados.docs.filter(function (doc) {
+            return (doc.location.indexOf("en/") === 0) === en;
+          });
+          // The i18n plugin drops a page's own entry when it duplicates the
+          // other language's (same title), keeping only its sections; without
+          // a parent entry the worker renders the result as "undefined".
+          var presentes = {};
+          docs.forEach(function (doc) { presentes[doc.location] = true; });
+          docs.slice().forEach(function (doc) {
+            var pagina = doc.location.split("#")[0];
+            if (presentes[pagina]) return;
+            var outra = todos[en ? pagina.slice(3) : "en/" + pagina] || doc;
+            docs.push({ location: pagina, title: outra.title, text: outra.text || "" });
+            presentes[pagina] = true;
+          });
+          dados.docs = docs;
+          dados.config.lang = [en ? "en" : "pt"];
+        }
+        return original.apply(this, arguments);
+      };
+    })();
+  </script>
+  <script>
     window.MAPBOX_TOKEN = {{ (config.extra.mapbox_token or "") | tojson }};
     window.MAPBOX_ESTILOS = {{ (config.extra.mapbox_estilos or {}) | tojson }};
 

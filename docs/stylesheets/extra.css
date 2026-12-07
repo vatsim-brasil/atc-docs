@@ -23,23 +23,23 @@
 }
 
 .corVatbrzIndigo {
-    color: #182061;
+    color: var(--vat-navy);
 }
 
 .corVatbrzVermelho {
-    color: #e36f6f;
+    color: var(--func-danger);
 }
 
 .corVatbrzAmarelo {
-    color: #ffd816;
+    color: var(--vat-yellow);
 }
 
 .corVatbrzVerde {
-    color: #5cbd9e;
+    color: var(--vat-green);
 }
 
 .corVatbrzCiano {
-    color: #3db2ff;
+    color: var(--vat-blue);
 }
 
 .corVatbrzVerdeMusgo {
@@ -48,15 +48,15 @@
 
 /* Estilo personalizado para Nota Importante - Fundo vermelho e texto branco */
 .md-typeset .admonition.danger {
-    background-color: #d32f2f !important;
-    border-color: #b71c1c !important;
+    background-color: var(--func-danger) !important;
+    border-color: var(--func-danger) !important;
     color: #ffffff !important;
 }
 
 .md-typeset .admonition.danger .admonition-title {
-    background-color: #b71c1c !important;
+    background-color: color-mix(in srgb, var(--func-danger) 78%, var(--vat-navy)) !important;
     color: #ffffff !important;
-    border-color: #b71c1c !important;
+    border-color: color-mix(in srgb, var(--func-danger) 78%, var(--vat-navy)) !important;
 }
 
 .md-typeset .admonition.danger .admonition-title::before {
@@ -552,8 +552,8 @@
     font-family: var(--md-code-font-family);
     font-size: 0.8rem;
     font-weight: 700;
-    color: #2483C5;
-    background: rgba(36, 131, 197, 0.08);
+    color: var(--md-accent-fg-color);
+    background: var(--md-accent-fg-color--transparent);
     padding: 3px 8px;
     border-radius: 4px;
     transition: all 0.2s ease;
@@ -748,15 +748,15 @@
 
 /* Links Úteis Custom Button Hover */
 .btn-vatsim-custom {
-    background-color: #182061 !important;
+    background-color: var(--vat-navy) !important;
     color: white !important;
-    border-color: #182061 !important;
+    border-color: var(--vat-navy) !important;
     transition: background-color 0.25s, border-color 0.25s, color 0.25s !important;
 }
 
 .btn-vatsim-custom:hover {
-    background-color: #2483c5 !important;
-    border-color: #2483c5 !important;
+    background-color: var(--vat-blue-electric) !important;
+    border-color: var(--vat-blue-electric) !important;
     color: white !important;
 }
 

@@ -105,7 +105,8 @@ def _eh_entrada(file):
 
 def _git(*args):
     return subprocess.run(
-        ["git", *args], capture_output=True, text=True, check=True
+        # git emite UTF-8; sem encoding explícito o Windows decodifica em cp1252
+        ["git", *args], capture_output=True, encoding="utf-8", check=True
     ).stdout
 
 
@@ -282,6 +283,10 @@ def on_nav(nav, config, files):
 
 
 def on_page_markdown(markdown, page, config, files):
+    # Novidades (portal e AIRAC) ficam fora da busca: são histórico, não conteúdo
+    caminho = "/" + page.file.src_uri.replace("\\", "/")
+    if "/" + PASTA in caminho or "/" + PASTA in "/" + page.url:
+        page.meta.setdefault("search", {})["exclude"] = True
     if _eh_entrada(page.file):
         page.meta.setdefault("template", "novidade.html")
         page.meta.setdefault("hide", ["navigation", "toc"])
