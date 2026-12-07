@@ -31,9 +31,13 @@ if [ -f ".env" ]; then
 fi
 
 # Verifica se mkdocs está instalado
-if ! command -v mkdocs &> /dev/null; then
+# Usa "python -m mkdocs": funciona mesmo quando o pip instala na pasta do
+# usuário e o executável mkdocs não fica no PATH (comum no Windows)
+PYTHON=python
+command -v python &> /dev/null || PYTHON=python3
+if ! "$PYTHON" -m mkdocs --version &> /dev/null; then
     echo -e "${BLUE}❌ MkDocs não encontrado. Instalando dependências...${NC}"
-    pip install -r requirements.txt
+    "$PYTHON" -m pip install -r requirements.txt
 fi
 
 # Inicia o servidor com fast reload
@@ -44,4 +48,4 @@ echo ""
 # Sem as datas do git o build local fica bem mais rápido
 export GIT_DATES="${GIT_DATES:-false}"
 
-mkdocs serve --dirty --watch-theme --open
+"$PYTHON" -m mkdocs serve --dirty --watch-theme --open
