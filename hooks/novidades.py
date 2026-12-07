@@ -283,6 +283,10 @@ def on_nav(nav, config, files):
 
 
 def on_page_markdown(markdown, page, config, files):
+    # Novidades (portal e AIRAC) ficam fora da busca: são histórico, não conteúdo
+    caminho = "/" + page.file.src_uri.replace("\\", "/")
+    if "/" + PASTA in caminho or "/" + PASTA in "/" + page.url:
+        page.meta.setdefault("search", {})["exclude"] = True
     if _eh_entrada(page.file):
         page.meta.setdefault("template", "novidade.html")
         page.meta.setdefault("hide", ["navigation", "toc"])

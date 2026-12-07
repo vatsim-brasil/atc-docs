@@ -247,15 +247,16 @@ body {
 }
 
 /* Logo colorido no cabeçalho branco; branco no escuro e na gaveta do menu */
-.vb-logo--cor {
+.md-logo .vb-logo--cor,
+.md-header__button.md-logo .vb-logo--cor {
   display: none;
 }
 
-[data-md-color-scheme="default"] .md-header .vb-logo--cor {
+[data-md-color-scheme="default"] .md-header__button.md-logo .vb-logo--cor {
   display: block;
 }
 
-[data-md-color-scheme="default"] .md-header .vb-logo--branca {
+[data-md-color-scheme="default"] .md-header__button.md-logo .vb-logo--branca {
   display: none;
 }
 
