@@ -1285,6 +1285,25 @@ body {
   outline: none;
 }
 
+/* Busca aberta pelo campo do hero: a caixa do Material sai do cabeçalho e
+   abre sobre o próprio campo (posição calculada em home.js) */
+@media screen and (min-width: 60em) {
+  body.vb-busca-local [data-md-toggle="search"]:checked ~ .md-header .md-search__inner {
+    position: fixed;
+    top: calc(var(--vb-busca-top, 0px) + (var(--vb-busca-height, 1.8rem) - 1.8rem) / 2);
+    left: var(--vb-busca-left, 0px);
+    width: var(--vb-busca-width, 28rem);
+    z-index: 2;
+    float: none;
+    transition: none;
+  }
+
+  body.vb-busca-local [data-md-toggle="search"]:checked ~ .md-header .md-search__scrollwrap {
+    width: 100%;
+    max-height: min(60vh, calc(100vh - var(--vb-busca-top, 0px) - 4rem));
+  }
+}
+
 .vb-busca__icone svg {
   display: block;
   width: 1.1rem;
