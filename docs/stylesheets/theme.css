@@ -316,7 +316,7 @@ body {
 
 /* Busca */
 .md-search__form {
-  border-radius: var(--radius-full);
+  border-radius: var(--vb-radius-sm);
   background: var(--vb-hdr-search);
   box-shadow: inset 0 0 0 1px var(--vb-hdr-line);
   transition: background-color var(--vb-dur) var(--vb-ease), box-shadow var(--vb-dur) var(--vb-ease);
@@ -339,7 +339,7 @@ body {
 }
 
 [data-md-toggle="search"]:checked ~ .md-header .md-search__form {
-  border-radius: var(--vb-radius) var(--vb-radius) 0 0;
+  border-radius: var(--vb-radius-sm) var(--vb-radius-sm) 0 0;
   background: var(--vb-surface);
   box-shadow: none;
 }
@@ -1267,7 +1267,7 @@ body {
   gap: 0.6rem;
   max-width: 28rem;
   padding: 0.75rem 0.8rem 0.75rem 1rem;
-  border-radius: var(--radius-full);
+  border-radius: var(--vb-radius);
   cursor: text;
   color: var(--color-on-ink-muted);
   background: rgba(255, 255, 255, 0.06);
@@ -1283,6 +1283,25 @@ body {
   background: rgba(255, 255, 255, 0.09);
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.3), var(--ring-accent);
   outline: none;
+}
+
+/* Busca aberta pelo campo do hero: a caixa do Material sai do cabeçalho e
+   abre sobre o próprio campo (posição calculada em home.js) */
+@media screen and (min-width: 60em) {
+  body.vb-busca-local [data-md-toggle="search"]:checked ~ .md-header .md-search__inner {
+    position: fixed;
+    top: calc(var(--vb-busca-top, 0px) + (var(--vb-busca-height, 1.8rem) - 1.8rem) / 2);
+    left: var(--vb-busca-left, 0px);
+    width: var(--vb-busca-width, 28rem);
+    z-index: 2;
+    float: none;
+    transition: none;
+  }
+
+  body.vb-busca-local [data-md-toggle="search"]:checked ~ .md-header .md-search__scrollwrap {
+    width: 100%;
+    max-height: min(60vh, calc(100vh - var(--vb-busca-top, 0px) - 4rem));
+  }
 }
 
 .vb-busca__icone svg {
@@ -1301,7 +1320,7 @@ body {
   font-family: var(--md-code-font-family);
   font-size: 0.65rem;
   padding: 0.1rem 0.45rem;
-  border-radius: var(--radius-full);
+  border-radius: var(--vb-radius-xs);
   color: var(--color-on-ink-muted);
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2);
 }

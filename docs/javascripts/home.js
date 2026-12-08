@@ -76,3 +76,72 @@
     document.addEventListener("DOMContentLoaded", iniciar);
   }
 })();
+
+// Campo de busca do hero: abre a busca do Material ali mesmo, sobre o campo,
+// em vez de no cabeçalho. A busca aberta pelo cabeçalho continua igual.
+(function () {
+  var CLASSE = "vb-busca-local";
+  var quadro = null;
+
+  function toggle() {
+    return document.getElementById("__search");
+  }
+
+  // Põe a caixa da busca sobre o campo do hero. Ela fica dentro do cabeçalho,
+  // que é o bloco de contenção do position: fixed (por causa do backdrop-filter),
+  // então as coordenadas são relativas a ele.
+  function posicionar() {
+    quadro = null;
+    var campo = document.querySelector(".vb-busca");
+    var busca = document.querySelector(".md-header .md-search");
+    if (!campo || !busca || !document.body.classList.contains(CLASSE)) return;
+    var cabecalho = document.querySelector(".md-header").getBoundingClientRect();
+    var r = campo.getBoundingClientRect();
+    busca.style.setProperty("--vb-busca-top", r.top - cabecalho.top + "px");
+    busca.style.setProperty("--vb-busca-left", r.left - cabecalho.left + "px");
+    busca.style.setProperty("--vb-busca-width", r.width + "px");
+    busca.style.setProperty("--vb-busca-height", r.height + "px");
+  }
+
+  function agendar() {
+    if (!quadro) quadro = requestAnimationFrame(posicionar);
+  }
+
+  function encerrar() {
+    var t = toggle();
+    if (t && !t.checked) document.body.classList.remove(CLASSE);
+  }
+
+  function abrir(evento) {
+    var t = toggle();
+    // Telas estreitas: a busca do Material já ocupa a tela inteira
+    if (!t || !window.matchMedia("(min-width: 60em)").matches) return;
+    evento.preventDefault();
+    document.body.classList.add(CLASSE);
+    posicionar();
+    if (!t.checked) t.click();
+    var entrada = document.querySelector(".md-search__input");
+    if (entrada) entrada.focus({ preventScroll: true });
+  }
+
+  document.addEventListener("click", function (evento) {
+    var campo = evento.target.closest && evento.target.closest(".vb-busca");
+    if (campo) abrir(evento);
+    else setTimeout(encerrar, 0);
+  });
+
+  document.addEventListener("keydown", function (evento) {
+    var campo = evento.target.closest && evento.target.closest(".vb-busca");
+    if (campo && (evento.key === "Enter" || evento.key === " ")) abrir(evento);
+  });
+
+  document.addEventListener("keyup", function () {
+    setTimeout(encerrar, 0);
+  });
+  document.addEventListener("change", function (evento) {
+    if (evento.target && evento.target.id === "__search") encerrar();
+  });
+
+  window.addEventListener("scroll", agendar, { passive: true });
+  window.addEventListener("resize", agendar);
+})();

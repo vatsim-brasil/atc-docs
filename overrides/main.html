@@ -20,16 +20,23 @@
           // The i18n plugin drops a page's own entry when it duplicates the
           // other language's (same title), keeping only its sections; without
           // a parent entry the worker renders the result as "undefined".
+          // The page entry must come right before its sections: the worker
+          // takes the first entry of each path as the page, and a section in
+          // that slot leaves the results with an empty parent, which breaks
+          // the rendering of the whole list.
           var presentes = {};
           docs.forEach(function (doc) { presentes[doc.location] = true; });
-          docs.slice().forEach(function (doc) {
+          var ordenados = [];
+          docs.forEach(function (doc) {
             var pagina = doc.location.split("#")[0];
-            if (presentes[pagina]) return;
-            var outra = todos[en ? pagina.slice(3) : "en/" + pagina] || doc;
-            docs.push({ location: pagina, title: outra.title, text: outra.text || "" });
-            presentes[pagina] = true;
+            if (!presentes[pagina]) {
+              var outra = todos[en ? pagina.slice(3) : "en/" + pagina] || doc;
+              ordenados.push({ location: pagina, title: outra.title, text: outra.text || "" });
+              presentes[pagina] = true;
+            }
+            ordenados.push(doc);
           });
-          dados.docs = docs;
+          dados.docs = ordenados;
           dados.config.lang = [en ? "en" : "pt"];
         }
         return original.apply(this, arguments);
