@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-407 -300 826 680" width="1033" height="850" role="img" aria-label="SBFS: visão geral, pátios, posições e pontos de decolagem" font-family="Ubuntu Sans, Ubuntu, Segoe UI, Roboto, Arial, sans-serif">
+<title>SBFS: visão geral, pátios, posições e pontos de decolagem</title>
+<defs><marker id="ar-dep" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3" markerHeight="3" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#12a150"/></marker><marker id="ar-arr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3" markerHeight="3" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3d7fd6"/></marker><marker id="ar-alt" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3" markerHeight="3" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c26a00"/></marker></defs>
+<rect x="-407" y="-300" width="826" height="680" rx="20" fill="#f5f6f8"/>
+<g>
+<path d="M-255,-80 L-5,-80 L-5,-138 L-90,-137 L-90,-140 L-255,-140 Z" fill="#cfd3d9"/>
+<path d="M5,-97 L185,-102 L185,-158 L97,-159 L94,-182 L-24,-184 L-25,-213 L-90,-215 L-90,-137 L-5,-139 L-3,-99 L5,-97 Z" fill="#cfd3d9" fill-rule="evenodd"/>
+<path d="M4,-7 L5,-97" fill="none" stroke="#a9afb8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-245,-6 L-228,-80" fill="none" stroke="#a9afb8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5,-97 L5,-85" fill="none" stroke="#a9afb8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="-277.4" y1="-5.8" x2="288.6" y2="-5.8" stroke="#262b33" stroke-width="31"/>
+<line x1="-237.4" y1="-5.8" x2="248.6" y2="-5.8" stroke="#fff" stroke-width="2" stroke-dasharray="18 14"/>
+<circle cx="-259" cy="12" r="28" fill="#262b33"/>
+<circle cx="271" cy="-24" r="28" fill="#262b33"/>
+<line x1="-277.4" y1="-21.8" x2="-277.4" y2="10.2" stroke="#fff" stroke-width="5"/>
+<line x1="288.6" y1="-21.8" x2="288.6" y2="10.2" stroke="#fff" stroke-width="5"/>
+<path d="M-16,15 L28,14 L27,-30 L-16,-29 L-16,15 Z" fill="none" stroke="#0f9d8a" stroke-width="4"/>
+<text x="6" y="3" font-size="32" font-weight="700" fill="#0f9d8a" text-anchor="middle">H</text>
+<path d="M16,-46 L-8,-46" fill="none" stroke="#d42a2a" stroke-width="6"/>
+<path d="M-224,-43 L-248,-49" fill="none" stroke="#d42a2a" stroke-width="6"/>
+</g>
+<circle cx="-30" cy="-157" r="11" fill="#fff" stroke="#0f9d8a" stroke-width="3"/>
+<text x="-30" y="-174" font-size="17" font-weight="700" fill="#1f2430" text-anchor="middle">M1</text>
+<circle cx="26" cy="-164" r="11" fill="#fff" stroke="#0f9d8a" stroke-width="3"/>
+<text x="26" y="-181" font-size="17" font-weight="700" fill="#1f2430" text-anchor="middle">M2</text>
+<circle cx="52" cy="-165" r="11" fill="#fff" stroke="#0f9d8a" stroke-width="3"/>
+<text x="52" y="-182" font-size="17" font-weight="700" fill="#1f2430" text-anchor="middle">M3</text>
+<circle cx="78" cy="-165" r="11" fill="#fff" stroke="#0f9d8a" stroke-width="3"/>
+<text x="78" y="-182" font-size="17" font-weight="700" fill="#1f2430" text-anchor="middle">M4</text>
+<circle cx="165" cy="-110" r="11" fill="#fff" stroke="#0f9d8a" stroke-width="3"/>
+<text x="165" y="-127" font-size="17" font-weight="700" fill="#1f2430" text-anchor="middle">G5</text>
+<circle cx="139" cy="-109" r="11" fill="#fff" stroke="#0f9d8a" stroke-width="3"/>
+<text x="139" y="-126" font-size="17" font-weight="700" fill="#1f2430" text-anchor="middle">G6</text>
+<circle cx="113" cy="-109" r="11" fill="#fff" stroke="#0f9d8a" stroke-width="3"/>
+<text x="113" y="-126" font-size="17" font-weight="700" fill="#1f2430" text-anchor="middle">G7</text>
+<circle cx="86" cy="-110" r="11" fill="#fff" stroke="#0f9d8a" stroke-width="3"/>
+<text x="86" y="-127" font-size="17" font-weight="700" fill="#1f2430" text-anchor="middle">G8</text>
+<circle cx="60" cy="-109" r="11" fill="#fff" stroke="#0f9d8a" stroke-width="3"/>
+<text x="60" y="-126" font-size="17" font-weight="700" fill="#1f2430" text-anchor="middle">G9</text>
+<circle cx="32" cy="-110" r="11" fill="#fff" stroke="#0f9d8a" stroke-width="3"/>
+<text x="32" y="-127" font-size="17" font-weight="700" fill="#1f2430" text-anchor="middle">G10</text>
+<circle cx="-26" cy="-97" r="11" fill="#fff" stroke="#0f9d8a" stroke-width="3"/>
+<text x="-26" y="-114" font-size="17" font-weight="700" fill="#1f2430" text-anchor="middle">1</text>
+<circle cx="-54" cy="-97" r="11" fill="#fff" stroke="#0f9d8a" stroke-width="3"/>
+<text x="-54" y="-114" font-size="17" font-weight="700" fill="#1f2430" text-anchor="middle">2</text>
+<circle cx="-82" cy="-97" r="11" fill="#fff" stroke="#0f9d8a" stroke-width="3"/>
+<text x="-82" y="-114" font-size="17" font-weight="700" fill="#1f2430" text-anchor="middle">3</text>
+<circle cx="-110" cy="-96" r="11" fill="#fff" stroke="#0f9d8a" stroke-width="3"/>
+<text x="-110" y="-113" font-size="17" font-weight="700" fill="#1f2430" text-anchor="middle">4</text>
+<circle cx="-142" cy="-99" r="11" fill="#fff" stroke="#0f9d8a" stroke-width="3"/>
+<text x="-142" y="-116" font-size="17" font-weight="700" fill="#1f2430" text-anchor="middle">5</text>
+<circle cx="-176" cy="-96" r="11" fill="#fff" stroke="#0f9d8a" stroke-width="3"/>
+<text x="-176" y="-113" font-size="17" font-weight="700" fill="#1f2430" text-anchor="middle">6</text>
+<circle cx="-204" cy="-96" r="11" fill="#fff" stroke="#0f9d8a" stroke-width="3"/>
+<text x="-204" y="-113" font-size="17" font-weight="700" fill="#1f2430" text-anchor="middle">7</text>
+<circle cx="-232" cy="-96" r="11" fill="#fff" stroke="#0f9d8a" stroke-width="3"/>
+<text x="-232" y="-113" font-size="17" font-weight="700" fill="#1f2430" text-anchor="middle">8</text>
+<g><rect x="-367" y="-23" width="60" height="35" rx="10" fill="#262b33"/><text x="-337" y="3" font-size="24" font-weight="700" fill="#fff" text-anchor="middle">15</text></g>
+<g><rect x="319" y="-23" width="60" height="35" rx="10" fill="#262b33"/><text x="349" y="3" font-size="24" font-weight="700" fill="#fff" text-anchor="middle">33</text></g>
+<g><rect x="9" y="-59" width="29" height="27" rx="6" fill="#1d1d1d"/><text x="24" y="-38" font-size="20" font-weight="700" fill="#ffd400" text-anchor="middle">A</text></g>
+<g><rect x="-277" y="-59" width="29" height="27" rx="6" fill="#1d1d1d"/><text x="-262" y="-38" font-size="20" font-weight="700" fill="#ffd400" text-anchor="middle">B</text></g>
+<g><rect x="-184" y="-238" width="108" height="26" rx="10" fill="#fff"/><text x="-130" y="-219" font-size="18" font-weight="700" fill="#1f2430" text-anchor="middle">PÁTIO 2</text></g>
+<g><rect x="66" y="-253" width="108" height="26" rx="10" fill="#fff"/><text x="120" y="-234" font-size="18" font-weight="700" fill="#1f2430" text-anchor="middle">PÁTIO 1</text></g>
+<line x1="4" y1="-6" x2="-60" y2="120" stroke="#7b2fbf" stroke-width="2.5"/>
+<line x1="-262" y1="-6" x2="-200" y2="200" stroke="#7b2fbf" stroke-width="2.5"/>
+<line x1="274" y1="-6" x2="190" y2="200" stroke="#7b2fbf" stroke-width="2.5"/>
+<circle cx="4" cy="-6" r="9" fill="#7b2fbf" stroke="#fff" stroke-width="3"/>
+<rect x="-177" y="120" width="235" height="52" rx="6" fill="#fff" stroke="#7b2fbf" stroke-width="3"/>
+<text x="-60" y="143" font-size="17" font-weight="700" fill="#1f2430" text-anchor="middle">Ponto de decolagem na A</text>
+<text x="-60" y="164" font-size="17" font-weight="400" fill="#1f2430" text-anchor="middle">~280 m para cada lado</text>
+<circle cx="-262" cy="-6" r="9" fill="#7b2fbf" stroke="#fff" stroke-width="3"/>
+<rect x="-313" y="200" width="225" height="52" rx="6" fill="#fff" stroke="#7b2fbf" stroke-width="3"/>
+<text x="-200" y="223" font-size="17" font-weight="700" fill="#1f2430" text-anchor="middle">15 · cabeceira (recuo)</text>
+<text x="-200" y="244" font-size="17" font-weight="400" fill="#1f2430" text-anchor="middle">TORA 580 m</text>
+<circle cx="274" cy="-6" r="9" fill="#7b2fbf" stroke="#fff" stroke-width="3"/>
+<rect x="77" y="200" width="225" height="52" rx="6" fill="#fff" stroke="#7b2fbf" stroke-width="3"/>
+<text x="190" y="223" font-size="17" font-weight="700" fill="#1f2430" text-anchor="middle">33 · cabeceira (recuo)</text>
+<text x="190" y="244" font-size="17" font-weight="400" fill="#1f2430" text-anchor="middle">TORA 580 m</text>
+<line x1="40" y1="-5" x2="200" y2="70" stroke="#0f9d8a" stroke-width="2.5"/>
+<rect x="117" y="70" width="225" height="31" rx="6" fill="#fff" stroke="#0f9d8a" stroke-width="3"/>
+<text x="230" y="93" font-size="17" font-weight="700" fill="#1f2430" text-anchor="middle">Heliponto (H) na pista</text>
+<g transform="translate(359,280) scale(0.4) rotate(-34.5)"><path d="M0,-130 L36,44 L0,16 L-36,44 z" fill="#1f2430"/><text x="0" y="-152" font-size="50" font-weight="700" text-anchor="middle" fill="#1f2430">N</text></g>
+<g fill="#1f2430"><rect x="168.61581256096156" y="340" width="50" height="6"/><rect x="218.61581256096156" y="340" width="50" height="6" fill="none" stroke="#1f2430" stroke-width="2"/><text x="168.61581256096156" y="333" font-size="16">0</text><text x="268.61581256096156" y="333" font-size="16" text-anchor="middle">100 m</text></g>
+<text x="403" y="368" font-size="13" fill="#5b6372" text-anchor="end">Base: © OpenStreetMap contributors (ODbL) · ADC e PDC SBFS · fora de escala para navegação</text>
+</svg>

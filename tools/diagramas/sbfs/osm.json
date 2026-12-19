@@ -1,0 +1,90 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-19T07:10:03Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 287651835,
+  "bounds": {
+    "minlat": -22.0305223,
+    "minlon": -41.0685363,
+    "maxlat": -22.0298582,
+    "maxlon": -41.0680413
+  },
+  "nodes": [
+    1042151452,
+    2912213769
+  ],
+  "geometry": [
+    { "lat": -22.0305223, "lon": -41.0685363 },
+    { "lat": -22.0298582, "lon": -41.0680413 }
+  ],
+  "tags": {
+    "aeroway": "taxiway"
+  }
+},
+{
+  "type": "way",
+  "id": 287651841,
+  "bounds": {
+    "minlat": -22.0319912,
+    "minlon": -41.0707948,
+    "maxlat": -22.0290905,
+    "maxlon": -41.0662743
+  },
+  "nodes": [
+    2912213772,
+    1042151452,
+    2912213775
+  ],
+  "geometry": [
+    { "lat": -22.0290905, "lon": -41.0707948 },
+    { "lat": -22.0305223, "lon": -41.0685363 },
+    { "lat": -22.0319912, "lon": -41.0662743 }
+  ],
+  "tags": {
+    "aeroway": "runway",
+    "ref": "15/33",
+    "surface": "asphalt"
+  }
+},
+{
+  "type": "way",
+  "id": 563180864,
+  "bounds": {
+    "minlat": -22.0308023,
+    "minlon": -41.0688185,
+    "maxlat": -22.0302528,
+    "maxlon": -41.0682286
+  },
+  "nodes": [
+    5428018927,
+    5428018926,
+    5428018925,
+    5428018924,
+    5428018927
+  ],
+  "geometry": [
+    { "lat": -22.0305852, "lon": -41.0688185 },
+    { "lat": -22.0308023, "lon": -41.0684686 },
+    { "lat": -22.0304699, "lon": -41.0682286 },
+    { "lat": -22.0302528, "lon": -41.0685785 },
+    { "lat": -22.0305852, "lon": -41.0688185 }
+  ],
+  "tags": {
+    "aeroway": "helipad",
+    "ele": "3",
+    "icao": "SBFS",
+    "maxweight": "15",
+    "name": "Farol de São Tomé",
+    "surface": "concrete"
+  }
+}
+
+  ]
+}
