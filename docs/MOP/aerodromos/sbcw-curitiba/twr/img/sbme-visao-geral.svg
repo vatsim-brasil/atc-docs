@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-900 -300 1800 800" width="1125" height="500" role="img" aria-label="SBME: visão geral, pátios e pontos de decolagem" font-family="Ubuntu Sans, Ubuntu, Segoe UI, Roboto, Arial, sans-serif">
+<title>SBME: visão geral, pátios e pontos de decolagem</title>
+<defs><marker id="ar-dep" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3" markerHeight="3" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#12a150"/></marker><marker id="ar-arr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3" markerHeight="3" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3d7fd6"/></marker><marker id="ar-alt" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3" markerHeight="3" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c26a00"/></marker><marker id="ar-rmp" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3" markerHeight="3" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0f9d8a"/></marker></defs>
+<rect x="-900" y="-300" width="1800" height="800" rx="50" fill="#f5f6f8"/>
+<g>
+<path d="M-499,140 L-502,176 L-466,179 L-464,163 L-464,160 L-463,143 L-499,140 Z" fill="#cfd3d9" fill-rule="evenodd"/>
+<path d="M-447,212 L-447,218 L24,249 L27,173 L-411,146 L-444,144 L-446,164 L-447,212 Z" fill="#cfd3d9" fill-rule="evenodd"/>
+<path d="M70,175 L67,211 L223,223 L221,259 L646,289 L650,211 L70,175 Z" fill="#cfd3d9" fill-rule="evenodd"/>
+<path d="M640,210 L825,222 L822,306 L640,288 Z" fill="#cfd3d9"/>
+<path d="M-29,246 L-30,265 L15,268 L15,262 L24,263 L25,260 L25,250 L-29,246 Z" fill="#3d4452" fill-rule="evenodd"/>
+<path d="M-34,246 L-35,264 L-47,264 L-48,272 L-76,271 L-76,266 L-75,244 L-34,246 Z" fill="#3d4452" fill-rule="evenodd"/>
+<path d="M25,260 L25,250 L26,212 L222,225 L218,271 L25,260 Z" fill="#3d4452" fill-rule="evenodd"/>
+<path d="M53,166 L56,172 L57,175 L59,177 L62,179 L65,180 L80,180 L121,183 L122,183 L163,185 L164,185 L205,187 L232,189 L236,190 L240,192 L243,195 L244,199 L244,203 L244,209 L244,213 L245,217 L248,220 L251,222 L255,223 L270,224 L277,225 L303,226 L307,227 L337,228 L367,230 L370,231 L398,232 L418,233 L427,234 L449,235 L454,235 L457,233 L460,231 L462,226" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-464,160 L-441,161 L-433,162 L-425,158 L-421,153 L-420,141" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M61,25 L59,71 L58,88" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-418,90 L-420,141" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M57,106 L54,98 L50,93 L44,89 L37,87" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M462,226 L463,229 L465,232 L468,236 L472,237 L492,238 L495,239 L528,241 L535,241 L566,243 L568,243 L603,245 L643,248" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M57,106 L53,166" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M41,181 L19,179 L-19,177 L-30,176 L-68,174 L-91,172 L-98,173 L-104,176 L-108,179 L-127,203 L-130,207 L-133,209 L-136,209 L-148,208 L-181,206 L-217,204 L-255,201 L-298,198 L-340,195 L-369,193 L-374,191 L-377,187 L-381,179 L-384,171 L-389,166 L-397,165 L-405,164 L-414,161 L-420,153 L-421,143 L-418,90" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M462,226 L464,143 L465,133" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-385,60 L-399,64 L-408,69 L-413,76 L-418,90" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58,88 L57,106" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M80,90 L73,91 L67,93 L61,98 L57,106" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M53,166 L55,170 L53,174 L49,177 L46,180 L41,181" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M465,133 L461,126 L457,120 L451,115 L440,113" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-418,90 L-415,58 L-414,15 L-417,7 L-425,0 L-437,-3" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-414,15 L-412,8 L-406,2 L-399,-1 L-388,-3" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M61,25 L66,11 L76,2 L94,-3" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M465,133 L465,115 L469,16 L466,8 L458,1 L444,-4" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M469,16 L471,7 L479,1 L494,-4" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28,-3 L46,2 L56,12 L61,25" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59,71 L61,79 L66,84 L73,88 L80,90" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M59,71 L55,78 L48,84 L37,87" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="-723.5" y1="-1.4" x2="683.4" y2="-1.4" stroke="#262b33" stroke-width="30"/>
+<line x1="-663.5" y1="-1.4" x2="623.4" y2="-1.4" stroke="#fff" stroke-width="3" stroke-dasharray="44 34"/>
+<line x1="-422.0" y1="58.0" x2="473.3" y2="116.7" stroke="#262b33" stroke-width="30"/>
+<line x1="-362.1" y1="62.0" x2="413.5" y2="112.8" stroke="#fff" stroke-width="3" stroke-dasharray="44 34"/>
+<path d="M40,43 L80,45" fill="none" stroke="#d42a2a" stroke-width="13"/>
+<path d="M-394,29 L-434,28" fill="none" stroke="#d42a2a" stroke-width="13"/>
+<path d="M487,58 L447,57" fill="none" stroke="#d42a2a" stroke-width="13"/>
+<path d="M-439,98 L-399,99" fill="none" stroke="#d42a2a" stroke-width="13"/>
+<path d="M35,128 L75,131" fill="none" stroke="#d42a2a" stroke-width="13"/>
+<path d="M-399,99 L-439,97" fill="none" stroke="#d42a2a" stroke-width="13"/>
+<path d="M484,157 L444,156" fill="none" stroke="#d42a2a" stroke-width="13"/>
+</g>
+<g><rect x="-840" y="-42" width="62" height="37" rx="10" fill="#262b33"/><text x="-809" y="-14" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">05</text></g>
+<g><rect x="737" y="-42" width="62" height="37" rx="10" fill="#262b33"/><text x="768" y="-14" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">23</text></g>
+<g><rect x="-538" y="58" width="62" height="37" rx="10" fill="#262b33"/><text x="-507" y="86" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">06</text></g>
+<g><rect x="527" y="128" width="62" height="37" rx="10" fill="#262b33"/><text x="558" y="156" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">24</text></g>
+<g><rect x="-407" y="98" width="29" height="27" rx="6" fill="#1d1d1d"/><text x="-392" y="119" font-size="20" font-weight="700" fill="#ffd400" text-anchor="middle">A</text></g>
+<g><rect x="67" y="126" width="29" height="27" rx="6" fill="#1d1d1d"/><text x="82" y="147" font-size="20" font-weight="700" fill="#ffd400" text-anchor="middle">B</text></g>
+<g><rect x="475" y="162" width="29" height="27" rx="6" fill="#1d1d1d"/><text x="490" y="183" font-size="20" font-weight="700" fill="#ffd400" text-anchor="middle">D</text></g>
+<g><rect x="-407" y="16" width="29" height="27" rx="6" fill="#1d1d1d"/><text x="-392" y="37" font-size="20" font-weight="700" fill="#ffd400" text-anchor="middle">A</text></g>
+<g><rect x="67" y="34" width="29" height="27" rx="6" fill="#1d1d1d"/><text x="82" y="55" font-size="20" font-weight="700" fill="#ffd400" text-anchor="middle">B</text></g>
+<g><rect x="475" y="48" width="29" height="27" rx="6" fill="#1d1d1d"/><text x="490" y="69" font-size="20" font-weight="700" fill="#ffd400" text-anchor="middle">D</text></g>
+<g><circle cx="-300" cy="222" r="26" fill="#fff" stroke="#1f2430" stroke-width="7"/><text x="-300" y="232" font-size="26" font-weight="700" fill="#1f2430" text-anchor="middle">S</text></g>
+<g><circle cx="-95" cy="215" r="26" fill="#fff" stroke="#1f2430" stroke-width="7"/><text x="-95" y="225" font-size="26" font-weight="700" fill="#1f2430" text-anchor="middle">CS</text></g>
+<g><circle cx="300" cy="245" r="26" fill="#fff" stroke="#1f2430" stroke-width="7"/><text x="300" y="255" font-size="26" font-weight="700" fill="#1f2430" text-anchor="middle">CN</text></g>
+<g><circle cx="720" cy="262" r="26" fill="#fff" stroke="#1f2430" stroke-width="7"/><text x="720" y="272" font-size="26" font-weight="700" fill="#1f2430" text-anchor="middle">N</text></g>
+<g><rect x="105" y="222" width="71" height="32" rx="10" fill="#fff"/><text x="140" y="246" font-size="22" font-weight="700" fill="#3d4452" text-anchor="middle">TPS</text></g>
+<circle cx="-442" cy="35" r="70" fill="#d42a2a" opacity="0.22"/>
+<text x="-542" y="43" font-size="22" font-weight="700" fill="#d42a2a" text-anchor="middle">HS1</text>
+<circle cx="59" cy="40" r="34" fill="#d42a2a" opacity="0.22"/>
+<text x="-3" y="48" font-size="22" font-weight="700" fill="#d42a2a" text-anchor="middle">HS2</text>
+<circle cx="466" cy="55" r="34" fill="#d42a2a" opacity="0.22"/>
+<text x="404" y="63" font-size="22" font-weight="700" fill="#d42a2a" text-anchor="middle">HS3</text>
+<line x1="-724" y1="-1" x2="-620" y2="-200" stroke="#7b2fbf" stroke-width="5"/>
+<line x1="683" y1="-1" x2="560" y2="-200" stroke="#7b2fbf" stroke-width="5"/>
+<line x1="-422" y1="58" x2="-700" y2="220" stroke="#7b2fbf" stroke-width="5"/>
+<line x1="473" y1="117" x2="300" y2="-120" stroke="#7b2fbf" stroke-width="5"/>
+<circle cx="-724" cy="-1" r="16" fill="#7b2fbf" stroke="#fff" stroke-width="5"/>
+<rect x="-716" y="-200" width="193" height="72" rx="12" fill="#fff" stroke="#7b2fbf" stroke-width="6"/>
+<text x="-620" y="-167" font-size="20" font-weight="700" fill="#1f2430" text-anchor="middle">05 · cabeceira</text>
+<text x="-620" y="-142" font-size="20" font-weight="400" fill="#1f2430" text-anchor="middle">TORA 1410 m</text>
+<circle cx="683" cy="-1" r="16" fill="#7b2fbf" stroke="#fff" stroke-width="5"/>
+<rect x="464" y="-200" width="193" height="72" rx="12" fill="#fff" stroke="#7b2fbf" stroke-width="6"/>
+<text x="560" y="-167" font-size="20" font-weight="700" fill="#1f2430" text-anchor="middle">23 · cabeceira</text>
+<text x="560" y="-142" font-size="20" font-weight="400" fill="#1f2430" text-anchor="middle">TORA 1410 m</text>
+<circle cx="-422" cy="58" r="16" fill="#7b2fbf" stroke="#fff" stroke-width="5"/>
+<rect x="-796" y="220" width="193" height="72" rx="12" fill="#fff" stroke="#7b2fbf" stroke-width="6"/>
+<text x="-700" y="253" font-size="20" font-weight="700" fill="#1f2430" text-anchor="middle">06 · cabeceira</text>
+<text x="-700" y="278" font-size="20" font-weight="400" fill="#1f2430" text-anchor="middle">TORA 899 m</text>
+<circle cx="473" cy="117" r="16" fill="#7b2fbf" stroke="#fff" stroke-width="5"/>
+<rect x="204" y="-120" width="193" height="72" rx="12" fill="#fff" stroke="#7b2fbf" stroke-width="6"/>
+<text x="300" y="-87" font-size="20" font-weight="700" fill="#1f2430" text-anchor="middle">24 · cabeceira</text>
+<text x="300" y="-62" font-size="20" font-weight="400" fill="#1f2430" text-anchor="middle">TORA 899 m</text>
+<g transform="translate(760,-140) rotate(60.4) scale(0.6)"><path d="M0,-130 L36,44 L0,16 L-36,44 z" fill="#1f2430"/><text x="0" y="-152" font-size="50" font-weight="700" text-anchor="middle" fill="#1f2430">N</text></g>
+<g fill="#1f2430"><rect x="-850" y="-260" width="100" height="10"/><rect x="-750" y="-260" width="100" height="10" fill="none" stroke="#1f2430" stroke-width="3"/><text x="-850" y="-270" font-size="22">0</text><text x="-650" y="-270" font-size="22" text-anchor="middle">200 m</text></g>
+<text x="870" y="474" font-size="15" fill="#5b6372" text-anchor="end">Base: © OpenStreetMap contributors (ODbL) · ADC e PDC SBME / ROTAER · fora de escala para navegação</text>
+</svg>
