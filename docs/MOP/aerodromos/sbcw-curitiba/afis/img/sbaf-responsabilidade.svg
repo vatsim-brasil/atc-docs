@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1185 -470 2378 1030" width="1034" height="448" role="img" aria-label="SBAF: áreas de responsabilidade do Solo e da Rádio" font-family="Ubuntu Sans, Ubuntu, Segoe UI, Roboto, Arial, sans-serif">
+<title>SBAF: áreas de responsabilidade do Solo e da Rádio</title>
+<defs><marker id="ar-dep" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3" markerHeight="3" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#12a150"/></marker><marker id="ar-arr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3" markerHeight="3" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3d7fd6"/></marker><marker id="ar-alt" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3" markerHeight="3" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c26a00"/></marker></defs>
+<rect x="-1185" y="-470" width="2378" height="1030" rx="50" fill="#f5f6f8"/>
+<rect x="-1185" y="-470" width="2378" height="1030" rx="50" fill="#2f7fd0" opacity="0.12"/>
+<path d="M-1055,9 L1063,9 L1063,-141 L-1055,-141 Z" fill="#e0a100" opacity="0.28"/>
+<g>
+<path d="M581,329 L575,332 L583,348 L573,354 L579,365 L594,357 L603,376 L582,386 L586,395 L623,376 L618,365 L634,356 L617,328 L636,320 L647,329 L656,333 L667,333 L677,327 L689,351 L710,387 L736,373 L808,335 L819,329 L854,311 L864,305 L952,258 L965,252 L931,187 L931,175 L940,168 L979,169 L992,161 L999,148 L1002,53 L994,40 L980,32 L944,31 L933,27 L909,34 L906,40 L901,47 L896,52 L556,227 L551,231 L547,237 L544,246 L547,259 L581,329 Z" fill="#cfd3d9" fill-rule="evenodd"/>
+<path d="M-672,285 L-524,271 L-499,269 L-495,346 L-489,355 L-477,360 L-456,358 L-428,355 L-417,361 L-417,387 L-493,392 L-512,389 L-985,443 L-988,429 L-989,414 L-958,412 L-908,407 L-894,406 L-660,381 L-672,285 Z" fill="#cfd3d9" fill-rule="evenodd"/>
+<path d="M-241,390 L-254,436 L-261,434 L-269,462 L-121,503 L-78,492 L4,483 L12,482 L44,478 L59,477 L55,445 L-16,457 L-105,468 L-114,428 L-149,417 L-241,390 Z" fill="#cfd3d9" fill-rule="evenodd"/>
+<path d="M-326,460 L-322,443 L-280,454 L-284,471 L-326,460 Z" fill="#3d4452" fill-rule="evenodd"/>
+<path d="M-491,420 L-493,392 L-417,387 L-415,415 L-491,420 Z" fill="#3d4452" fill-rule="evenodd"/>
+<path d="M-985,443 L-981,474 L-918,466 L-918,468 L-911,468 L-911,469 L-894,467 L-894,464 L-870,461 L-870,467 L-844,464 L-845,458 L-828,456 L-828,459 L-818,458 L-819,455 L-805,453 L-805,456 L-797,455 L-798,453 L-781,451 L-780,457 L-751,454 L-752,447 L-739,446 L-739,449 L-731,448 L-731,445 L-721,444 L-721,447 L-715,446 L-715,450 L-708,449 L-708,446 L-708,446 L-708,442 L-708,442 L-707,447 L-697,446 L-698,441 L-697,441 L-696,447 L-661,443 L-660,447 L-643,445 L-643,441 L-607,437 L-559,432 L-559,430 L-550,429 L-550,424 L-509,419 L-512,389 L-985,443 Z" fill="#3d4452" fill-rule="evenodd"/>
+<path d="M-405,420 L-390,398 L-332,437 L-347,459 L-405,420 Z" fill="#3d4452" fill-rule="evenodd"/>
+<path d="M730,425 L828,374 L808,335 L736,373 L710,387 L730,425 Z" fill="#3d4452" fill-rule="evenodd"/>
+<path d="M975,299 L952,258 L864,305 L886,346 L975,299 Z" fill="#3d4452" fill-rule="evenodd"/>
+<path d="M862,325 L854,311 L819,329 L827,344 L862,325 Z" fill="#3d4452" fill-rule="evenodd"/>
+<path d="M-456,434 L-451,425 L-443,430 L-441,427 L-435,431 L-434,429 L-419,438 L-425,447 L-422,449 L-425,454 L-456,434 Z" fill="#3d4452" fill-rule="evenodd"/>
+<path d="M-370,469 L-326,480 L-333,507 L-377,496 L-370,469 Z" fill="#3d4452" fill-rule="evenodd"/>
+<path d="M-451,450 L-401,483 L-416,505 L-466,473 L-451,450 Z" fill="#3d4452" fill-rule="evenodd"/>
+<path d="M-416,457 L-412,451 L-406,441 L-387,453 L-397,469 L-416,457 Z" fill="#3d4452" fill-rule="evenodd"/>
+<path d="M-412,451 L-421,446 L-413,433 L-404,439 L-406,441 L-412,451 Z" fill="#3d4452" fill-rule="evenodd"/>
+<path d="M416,396 L399,386 L415,358 L419,361 L428,344 L445,353 L447,349 L475,365 L465,382 L448,373 L445,379 L447,380 L445,384 L449,386 L443,397 L432,391 L434,387 L430,384 L432,382 L425,379 L416,396 Z" fill="#3d4452" fill-rule="evenodd"/>
+<path d="M-508,331 L-507,-66" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M697,325 L723,312 L903,219 L907,217 L909,213 L910,208 L917,148 L917,125 L917,106 L918,71 L918,67 L918,26 L919,-66" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-113,487 L-179,-66" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M918,26 L921,29 L926,33 L930,35 L945,35 L972,35 L980,37 L985,41 L990,47 L992,52 L992,67 L992,98 L991,107 L991,142 L991,147 L988,152 L985,156 L982,159 L978,161 L974,162 L936,161 L930,161 L925,159 L921,156 L919,153 L917,148" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M991,107 L990,111 L989,114 L986,117 L982,119 L976,120 L932,119 L928,119 L925,116 L921,113 L919,110 L917,106" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M992,67 L990,71 L989,74 L986,76 L982,78 L977,78 L931,78 L925,76 L921,72 L918,67" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M918,71 L916,66 L912,62 L908,59 L903,57 L898,57 L842,86 L817,99 L805,105 L767,124 L739,139 L721,148 L685,167 L666,176 L650,185 L644,188" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M917,125 L913,130 L908,134 L875,151 L839,169 L802,188 L774,203 L736,222 L690,245 L653,264 L633,275 L632,275 L615,284 L601,291" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M632,275 L629,278 L627,281 L627,286 L629,291 L642,316 L646,321 L651,325 L659,326 L665,326 L669,324 L674,322 L681,323 L694,324 L697,325 L705,326 L711,328 L714,332 L719,340 L736,373" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M736,222 L731,223 L727,223 L724,221 L716,207 L698,173 L695,169 L692,167 L688,167 L685,167" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M774,203 L769,204 L764,203 L760,200 L757,195 L735,152 L734,147 L736,143 L739,139" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M735,152 L733,150 L731,149 L726,148 L721,148" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M644,188 L616,202 L579,220 L564,228 L554,236 L548,248 L565,284" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M666,176 L661,183 L660,191 L690,245" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M660,191 L655,187 L650,185" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M616,202 L653,264" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M579,220 L615,284" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M842,86 L875,151" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M805,105 L839,169" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M767,124 L802,188" fill="none" stroke="#a9afb8" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="-994.5" y1="-66.2" x2="1003.1" y2="-66.2" stroke="#262b33" stroke-width="46"/>
+<line x1="-934.5" y1="-66.2" x2="943.1" y2="-66.2" stroke="#fff" stroke-width="3" stroke-dasharray="44 34"/>
+<path d="M-989,-67 L-983,430" fill="none" stroke="#a9afb8" stroke-width="11" stroke-dasharray="18 12"/>
+<path d="M-1002,2 L-974,30 M-1002,30 L-974,2" stroke="#d42a2a" stroke-width="6"/>
+<path d="M-1001,85 L-973,113 M-1001,113 L-973,85" stroke="#d42a2a" stroke-width="6"/>
+<path d="M-1000,168 L-972,196 M-1000,196 L-972,168" stroke="#d42a2a" stroke-width="6"/>
+<path d="M-999,251 L-971,279 M-999,279 L-971,251" stroke="#d42a2a" stroke-width="6"/>
+<path d="M-998,334 L-970,362 M-998,362 L-970,334" stroke="#d42a2a" stroke-width="6"/>
+<path d="M-483,9 L-531,9" fill="none" stroke="#d42a2a" stroke-width="13"/>
+<path d="M942,9 L894,8" fill="none" stroke="#d42a2a" stroke-width="13"/>
+<path d="M-146,6 L-194,12" fill="none" stroke="#d42a2a" stroke-width="13"/>
+</g>
+<g><rect x="-1128" y="-99" width="87" height="66" rx="10" fill="#262b33"/><text x="-1085" y="-50" font-size="46" font-weight="700" fill="#fff" text-anchor="middle">08</text></g>
+<g><rect x="1050" y="-99" width="87" height="66" rx="10" fill="#262b33"/><text x="1093" y="-50" font-size="46" font-weight="700" fill="#fff" text-anchor="middle">26</text></g>
+<path d="M-1055,9 L1063,9 L1063,-141 L-1055,-141 Z" fill="none" stroke="#e0a100" stroke-width="7" stroke-dasharray="30 18"/>
+<g><rect x="839" y="104" width="41" height="52" rx="6" fill="#1d1d1d"/><text x="860" y="143" font-size="38" font-weight="700" fill="#ffd400" text-anchor="middle">A</text></g>
+<g><rect x="-111" y="124" width="41" height="52" rx="6" fill="#1d1d1d"/><text x="-90" y="163" font-size="38" font-weight="700" fill="#ffd400" text-anchor="middle">B</text></g>
+<g><rect x="-481" y="124" width="41" height="52" rx="6" fill="#1d1d1d"/><text x="-460" y="163" font-size="38" font-weight="700" fill="#ffd400" text-anchor="middle">C</text></g>
+<g><rect x="-951" y="174" width="41" height="52" rx="6" fill="#1d1d1d"/><text x="-930" y="213" font-size="38" font-weight="700" fill="#ffd400" text-anchor="middle">D</text></g>
+<g><rect x="843" y="226" width="114" height="49" rx="10" fill="#fff"/><text x="900" y="262" font-size="34" font-weight="700" fill="#1f2430" text-anchor="middle">BASE</text></g>
+<g><rect x="102" y="426" width="156" height="49" rx="10" fill="#fff"/><text x="180" y="462" font-size="34" font-weight="700" fill="#1f2430" text-anchor="middle">PARQUE</text></g>
+<g><rect x="-768" y="306" width="135" height="49" rx="10" fill="#fff"/><text x="-700" y="342" font-size="34" font-weight="700" fill="#1f2430" text-anchor="middle">MUSAL</text></g>
+<rect x="-455" y="-400" width="910" height="122" rx="12" fill="#fff" stroke="#e0a100" stroke-width="6"/>
+<text x="0" y="-346" font-size="40" font-weight="700" fill="#1f2430" text-anchor="middle">RÁDIO (AFIS)</text>
+<text x="0" y="-296" font-size="40" font-weight="400" fill="#1f2430" text-anchor="middle">pista 08/26 e TWY até o ponto de espera</text>
+<rect x="-141" y="70" width="842" height="172" rx="12" fill="#fff" stroke="#2f7fd0" stroke-width="6"/>
+<text x="280" y="124" font-size="40" font-weight="700" fill="#1f2430" text-anchor="middle">GND</text>
+<text x="280" y="174" font-size="40" font-weight="400" fill="#1f2430" text-anchor="middle">pátios Base, Parque e Musal</text>
+<text x="280" y="224" font-size="40" font-weight="400" fill="#1f2430" text-anchor="middle">e TWY A, B e C até o ponto de espera</text>
+<g transform="translate(1043,330) rotate(28.4)"><path d="M0,-130 L36,44 L0,16 L-36,44 z" fill="#1f2430"/><text x="0" y="-152" font-size="50" font-weight="700" text-anchor="middle" fill="#1f2430">N</text></g>
+<g fill="#1f2430"><rect x="493.110297497944" y="470" width="250" height="16"/><rect x="743.110297497944" y="470" width="250" height="16" fill="none" stroke="#1f2430" stroke-width="5"/><text x="493.110297497944" y="454" font-size="38">0</text><text x="993.110297497944" y="454" font-size="38" text-anchor="middle">500 m</text></g>
+<text x="1153" y="530" font-size="30" fill="#5b6372" text-anchor="end">Base: © OpenStreetMap contributors (ODbL) · ADC e PDC SBAF / ROTAER · fora de escala para navegação</text>
+</svg>
