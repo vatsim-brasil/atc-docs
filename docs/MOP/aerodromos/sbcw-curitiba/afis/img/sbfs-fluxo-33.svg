@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-407 -300 826 680" width="1033" height="850" role="img" aria-label="SBFS: fluxo de solo, pista 33" font-family="Ubuntu Sans, Ubuntu, Segoe UI, Roboto, Arial, sans-serif">
+<title>SBFS: fluxo de solo, pista 33</title>
+<defs><marker id="ar-dep" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3" markerHeight="3" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#12a150"/></marker><marker id="ar-arr" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3" markerHeight="3" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3d7fd6"/></marker><marker id="ar-alt" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3" markerHeight="3" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c26a00"/></marker></defs>
+<rect x="-407" y="-300" width="826" height="680" rx="20" fill="#f5f6f8"/>
+<g>
+<path d="M-255,-80 L-5,-80 L-5,-138 L-90,-137 L-90,-140 L-255,-140 Z" fill="#cfd3d9"/>
+<path d="M5,-97 L185,-102 L185,-158 L97,-159 L94,-182 L-24,-184 L-25,-213 L-90,-215 L-90,-137 L-5,-139 L-3,-99 L5,-97 Z" fill="#cfd3d9" fill-rule="evenodd"/>
+<path d="M4,-7 L5,-97" fill="none" stroke="#a9afb8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-245,-6 L-228,-80" fill="none" stroke="#a9afb8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5,-97 L5,-85" fill="none" stroke="#a9afb8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="-277.4" y1="-5.8" x2="288.6" y2="-5.8" stroke="#262b33" stroke-width="31"/>
+<line x1="-237.4" y1="-5.8" x2="248.6" y2="-5.8" stroke="#fff" stroke-width="2" stroke-dasharray="18 14"/>
+<circle cx="-259" cy="12" r="28" fill="#262b33"/>
+<circle cx="271" cy="-24" r="28" fill="#262b33"/>
+<line x1="-277.4" y1="-21.8" x2="-277.4" y2="10.2" stroke="#fff" stroke-width="5"/>
+<line x1="288.6" y1="-21.8" x2="288.6" y2="10.2" stroke="#fff" stroke-width="5"/>
+<path d="M-16,15 L28,14 L27,-30 L-16,-29 L-16,15 Z" fill="none" stroke="#0f9d8a" stroke-width="4"/>
+<text x="6" y="3" font-size="32" font-weight="700" fill="#0f9d8a" text-anchor="middle">H</text>
+<path d="M16,-46 L-8,-46" fill="none" stroke="#d42a2a" stroke-width="6"/>
+<path d="M-224,-43 L-248,-49" fill="none" stroke="#d42a2a" stroke-width="6"/>
+</g>
+<g><rect x="-367" y="-23" width="60" height="35" rx="10" fill="#262b33"/><text x="-337" y="3" font-size="24" font-weight="700" fill="#fff" text-anchor="middle">15</text></g>
+<g><rect x="319" y="-23" width="60" height="35" rx="10" fill="#262b33"/><text x="349" y="3" font-size="24" font-weight="700" fill="#fff" text-anchor="middle">33</text></g>
+<path d="M-16,-6 L-245,-6 L-245,-6 L-245,-6 L-228,-80 L-130,-122" fill="none" stroke="#c26a00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="44 28" marker-end="url(#ar-alt)"/>
+<path d="M-6,-5 L6,0 L-6,5 z" fill="#fff" transform="translate(-176.0,-5.8) rotate(-180.0)"/>
+<path d="M-6,-5 L6,0 L-6,5 z" fill="#fff" transform="translate(-214.3,-85.9) rotate(-23.2)"/>
+<path d="M100,-135 L5,-135 L5,-97 L4,-7 L4,-6 L-196,-6" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M100,-135 L5,-135 L5,-97 L4,-7 L4,-6 L-196,-6" fill="none" stroke="#12a150" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ar-dep)"/>
+<path d="M-6,-5 L6,0 L-6,5 z" fill="#fff" transform="translate(4.7,-70.0) rotate(90.3)"/>
+<path d="M-6,-5 L6,0 L-6,5 z" fill="#fff" transform="translate(-91.5,-5.8) rotate(-180.0)"/>
+<path d="M249,-6 L4,-6 L14,-6 L14,-7 L15,-97 L15,-125 L100,-125" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M249,-6 L4,-6 L14,-6 L14,-7 L15,-97 L15,-125 L100,-125" fill="none" stroke="#3d7fd6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ar-arr)"/>
+<path d="M-6,-5 L6,0 L-6,5 z" fill="#fff" transform="translate(88.6,-5.8) rotate(-180.0)"/>
+<path d="M-6,-5 L6,0 L-6,5 z" fill="#fff" transform="translate(14.7,-70.9) rotate(-89.7)"/>
+<g><rect x="9" y="-59" width="29" height="27" rx="6" fill="#1d1d1d"/><text x="24" y="-38" font-size="20" font-weight="700" fill="#ffd400" text-anchor="middle">A</text></g>
+<g><rect x="-277" y="-59" width="29" height="27" rx="6" fill="#1d1d1d"/><text x="-262" y="-38" font-size="20" font-weight="700" fill="#ffd400" text-anchor="middle">B</text></g>
+<g><rect x="-184" y="-238" width="108" height="26" rx="10" fill="#fff"/><text x="-130" y="-219" font-size="18" font-weight="700" fill="#1f2430" text-anchor="middle">PÁTIO 2</text></g>
+<g><rect x="66" y="-253" width="108" height="26" rx="10" fill="#fff"/><text x="120" y="-234" font-size="18" font-weight="700" fill="#1f2430" text-anchor="middle">PÁTIO 1</text></g>
+<line x1="-116" y1="-6" x2="-100" y2="90" stroke="#12a150" stroke-width="2.5"/>
+<rect x="-213" y="90" width="225" height="52" rx="6" fill="#fff" stroke="#12a150" stroke-width="3"/>
+<text x="-100" y="113" font-size="17" font-weight="700" fill="#1f2430" text-anchor="middle">Decolagem 33: pela A,</text>
+<text x="-100" y="134" font-size="17" font-weight="400" fill="#1f2430" text-anchor="middle">da interseção (~280 m)</text>
+<line x1="169" y1="-6" x2="170" y2="90" stroke="#3d7fd6" stroke-width="2.5"/>
+<rect x="57" y="90" width="225" height="52" rx="6" fill="#fff" stroke="#3d7fd6" stroke-width="3"/>
+<text x="170" y="113" font-size="17" font-weight="700" fill="#1f2430" text-anchor="middle">Pouso 33: livra pela A</text>
+<text x="170" y="134" font-size="17" font-weight="400" fill="#1f2430" text-anchor="middle">(~300 m da cabeceira)</text>
+<line x1="-225" y1="-6" x2="-290" y2="190" stroke="#c26a00" stroke-width="2.5"/>
+<rect x="-398" y="190" width="216" height="52" rx="6" fill="#fff" stroke="#c26a00" stroke-width="3"/>
+<text x="-290" y="213" font-size="17" font-weight="700" fill="#1f2430" text-anchor="middle">Para o pátio 2: segue</text>
+<text x="-290" y="234" font-size="17" font-weight="400" fill="#1f2430" text-anchor="middle">até a B</text>
+<g transform="translate(359,280) scale(0.4) rotate(-34.5)"><path d="M0,-130 L36,44 L0,16 L-36,44 z" fill="#1f2430"/><text x="0" y="-152" font-size="50" font-weight="700" text-anchor="middle" fill="#1f2430">N</text></g>
+<g fill="#1f2430"><rect x="168.61581256096156" y="340" width="50" height="6"/><rect x="218.61581256096156" y="340" width="50" height="6" fill="none" stroke="#1f2430" stroke-width="2"/><text x="168.61581256096156" y="333" font-size="16">0</text><text x="268.61581256096156" y="333" font-size="16" text-anchor="middle">100 m</text></g>
+<text x="403" y="368" font-size="13" fill="#5b6372" text-anchor="end">Base: © OpenStreetMap contributors (ODbL) · ADC e PDC SBFS · fora de escala para navegação</text>
+</svg>
