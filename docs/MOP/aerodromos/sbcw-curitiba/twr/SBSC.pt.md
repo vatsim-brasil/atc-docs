@@ -47,9 +47,10 @@
 ## :material-headset: Órgãos ATC
 | Código     | Abrev. | Indicativo de Chamada | Frequência | Observações |
 | ---------- | ------ | --------------------- | ---------- | ----------- |
-| **SBSC_DEL** | `DSC` | Tráfego Santa Cruz | **132.200** |  |
-| **SBSC_GND** | `GSC` | Solo Santa Cruz | **121.800** |  |
-| **SBSC_TWR** | `TSC` | Torre Santa Cruz | **118.800** |  |
+| **SBSC_MIL_DEL** | `DSC` | Tráfego Santa Cruz | **132.200** |  |
+| **SBSC_MIL_GND** | `GSC` | Solo Santa Cruz | **121.800** |  |
+| **SBSC_MIL_TWR** | `TSC` | Torre Santa Cruz | **118.800** |  |
+| **SBSC_MIL_APP** | `ASC` | Controle Santa Cruz | **133.700** | Área própria na [TMA Rio](../../../terminais/sbcw-curitiba/SBWJ.pt.md#app-santa-cruz-sbsc_mil_app) |
 
 ## :material-airplane-takeoff: Operações
 

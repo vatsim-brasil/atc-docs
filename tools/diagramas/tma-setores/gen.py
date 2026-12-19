@@ -38,13 +38,24 @@ TMAS = {
         "final": lambda s: s["rot"].startswith("F"),
         "cobertura": {},
     },
+    # Pacote SBCW de 19 DEZ 2026: T1–T7, finais FGL/FRJ (parte baixa do T6 e do T7) e a área
+    # do APP Santa Cruz (SC), que fica por cima de parte do T3, T3F e T4F
     "SBWJ": {
         "nome": "TMA Rio de Janeiro",
         "aerodromos": {"SBGL": (-43.2506, -22.8100), "SBRJ": (-43.1628, -22.9104),
                        "SBJR": (-43.3722, -22.9868), "SBSC": (-43.7191, -22.9324)},
-        "cores": {"NE": "#f472b6", "APP": "#38bdf8"},
-        "final": lambda s: s["rot"] in ("RJ", "GL"),
-        "cobertura": {"SBWJ_N_APP": ["SBWJ_GL_APP"], "SBWJ_S_APP": ["SBWJ_RJ_APP"]},
+        "cores": {"S": "#60a5fa", "N": "#a78bfa", "E": "#34d399", "NE": "#f472b6", "APP": "#38bdf8"},
+        "final": lambda s: s["rot"] in ("FGL", "FRJ", "SC"),
+        "cobertura": {},
+    },
+    # Pacote SBCW de 19 DEZ 2026: T1 e T2 (Macaé 1, até FL145) e T3–T8 (Macaé 2, sobre o mar)
+    "SBWE": {
+        "nome": "TMA Macaé",
+        "aerodromos": {"SBME": (-41.7661, -22.3417), "SBCP": (-41.3078, -21.7011), "SBFS": (-41.0685, -22.0305)},
+        "cores": {"W": "#60a5fa", "E": "#34d399", "APP": "#38bdf8"},
+        "final": lambda s: False,
+        "cobertura": {},
+        "contorno": "uniao",  # a TMA tem dois volumes: o contorno é a união dos setores
     },
     # Setores do pacote (iguais aos da AIP: T1–T4 = 01–04, FCF = 05+06, FBH = 07+08)
     "SBWH": {
@@ -88,7 +99,35 @@ def ler_pagina(path):
     paleta = json.loads(re.search(r"const paletaSetores = (\[.*?\]);", texto).group(1).replace("'", '"'))
     tmas = [v for v in volumes if v["tipo"] == "tma"]
     tma = next((v for v in tmas if v["nome"].endswith("1")), tmas[0])
-    return setores, tma["contorno"], paleta, TMAS[tma["id"]]
+    cfg = TMAS[tma["id"]]
+    if cfg.get("contorno") == "uniao":
+        return setores, uniao([s["contorno"] for s in setores]), paleta, cfg
+    return setores, tma["contorno"], paleta, cfg
+
+
+def uniao(polis):
+    """Contorno da união de polígonos vizinhos que dividem as mesmas divisas (cancela as arestas comuns)."""
+    arestas = set()
+    for poli in polis:
+        c = [tuple(p) for p in poli]
+        for a, b in zip(c, c[1:] + c[:1]):
+            if (b, a) in arestas or (a, b) in arestas:
+                arestas.discard((b, a))
+                arestas.discard((a, b))
+            else:
+                arestas.add((a, b))
+    adj = {}
+    for a, b in arestas:
+        adj.setdefault(a, []).append(b)
+        adj.setdefault(b, []).append(a)
+    inicio = next(iter(adj))
+    res, ant, at = [inicio], None, inicio
+    while True:
+        prox = adj[at][0] if adj[at][0] != ant else adj[at][1]
+        if prox == inicio:
+            return [list(p) for p in res]
+        res.append(prox)
+        ant, at = at, prox
 
 
 def rotulo(posicao):

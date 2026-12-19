@@ -47,9 +47,10 @@
 ## :material-headset: ATC Units
 | Code     | Abbr. | Callsign | Frequency | Remarks |
 | ---------- | ------ | --------------------- | ---------- | ----------- |
-| **SBSC_DEL** | `DSC` | Santa Cruz Clearance | **132.200** |  |
-| **SBSC_GND** | `GSC` | Santa Cruz Ground | **121.800** |  |
-| **SBSC_TWR** | `TSC` | Santa Cruz Tower | **118.800** |  |
+| **SBSC_MIL_DEL** | `DSC` | Santa Cruz Clearance | **132.200** |  |
+| **SBSC_MIL_GND** | `GSC` | Santa Cruz Ground | **121.800** |  |
+| **SBSC_MIL_TWR** | `TSC` | Santa Cruz Tower | **118.800** |  |
+| **SBSC_MIL_APP** | `ASC` | Santa Cruz Control | **133.700** | Own area in the [Rio TMA](../../../terminais/sbcw-curitiba/SBWJ.en.md#santa-cruz-app-sbsc_mil_app) |
 
 ## :material-airplane-takeoff: Operations
 

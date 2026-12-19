@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 560" width="620" height="560" role="img" aria-label="TMA Macaé: setores do APP" font-family="Ubuntu Sans, Ubuntu, Segoe UI, Roboto, Arial, sans-serif">
+<title>TMA Macaé: setores do APP</title>
+<rect width="620" height="560" rx="12" fill="#f8fafc"/>
+<path d="M589.6,56.1 L445.7,52.1 L368.2,76.5 L262.1,46.0 L166.2,55.0 L108.9,142.4 L24.0,271.5 L74.9,333.8 L87.6,380.9 L193.5,424.3 L220.2,435.2 L444.8,525.3 L515.3,373.6 L565.6,264.2 L596.0,197.5 Z" fill="#e2e8f0"/>
+<path d="M231.3,226.1 L246.8,216.1 L270.9,225.4 L337.5,253.1 L380.3,258.9 L360.4,301.5 L286.3,369.2 L220.2,435.2 L193.5,424.3 Z" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M376.8,94.0 L418.2,177.3 L409.6,195.9 L380.3,258.9 L337.5,253.1 L270.9,225.4 L246.8,216.1 L281.4,193.5 L312.5,138.4 Z" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M360.4,301.5 L286.3,369.2 L220.2,435.2 L444.8,525.3 L515.3,373.6 L429.7,333.9 Z" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M409.6,195.9 L479.3,226.7 L429.7,333.9 L360.4,301.5 L380.3,258.9 Z" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M368.2,76.5 L376.8,94.0 L418.2,177.3 L409.6,195.9 L479.3,226.7 L565.6,264.2 L596.0,197.5 L589.6,56.1 L445.7,52.1 Z" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M515.3,373.6 L565.6,264.2 L479.3,226.7 L429.7,333.9 Z" fill="none" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
+<g><path d="M24.0,271.5 L108.9,142.4 L212.4,208.0 L231.3,226.1 L193.5,424.3 L87.6,380.9 L74.9,333.8 Z" fill="#74aff8" stroke="#74aff8" stroke-width="3.5" stroke-linejoin="round"/><path d="M368.2,76.5 L376.8,94.0 L312.5,138.4 L281.4,193.5 L246.8,216.1 L231.3,226.1 L212.4,208.0 L108.9,142.4 L166.2,55.0 L262.1,46.0 Z" fill="#74aff8" stroke="#74aff8" stroke-width="3.5" stroke-linejoin="round"/></g>
+<path d="M589.6,56.1 L445.7,52.1 L368.2,76.5 L262.1,46.0 L166.2,55.0 L108.9,142.4 L24.0,271.5 L74.9,333.8 L87.6,380.9 L193.5,424.3 L220.2,435.2 L444.8,525.3 L515.3,373.6 L565.6,264.2 L596.0,197.5 Z" fill="none" stroke="#1e293b" stroke-width="2.6" stroke-linejoin="round"/>
+<circle cx="123.5" cy="258.6" r="3.5" fill="#1e293b"/>
+<text x="129.5" y="271.6" font-size="10.5" fill="#64748b" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="3">SBME</text>
+<circle cx="220.9" cy="111.4" r="3.5" fill="#1e293b"/>
+<text x="226.9" y="124.4" font-size="10.5" fill="#64748b" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="3">SBCP</text>
+<circle cx="271.8" cy="187.1" r="3.5" fill="#1e293b"/>
+<text x="277.8" y="200.1" font-size="10.5" fill="#64748b" font-weight="600" paint-order="stroke" stroke="#fff" stroke-width="3">SBFS</text>
+<text x="153.2" y="165.8" text-anchor="middle" font-size="24" font-weight="800" fill="#1e293b" paint-order="stroke" stroke="#fff" stroke-width="5">SBWE_W_APP</text>
+<text x="153.2" y="187.8" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b" paint-order="stroke" stroke="#fff" stroke-width="4">500 FT – FL145</text>
+</svg>

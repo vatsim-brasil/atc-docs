@@ -30,7 +30,7 @@ Scripts que geram os SVGs das páginas de aeródromo do MOP (visão geral com po
 | `sbcy/` | `docs/MOP/aerodromos/sbaz-amazonica/twr/img/sbcy-*.svg` | GND_DRAW (com `ref`; `Charlie` vira C); pátios traçados das posições da PDC |
 | `sbjr/` | `docs/MOP/aerodromos/sbcw-curitiba/twr/img/sbjr-*.svg` | GND_DRAW (`ref` no campo `ref_2`; pistas do polígono `9.PISTA`); contorno do pátio desenhado à mão a partir da PDC |
 | `point-merge/` | `docs/MOP/terminais/sbcw-curitiba/img/point-merge-*.svg` | Diagramas conceituais da TMA (sem geometria real) |
-| `tma-setores/` | `docs/MOP/terminais/<fir>/img/<tma>-setor-*.svg` (`--setor T1`) e `<tma>-comb-*.svg` (`--combinado SBXP_S_APP`), para SBXP, SBWJ e SBWH | Setores do APP lidos do mapa da própria página (arrays `setores` e `volumes`); ajustes por TMA em `TMAS` |
+| `tma-setores/` | `docs/MOP/terminais/<fir>/img/<tma>-setor-*.svg` (`--setor T1`) e `<tma>-comb-*.svg` (`--combinado SBXP_S_APP`), para SBXP, SBWJ, SBWE e SBWH | Setores do APP lidos do mapa da própria página (arrays `setores` e `volumes`); ajustes por TMA em `TMAS` (na SBWE, o contorno é a união dos setores) |
 | `tma-circulacao/` | `docs/MOP/terminais/<fir>/img/<tma>-circulacao-*.svg` (SBXP e SBWH; a TMA sai do nome da página) | SID e STAR do pacote (`.ese`/`.sct`, passados na linha de comando) e restrições das cartas em `restricoes.py`; configurações de pista em `TMAS` |
 | `tma-transferencias/` | `docs/MOP/terminais/<fir>/img/<tma>-transferencias.svg` e `<tma>-diretos-saidas.svg` (`--saidas`), para SBXP e SBWH | Tabela "Pontos e níveis de transferência" da página e coordenadas dos fixos no `.sct` do pacote |
 
