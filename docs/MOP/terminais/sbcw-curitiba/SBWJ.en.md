@@ -160,7 +160,7 @@ Pick an area in the list: the whole TMA (one position for everything), a combine
 
 - **T sectors (6500 FT – FL245):** T1, T3, T4 and T5 run from 6500 ft to FL245. To the west, the same lateral area is split into T3F, up to FL120, and T4F above it.
 - **Finals (FGL and FRJ):** the lower part of T6 is the SBGL final (`SBGL_F_APP`, 1000 ft to FL120) and the lower part of T7 is the SBRJ final (`SBRJ_F_APP`, 1000 to 7000 ft). T6U and T7U sit above them. When closed, they pass to `SBWJ_N_APP` and `SBWJ_S_APP`.
-- **Santa Cruz APP (SC):** `SBSC_MIL_APP` has its own area, from 6500 ft to FL245, and also takes over the Santa Cruz CTR when the Tower is closed (see [Santa Cruz APP](#santa-cruz-app-sbsc_mil_app)).
+- **Santa Cruz APP (SC):** `SBSC_MIL_APP` has its own area, from 6500 ft to FL245, and also takes over the Santa Cruz CTR when the Tower is closed (see [SBSC](../../aerodromos/sbcw-curitiba/twr/SBSC.en.md#santa-cruz-app)).
 - **Visual sector (V):** controls the Rio 3 and Rio 2 layers (1000 to 6500 ft), where the VFR corridors are. It is not in the picker above because it sits in another layer; see [VFR circulation](#vfr-circulation) and the **TMAs** and **Visual corridors (REA)** layers on the map. When closed, it passes straight to `SBWJ_APP`.
 
 ### Combined positions
@@ -188,16 +188,11 @@ The Tubulão is the Curitiba FIR corridor between the São Paulo and Rio de Jane
 | Tubulão North (UTA T8N) | FL245 – FL600 | `SBWJ_T8_APP` | `SBWJ_N_APP` → `SBWJ_NE_APP` → `SBWJ_APP` |
 | Tubulão South (UTA T8S) | FL245 – FL600 | `SBWJ_T8_APP` | `SBWJ_S_APP` → `SBWJ_APP` |
 
-Above FL245, the UTA T8N and T8S sectors also cover the projection of the Rio de Janeiro TMA. With every Rio APP position offline, the Tubulão returns to Curitiba ACC, starting at `SBCW_E_CTR`.
+Above FL245, the UTA T8N and T8S sectors also cover the projection of the Rio de Janeiro TMA. With every Rio APP position offline, the Tubulão returns to Curitiba ACC, start### Santa Cruz APP (`SBSC_MIL_APP`)
 
-### Santa Cruz APP (`SBSC_MIL_APP`)
+Santa Cruz APP (`SBSC_MIL_APP`, **133.700**) is the military approach unit of Santa Cruz Air Force Base, opened only by FABv controllers. It has its own area in the TMA, from 6500 ft to FL245 (sector SC), and takes over the Santa Cruz CTR; when it is closed, both pass to `SBWJ_S_APP`. The area, its coverage and the military operation rules are on the [SBSC](../../aerodromos/sbcw-curitiba/twr/SBSC.en.md#santa-cruz-app) aerodrome page.
 
-Santa Cruz APP (`SBSC_MIL_APP`, Santa Cruz Control, **133.700**) is the military approach unit of Santa Cruz Air Force Base. In the package it has an area west of the city, from 6500 ft to FL245 (the **APP sectors** layer on the map, sector SC), and sits between Santa Cruz Tower and Rio APP:
-
-- **Santa Cruz CTR** (GND – 2500 FT): `SBSC_MIL_TWR` → `SBSC_MIL_APP` → `SBWJ_S_APP` → `SBWJ_APP`.
-- **Santa Cruz APP area** (6500 FT – FL245): `SBSC_MIL_APP` → `SBWJ_S_APP` → `SBWJ_APP`.
-
-The Santa Cruz positions in the package carry the `MIL` suffix (`SBSC_MIL_DEL`, `SBSC_MIL_GND`, `SBSC_MIL_TWR` and `SBSC_MIL_APP`).
+and `SBSC_MIL_APP`).
 
 ### Aldeia Control (`SBES_APP`)
 

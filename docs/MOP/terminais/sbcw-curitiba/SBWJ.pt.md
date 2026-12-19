@@ -160,7 +160,7 @@ Escolha a área na lista: o setor total (uma posição para toda a TMA), uma pos
 
 - **Setores T (6500 FT – FL245):** T1, T3, T4 e T5 vão de 6500 pés ao FL245. A oeste, o mesmo espaço lateral se divide em T3F, até o FL120, e T4F, acima.
 - **Finais (FGL e FRJ):** a parte baixa do T6 é a final de SBGL (`SBGL_F_APP`, de 1000 pés ao FL120) e a do T7 é a final de SBRJ (`SBRJ_F_APP`, de 1000 a 7000 pés). Acima delas ficam o T6U e o T7U. Fechadas, passam para o `SBWJ_N_APP` e o `SBWJ_S_APP`.
-- **APP Santa Cruz (SC):** o `SBSC_MIL_APP` tem área própria, de 6500 pés ao FL245, e também assume a CTR Santa Cruz quando a Torre está fechada (ver [APP Santa Cruz](#app-santa-cruz-sbsc_mil_app)).
+- **APP Santa Cruz (SC):** o `SBSC_MIL_APP` tem área própria, de 6500 pés ao FL245, e também assume a CTR Santa Cruz quando a Torre está fechada (ver [SBSC](../../aerodromos/sbcw-curitiba/twr/SBSC.pt.md#app-santa-cruz)).
 - **Setor Visual (V):** controla as camadas Rio 3 e Rio 2 (1000 a 6500 pés), onde ficam os corredores VFR. Não aparece no seletor acima porque ocupa outra camada; veja a [circulação VFR](#circulacao-vfr) e as camadas **TMAs** e **Corredores visuais (REA)** no mapa. Fechado, passa direto para o `SBWJ_APP`.
 
 ### Posições combinadas
@@ -188,16 +188,11 @@ O Tubulão é o corredor da FIR Curitiba entre as TMAs São Paulo e Rio de Janei
 | Tubulão Norte (UTA T8N) | FL245 – FL600 | `SBWJ_T8_APP` | `SBWJ_N_APP` → `SBWJ_NE_APP` → `SBWJ_APP` |
 | Tubulão Sul (UTA T8S) | FL245 – FL600 | `SBWJ_T8_APP` | `SBWJ_S_APP` → `SBWJ_APP` |
 
-Acima do FL245, os setores UTA T8N e T8S também cobrem a projeção da TMA Rio de Janeiro. Com todas as posições do APP Rio desconectadas, o Tubulão volta para o ACC Curitiba, a partir de `SBCW_E_CTR`.
+Acima do FL245, os setores UTA T8N e T8S também cobrem a projeção da TMA Rio de Janeiro. Com todas as posições do APP Rio desconectadas, o Tubulão volta para o ACC Curitiba, a par### APP Santa Cruz (`SBSC_MIL_APP`)
 
-### APP Santa Cruz (`SBSC_MIL_APP`)
+O APP Santa Cruz (`SBSC_MIL_APP`, **133.700**) é a aproximação militar da Base Aérea de Santa Cruz, aberta só por controladores da FABv. Ele tem área própria na TMA, de 6500 pés ao FL245 (setor SC), e assume a CTR Santa Cruz; fechado, os dois passam ao `SBWJ_S_APP`. A área, a cobertura e as regras da operação militar estão na página do aeródromo [SBSC](../../aerodromos/sbcw-curitiba/twr/SBSC.pt.md#app-santa-cruz).
 
-O APP Santa Cruz (`SBSC_MIL_APP`, Controle Santa Cruz, **133.700**) é o controle militar da Base Aérea de Santa Cruz. No pacote, ele tem uma área a oeste da cidade, de 6500 pés ao FL245 (camada **Setores do APP** no mapa, setor SC), e fica entre a Torre Santa Cruz e o APP Rio:
-
-- **CTR Santa Cruz** (GND – 2500 FT): `SBSC_MIL_TWR` → `SBSC_MIL_APP` → `SBWJ_S_APP` → `SBWJ_APP`.
-- **Área do APP Santa Cruz** (6500 FT – FL245): `SBSC_MIL_APP` → `SBWJ_S_APP` → `SBWJ_APP`.
-
-As posições de Santa Cruz no pacote têm o sufixo `MIL` (`SBSC_MIL_DEL`, `SBSC_MIL_GND`, `SBSC_MIL_TWR` e `SBSC_MIL_APP`).
+` e `SBSC_MIL_APP`).
 
 ### Controle Aldeia (`SBES_APP`)
 
