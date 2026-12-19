@@ -232,7 +232,7 @@ A AIC N 30/26 trata a CTR Aldeia junto com a TMA Rio[^aic3026]. Na região dos L
 ## :material-note-text-outline: Observações
 
 - Macaé concentra a operação de helicópteros offshore da Bacia de Campos: há diversos helipontos em plataformas designados "Macaé" na AIP (GEN 2.4).
-- No mundo real, a torre de SBME funciona das 0915 às 2100 UTC; fora desse horário há AFIS em 119.200. As pistas 05/23 e 06/24 não operam simultaneamente, e jatos não usam a 06/24.
+- SBME: as pistas 05/23 e 06/24 não operam simultaneamente, e jatos não usam a 06/24. Detalhes na [página do aeródromo](../../aerodromos/sbcw-curitiba/twr/SBME.pt.md).
 - As CTRs Aldeia 1 e 2 são do APP São Pedro da Aldeia (`SBES_APP`, Controle Aldeia). SBES é base da Marinha; aeronaves civis dependem de autorização do Comando da Força Aeronaval.
 - SBCP (Campos) e SBFS (São Tomé) ficam em FIZs classe G, atendidas pelas rádios locais.
 

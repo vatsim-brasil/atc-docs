@@ -232,7 +232,7 @@ AIC N 30/26 covers the Aldeia CTR together with TMA Rio[^aic3026]. The lakes reg
 ## :material-note-text-outline: Remarks
 
 - Macaé concentrates offshore helicopter operations in the Campos Basin: several platform heliports are designated "Macaé" in the AIP (GEN 2.4).
-- In the real world, the SBME tower operates from 0915 to 2100 UTC; outside those hours AFIS is provided on 119.200. Runways 05/23 and 06/24 are not used simultaneously, and jets do not use 06/24.
+- SBME: runways 05/23 and 06/24 are not used simultaneously, and jets do not use 06/24. Details on the [aerodrome page](../../aerodromos/sbcw-curitiba/twr/SBME.en.md).
 - The Aldeia 1 and 2 CTRs belong to São Pedro da Aldeia APP (`SBES_APP`, Aldeia Control). SBES is a Navy base; civil aircraft require authorization from the Naval Air Force Command.
 - SBCP (Campos) and SBFS (São Tomé) lie in class G FIZs, served by the local radio stations.
 
