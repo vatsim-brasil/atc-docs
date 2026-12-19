@@ -14,7 +14,7 @@ tags:
 | **TMA** | TMA Rio de Janeiro |
 | **Posição** | `SBWJ_APP` |
 | **Indicativo** | Controle Rio |
-| **Frequência** | **119.000** MHz[^pacote] |
+| **Frequência** | **120.550** MHz[^pacote] |
 | **Vigilância ATS** | Radar |
 | **Aeródromos na TMA** | [SBGL](../../aerodromos/sbcw-curitiba/twr/SBGL.pt.md), [SBRJ](../../aerodromos/sbcw-curitiba/twr/SBRJ.pt.md), [SBJR](../../aerodromos/sbcw-curitiba/twr/SBJR.pt.md), [SBSC](../../aerodromos/sbcw-curitiba/twr/SBSC.pt.md), [SBAF](../../aerodromos/sbcw-curitiba/afis/SBAF.pt.md), [SBMI](../../aerodromos/sbcw-curitiba/afis/SBMI.pt.md), [SBES](../../aerodromos/sbcw-curitiba/twr/SBES.pt.md), [SBCB](../../aerodromos/sbcw-curitiba/afis/SBCB.pt.md) |
 
@@ -61,8 +61,8 @@ As camadas **Rotas de helicópteros (REH)** (27 rotas) e **Rota de ultraleves (R
 
 | Volume | Limites | Classe |
 | --- | --- | :---: |
-| Rio 3 | 1000 FT – 3500 FT | <span class="classe-badge classe-c">C</span> |
-| Rio 2 | 3500 FT – 6500 FT | <span class="classe-badge classe-c">C</span> |
+| [Rio 3](#circulacao-vfr) (Setor Visual) | 1000 FT – 3500 FT | <span class="classe-badge classe-c">C</span> |
+| [Rio 2](#circulacao-vfr) (Setor Visual) | 3500 FT – 6500 FT | <span class="classe-badge classe-c">C</span> |
 | Rio 1 | 6500 FT – FL245 | <span class="classe-badge classe-a">A</span> <span class="classe-badge classe-c">C</span> |
 | CTR Galeão | GND – 2000 FT | <span class="classe-badge classe-d">D</span> |
 | CTR Rio (SBRJ) | GND – 2000 FT | <span class="classe-badge classe-d">D</span> |
@@ -74,70 +74,125 @@ As camadas **Rotas de helicópteros (REH)** (27 rotas) e **Rota de ultraleves (R
 
 O APP é dividido em setores, cada um com posição e frequência próprias no pacote. Ligue a camada **Setores do APP** no mapa para vê-los, ou a camada de uma posição combinada para ver a área consolidada que ela assume. Quem assume um setor fechado está em [Posições combinadas](#posicoes-combinadas) e no diagrama de [cobertura](#cobertura-top-down).
 
-Escolha a área na lista: o setor total (uma posição para toda a TMA), uma posição combinada ou um setor elementar. A área está preenchida, com os limites verticais abaixo do nome; o resto da TMA aparece em cinza. Hachurado: parte do setor que, abaixo de FL120, pertence a um setor baixo (RJ ou GL).
+Escolha a área na lista: o setor total (uma posição para toda a TMA), uma posição combinada ou um setor elementar. A área está preenchida, com os limites verticais abaixo do nome; o resto da TMA aparece em cinza. Hachurado: parte do setor que fica por baixo da área do APP Santa Cruz (SC).
 
 <div class="setor-viewer" data-lang="pt" markdown="block">
-<figure data-grupo="total" data-titulo="SBWJ_APP" data-info="119.000 · assume SBWJ_S_APP, SBWJ_NE_APP" markdown="span">
+<figure data-grupo="total" data-titulo="SBWJ_APP" data-info="120.550 · assume SBWJ_S_APP, SBWJ_NE_APP, SBWJ_V_APP" markdown="span">
   ![Posição combinada SBWJ_APP: toda a TMA](img/sbwj-comb-app.svg){ loading=lazy }
 </figure>
 
-<figure data-grupo="comb" data-titulo="SBWJ_NE_APP" data-info="120.550 · assume SBWJ_N_APP, SBWJ_E_APP" markdown="span">
-  ![Posição combinada SBWJ_NE_APP: setores N e E, ao norte e a leste, com o GL](img/sbwj-comb-ne.svg){ loading=lazy }
+<figure data-grupo="comb" data-titulo="SBWJ_NE_APP" data-info="119.000 · assume SBWJ_N_APP, SBWJ_E_APP" markdown="span">
+  ![Posição combinada SBWJ_NE_APP: setores do SBWJ_N_APP e do SBWJ_E_APP, a oeste, ao norte e a leste](img/sbwj-comb-ne.svg){ loading=lazy }
 </figure>
 
-<figure data-grupo="elem" data-titulo="S" data-info="SBWJ_S_APP · 126.200 · 6500 FT – FL245" markdown="span">
-  ![Setor S do APP Rio, de 6500 FT – FL245](img/sbwj-setor-s.svg){ loading=lazy }
+<figure data-grupo="comb" data-titulo="SBWJ_S_APP" data-info="126.200 · assume SBWJ_T1_APP, SBWJ_T3_APP, SBWJ_T7U_APP, SBRJ_F_APP, SBSC_MIL_APP" markdown="span">
+  ![Posição combinada SBWJ_S_APP: setores T1, T3 e T7, a área do APP Santa Cruz e a final de SBRJ, ao sul e a sudoeste](img/sbwj-comb-s.svg){ loading=lazy }
 </figure>
 
-<figure data-grupo="elem" data-titulo="N" data-info="SBWJ_N_APP · 125.950 · 6500 FT – FL245" markdown="span">
-  ![Setor N do APP Rio, de 6500 FT – FL245](img/sbwj-setor-n.svg){ loading=lazy }
+<figure data-grupo="comb" data-titulo="SBWJ_N_APP" data-info="125.950 · assume SBWJ_T3F_APP, SBWJ_T4F_APP, SBWJ_T4_APP, SBWJ_T6U_APP, SBGL_F_APP" markdown="span">
+  ![Posição combinada SBWJ_N_APP: setores T3F, T4F, T4 e T6 e a final de SBGL, a oeste e ao norte](img/sbwj-comb-n.svg){ loading=lazy }
 </figure>
 
-<figure data-grupo="elem" data-titulo="E" data-info="SBWJ_E_APP · 133.300 · 6500 FT – FL245" markdown="span">
-  ![Setor E do APP Rio, de 6500 FT – FL245](img/sbwj-setor-e.svg){ loading=lazy }
+<figure data-grupo="comb" data-titulo="SBWJ_E_APP" data-info="132.975 · assume SBWJ_T5_APP" markdown="span">
+  ![Posição combinada SBWJ_E_APP: setor T5, a leste](img/sbwj-comb-e.svg){ loading=lazy }
 </figure>
 
-<figure data-grupo="elem" data-titulo="RJ" data-info="SBWJ_RJ_APP · 120.750 · 1500 FT – FL120" markdown="span">
-  ![Setor RJ do APP Rio, de 1500 FT – FL120](img/sbwj-setor-rj.svg){ loading=lazy }
+<figure data-grupo="elem" data-titulo="T1" data-info="SBWJ_T1_APP · 121.250 · 6500 FT – FL245" markdown="span">
+  ![Setor T1 do APP Rio, ao sul, sobre o mar, de 6500 FT – FL245](img/sbwj-setor-t1.svg){ loading=lazy }
 </figure>
 
-<figure data-grupo="elem" data-titulo="GL" data-info="SBWJ_GL_APP · 128.900 · 1500 FT – FL120" markdown="span">
-  ![Setor GL do APP Rio, de 1500 FT – FL120](img/sbwj-setor-gl.svg){ loading=lazy }
+<figure data-grupo="elem" data-titulo="T3" data-info="SBWJ_T3_APP · 134.950 · 6500 FT – FL245" markdown="span">
+  ![Setor T3 do APP Rio, a sudoeste, de 6500 FT – FL245](img/sbwj-setor-t3.svg){ loading=lazy }
+</figure>
+
+<figure data-grupo="elem" data-titulo="T3F" data-info="SBWJ_T3F_APP · 124.950 · 6500 FT – FL120" markdown="span">
+  ![Setor T3F do APP Rio, a oeste, de 6500 FT – FL120](img/sbwj-setor-t3f.svg){ loading=lazy }
+</figure>
+
+<figure data-grupo="elem" data-titulo="T4F" data-info="SBWJ_T4F_APP · 129.825 · FL120 – FL245" markdown="span">
+  ![Setor T4F do APP Rio, a oeste, de FL120 – FL245](img/sbwj-setor-t4f.svg){ loading=lazy }
+</figure>
+
+<figure data-grupo="elem" data-titulo="T4" data-info="SBWJ_T4_APP · 129.800 · 6500 FT – FL245" markdown="span">
+  ![Setor T4 do APP Rio, ao norte, de 6500 FT – FL245](img/sbwj-setor-t4.svg){ loading=lazy }
+</figure>
+
+<figure data-grupo="elem" data-titulo="T5" data-info="SBWJ_T5_APP · 119.725 · 6500 FT – FL245" markdown="span">
+  ![Setor T5 do APP Rio, a leste, de 6500 FT – FL245](img/sbwj-setor-t5.svg){ loading=lazy }
+</figure>
+
+<figure data-grupo="elem" data-titulo="T6U" data-info="SBWJ_T6U_APP · 119.350 · FL120 – FL245" markdown="span">
+  ![Setor T6U do APP Rio, sobre SBGL, de FL120 – FL245](img/sbwj-setor-t6u.svg){ loading=lazy }
+</figure>
+
+<figure data-grupo="elem" data-titulo="T7U" data-info="SBWJ_T7U_APP · 129.200 · 7000 FT – FL245" markdown="span">
+  ![Setor T7U do APP Rio, sobre SBRJ e SBJR, de 7000 FT – FL245](img/sbwj-setor-t7u.svg){ loading=lazy }
+</figure>
+
+<figure data-grupo="elem" data-titulo="FGL" data-info="SBGL_F_APP · 128.900 · 1000 FT – FL120" markdown="span">
+  ![Setor FGL, final do Galeão, de 1000 FT – FL120](img/sbwj-setor-fgl.svg){ loading=lazy }
+</figure>
+
+<figure data-grupo="elem" data-titulo="FRJ" data-info="SBRJ_F_APP · 120.750 · 1000 FT – 7000 FT" markdown="span">
+  ![Setor FRJ, final do Santos Dumont, de 1000 FT – 7000 FT](img/sbwj-setor-frj.svg){ loading=lazy }
+</figure>
+
+<figure data-grupo="elem" data-titulo="SC" data-info="SBSC_MIL_APP · 133.700 · 6500 FT – FL245" markdown="span">
+  ![Área do APP Santa Cruz, a oeste, de 6500 FT – FL245](img/sbwj-setor-sc.svg){ loading=lazy }
 </figure>
 </div>
 
-| Setor | Posição | Frequência | Limites | Função | Cobertura |
+| Setor | Posição | Frequência | Limites | Área | Cobertura |
 | :---: | --- | --- | --- | --- | --- |
-| **S** | `SBWJ_S_APP` | **126.200** | 6500 FT – FL245 | **Setor alto** ao sul e sobre o mar; também o Tubulão Sul | `SBWJ_APP` |
-| **N** | `SBWJ_N_APP` | **125.950** | 6500 FT – FL245 | **Setor alto** ao norte e a oeste; também o Tubulão Norte | `SBWJ_NE_APP` |
-| **E** | `SBWJ_E_APP` | **133.300** | 6500 FT – FL245 | **Setor alto** a leste, até a Região dos Lagos | `SBWJ_NE_APP` |
-| **RJ** | `SBWJ_RJ_APP` | **120.750** | 1500 FT – FL120 | **Setor baixo** sobre SBRJ, SBJR e SBSC | `SBWJ_N_APP` / `SBWJ_S_APP` |
-| **GL** | `SBWJ_GL_APP` | **128.900** | 1500 FT – FL120 | **Setor baixo** sobre SBGL e SBAF | `SBWJ_N_APP` |
+| **T1** | `SBWJ_T1_APP` | **121.250** | 6500 FT – FL245 | Ao sul, sobre o mar | `SBWJ_S_APP` |
+| **T3** | `SBWJ_T3_APP` | **134.950** | 6500 FT – FL245 | A sudoeste: Baía de Sepetiba, Santa Cruz e Ilha Grande | `SBWJ_S_APP` |
+| **T3F** | `SBWJ_T3F_APP` | **124.950** | 6500 FT – FL120 | A oeste, até o limite com a TMA São Paulo (parte baixa) | `SBWJ_N_APP` |
+| **T4F** | `SBWJ_T4F_APP` | **129.825** | FL120 – FL245 | A oeste, sobre o T3F (parte alta) | `SBWJ_N_APP` |
+| **T4** | `SBWJ_T4_APP` | **129.800** | 6500 FT – FL245 | Ao norte, na serra | `SBWJ_N_APP` |
+| **T5** | `SBWJ_T5_APP` | **119.725** | 6500 FT – FL245 | A leste: de Niterói à Região dos Lagos | `SBWJ_E_APP` |
+| **T6U** | `SBWJ_T6U_APP` | **119.350** | FL120 – FL245 | Sobre SBGL e SBAF, acima da final FGL | `SBWJ_N_APP` |
+| **T7U** | `SBWJ_T7U_APP` | **129.200** | 7000 FT – FL245 | Sobre SBRJ, SBJR e a entrada da Baía de Guanabara, acima da final FRJ | `SBWJ_S_APP` |
+| **FGL** | `SBGL_F_APP` | **128.900** | 1000 FT – FL120 | **Final** de SBGL e SBAF (parte baixa do T6) | `SBWJ_N_APP` |
+| **FRJ** | `SBRJ_F_APP` | **120.750** | 1000 FT – 7000 FT | **Final** de SBRJ e SBJR (parte baixa do T7) | `SBWJ_S_APP` |
+| **SC** | `SBSC_MIL_APP` | **133.700** | 6500 FT – FL245 | Área do **APP Santa Cruz**, por cima de parte do T3, T3F e T4F | `SBWJ_S_APP` |
+| **V** | `SBWJ_V_APP` | **133.300** | 1000 FT – 6500 FT | **Setor Visual**: camadas Rio 3 e Rio 2 e os corredores VFR | `SBWJ_APP` |
+| **T8** | `SBWJ_T8_APP` | **121.350** | FL105 – FL600 | [Tubulão](#tubulao-delegado-pelo-acc-curitiba), delegado pelo ACC Curitiba | `SBWJ_N_APP` / `SBWJ_S_APP` |
 
-- **Setores altos (S, N, E):** dividem a TMA de 6500 pés ao FL245, onde ficam as entradas e saídas pelo ACC e o Tubulão.
-- **Setores baixos (RJ, GL):** ficam por baixo de S e N, de 1500 pés ao FL120, em volta dos aeródromos principais. Com o RJ ou o GL fechado, o setor alto de cima assume a camada baixa (ver *Cobertura*).
+- **Setores T (6500 FT – FL245):** T1, T3, T4 e T5 vão de 6500 pés ao FL245. A oeste, o mesmo espaço lateral se divide em T3F, até o FL120, e T4F, acima.
+- **Finais (FGL e FRJ):** a parte baixa do T6 é a final de SBGL (`SBGL_F_APP`, de 1000 pés ao FL120) e a do T7 é a final de SBRJ (`SBRJ_F_APP`, de 1000 a 7000 pés). Acima delas ficam o T6U e o T7U. Fechadas, passam para o `SBWJ_N_APP` e o `SBWJ_S_APP`.
+- **APP Santa Cruz (SC):** o `SBSC_MIL_APP` tem área própria, de 6500 pés ao FL245, e também assume a CTR Santa Cruz quando a Torre está fechada (ver [SBSC](../../aerodromos/sbcw-curitiba/twr/SBSC.pt.md#app-santa-cruz)).
+- **Setor Visual (V):** controla as camadas Rio 3 e Rio 2 (1000 a 6500 pés), onde ficam os corredores VFR. Não aparece no seletor acima porque ocupa outra camada; veja a [circulação VFR](#circulacao-vfr) e as camadas **TMAs** e **Corredores visuais (REA)** no mapa. Fechado, passa direto para o `SBWJ_APP`.
 
 ### Posições combinadas
 
 | Posição | Frequência | Assume |
 | --- | --- | --- |
-| `SBWJ_APP` | **119.000** | `SBWJ_S_APP`, `SBWJ_NE_APP` |
-| `SBWJ_NE_APP` | **120.550** | `SBWJ_N_APP`, `SBWJ_E_APP` |
+| `SBWJ_APP` | **120.550** | `SBWJ_S_APP`, `SBWJ_NE_APP`, `SBWJ_V_APP` |
+| `SBWJ_NE_APP` | **119.000** | `SBWJ_N_APP`, `SBWJ_E_APP` |
+| `SBWJ_S_APP` | **126.200** | `SBWJ_T1_APP`, `SBWJ_T3_APP`, `SBWJ_T7U_APP`, `SBRJ_F_APP`, `SBSC_MIL_APP` |
+| `SBWJ_N_APP` | **125.950** | `SBWJ_T3F_APP`, `SBWJ_T4F_APP`, `SBWJ_T4_APP`, `SBWJ_T6U_APP`, `SBGL_F_APP` |
+| `SBWJ_E_APP` | **132.975** | `SBWJ_T5_APP` |
+
+O Tubulão (`SBWJ_T8_APP`) não entra em nenhuma combinação: fechado, a metade norte fica com o `SBWJ_N_APP` e a metade sul com o `SBWJ_S_APP`. A CTR Aldeia 1 (`SBES_APP`) fica com o `SBWJ_E_APP`.
 
 ## :material-handshake-outline: Espaço aéreo delegado e subordinado
 
 ### Tubulão (delegado pelo ACC Curitiba)
 
-O Tubulão é o corredor da FIR Curitiba entre as TMAs São Paulo e Rio de Janeiro, por onde passa a ponte aérea. No pacote, o ACC Curitiba (`SBCW_CTR`) delega esse espaço ao APP Rio, dividido em duas metades. Ligue a camada **Tubulão** no mapa para vê-las.
+O Tubulão é o corredor da FIR Curitiba entre as TMAs São Paulo e Rio de Janeiro, por onde passa a ponte aérea. No pacote, o ACC Curitiba (`SBCW_CTR`) delega esse espaço ao APP Rio, que tem uma posição própria para ele: o `SBWJ_T8_APP` (**121.350**). Ligue a camada **Tubulão** no mapa para ver as duas metades.
 
 | Setor | Limites | Posição | Cobertura |
 | --- | --- | --- | --- |
-| Tubulão Norte (CTA T8N) | FL105 – FL245 | `SBWJ_N_APP` | `SBWJ_NE_APP` → `SBWJ_APP` |
-| Tubulão Sul (CTA T8S) | FL105 – FL245 | `SBWJ_S_APP` | `SBWJ_APP` |
-| Tubulão Norte (UTA T8N) | FL245 – FL600 | `SBWJ_N_APP` | `SBWJ_NE_APP` → `SBWJ_APP` |
-| Tubulão Sul (UTA T8S) | FL245 – FL600 | `SBWJ_S_APP` | `SBWJ_APP` |
+| Tubulão Norte (CTA T8N) | FL105 – FL245 | `SBWJ_T8_APP` | `SBWJ_N_APP` → `SBWJ_NE_APP` → `SBWJ_APP` |
+| Tubulão Sul (CTA T8S) | FL105 – FL245 | `SBWJ_T8_APP` | `SBWJ_S_APP` → `SBWJ_APP` |
+| Tubulão Norte (UTA T8N) | FL245 – FL600 | `SBWJ_T8_APP` | `SBWJ_N_APP` → `SBWJ_NE_APP` → `SBWJ_APP` |
+| Tubulão Sul (UTA T8S) | FL245 – FL600 | `SBWJ_T8_APP` | `SBWJ_S_APP` → `SBWJ_APP` |
 
-Acima do FL245, os setores UTA T8N e T8S também cobrem a projeção da TMA Rio de Janeiro. Com todas as posições do APP Rio desconectadas, o Tubulão volta para o ACC Curitiba, a partir de `SBCW_E_CTR`.
+Acima do FL245, os setores UTA T8N e T8S também cobrem a projeção da TMA Rio de Janeiro. Com todas as posições do APP Rio desconectadas, o Tubulão volta para o ACC Curitiba, a par### APP Santa Cruz (`SBSC_MIL_APP`)
+
+O APP Santa Cruz (`SBSC_MIL_APP`, **133.700**) é a aproximação militar da Base Aérea de Santa Cruz, aberta só por controladores da FABv. Ele tem área própria na TMA, de 6500 pés ao FL245 (setor SC), e assume a CTR Santa Cruz; fechado, os dois passam ao `SBWJ_S_APP`. A área, a cobertura e as regras da operação militar estão na página do aeródromo [SBSC](../../aerodromos/sbcw-curitiba/twr/SBSC.pt.md#app-santa-cruz).
+
+` e `SBSC_MIL_APP`).
 
 ### Controle Aldeia (`SBES_APP`)
 
@@ -147,17 +202,18 @@ O APP São Pedro da Aldeia (`SBES_APP`, Controle Aldeia, **119.450**) controla a
 
 | Código | Abrev. | Indicativo de Chamada | Frequência | Observações |
 | --- | --- | --- | --- | --- |
-| **SBWJ_APP** | `WJ` | Controle Rio | **119.000** |  |
+| **SBWJ_APP** | `WJ` | Controle Rio | **120.550** | Setores e combinadas em [Setorização do APP](#setorizacao-do-app) |
 | **SBGL_TWR** | `TGL` | Torre Galeão | **118.200** |  |
 | **SBRJ_TWR** | `TRJ` | Torre Rio | **118.700** |  |
-| **SBSC_TWR** | `TSC` | Torre Santa Cruz | **118.800** |  |
+| **SBSC_MIL_TWR** | `TSC` | Torre Santa Cruz | **118.800** |  |
 | **SBAF_R_TWR** | `RAF` | Rádio Afonsos | **118.900** |  |
 | **SBJR_TWR** | `TJR` | Torre Jacarepaguá | **118.400** |  |
+| **SBSC_MIL_APP** | `ASC` | Controle Santa Cruz | **133.700** | Subordinado ao APP Rio |
 | **SBES_APP** | `XES` | Controle Aldeia | **119.450** | Subordinado ao APP Rio |
 
 ## :material-arrow-down-bold-box-outline: Cobertura top-down
 
-Leia de baixo para cima: com a posição desconectada, o espaço aéreo passa para a próxima posição on-line acima.
+Leia de baixo para cima: com a posição desconectada, o espaço aéreo passa para a próxima posição on-line acima. Os setores T elementares não aparecem: cada um passa para a posição combinada da tabela [Setorização do APP](#setorizacao-do-app).
 
 ??? info "Ver diagrama de cobertura"
     ```mermaid
@@ -174,25 +230,28 @@ Leia de baixo para cima: com a posição desconectada, o espaço aéreo passa pa
         p2["SBWJ_APP"]:::app
         p3["SBWJ_NE_APP"]:::app
         p4["SBWJ_N_APP"]:::app
-        p5["SBWJ_GL_APP"]:::app
+        p5["SBGL_F_APP"]:::app
         p6["SBGL_TWR"]:::twr
         p7["SBWJ_S_APP"]:::app
-        p8["SBWJ_RJ_APP"]:::app
+        p8["SBRJ_F_APP"]:::app
         p9["SBRJ_TWR"]:::twr
-        p10["SBSC_TWR"]:::twr
-        p11["SBAF_R_TWR"]:::twr
-        p12["SBJR_TWR"]:::twr
-        p13["SBWJ_E_APP"]:::app
-        p14["SBES_APP"]:::app
-        a0(["TMA Rio de Janeiro"]):::esp --> p2
-        a1(["CTR Galeão"]):::esp --> p6
-        a2(["CTR Rio (SBRJ)"]):::esp --> p9
-        a3(["CTR Santa Cruz"]):::esp --> p10
-        a4(["CTR Afonsos"]):::esp --> p11
-        a5(["ATZ Jacarepaguá"]):::esp --> p12
-        a6(["CTR Aldeia 1"]):::esp --> p14
-        a7(["Tubulão Norte"]):::esp --> p4
-        a8(["Tubulão Sul"]):::esp --> p7
+        p10["SBSC_MIL_APP"]:::app
+        p11["SBSC_MIL_TWR"]:::twr
+        p12["SBAF_R_TWR"]:::twr
+        p13["SBJR_TWR"]:::twr
+        p14["SBWJ_E_APP"]:::app
+        p15["SBES_APP"]:::app
+        p16["SBWJ_V_APP"]:::app
+        p17["SBWJ_T8_APP"]:::app
+        a0(["TMA Rio de Janeiro (Rio 1)"]):::esp --> p2
+        a1(["Rio 2 e Rio 3"]):::esp --> p16
+        a2(["CTR Galeão"]):::esp --> p6
+        a3(["CTR Rio (SBRJ)"]):::esp --> p9
+        a4(["CTR Santa Cruz"]):::esp --> p11
+        a5(["CTR Afonsos"]):::esp --> p12
+        a6(["ATZ Jacarepaguá"]):::esp --> p13
+        a7(["CTR Aldeia 1"]):::esp --> p15
+        a8(["Tubulão (T8N e T8S)"]):::esp --> p17
         g0 --> p0
         g1 --> g0
         p1 --> g1
@@ -204,11 +263,15 @@ Leia de baixo para cima: com a posição desconectada, o espaço aéreo passa pa
         p7 ---> p2
         p8 --> p7
         p9 --> p8
-        p10 --> p8
-        p11 --> p5
-        p12 --> p8
-        p13 --> p3
-        p14 --> p13
+        p10 --> p7
+        p11 --> p10
+        p12 --> p5
+        p13 --> p8
+        p14 --> p3
+        p15 --> p14
+        p16 ---> p2
+        p17 --> p4
+        p17 --> p7
         classDef esp stroke-dasharray:4 3
         classDef twr stroke:#2e9e5b,stroke-width:2px
         classDef app stroke:#2f7fd1,stroke-width:2px
@@ -241,8 +304,8 @@ A TMA Rio de Janeiro tem três camadas. As duas de baixo existem, em essência, 
 | Projeção da TMA | Abaixo das camadas, fora das CTR, ATZ e FIZ | <span class="classe-badge classe-g">G</span> | Livre, com coordenação em FCA |
 
 - **No mundo real**, as REA nas camadas Rio 2 e Rio 3 são do **Setor Visual** do APP-RJ, em **133.300** (primária) e **126.200** (secundária). As mesmas frequências dão **informação de voo, alerta e QNH** a quem voa na classe G sob a TMA.
-- **No pacote**, não existe Setor Visual: o VFR nos corredores fica com o setor do APP que cobre o trecho, ou com quem o assume (ver [cobertura](#cobertura-top-down)). Ligue as camadas **Corredores visuais (REA)** e **Setores do APP** no mapa para ver quem atende cada trecho. Com só o `SBWJ_APP` conectado, ele atende tudo.
-- 133.300 e 126.200 também são, no pacote, as frequências de `SBWJ_E_APP` e `SBWJ_S_APP`. O piloto chama a frequência da posição que estiver **on-line**, não a do mundo real.
+- **Na rede**, o VFR nas camadas Rio 2 e Rio 3 fala com o **Setor Visual** (`SBWJ_V_APP`, **133.300**, a mesma primária do mundo real); sem ele, com o `SBWJ_APP` (**120.550**). Nas CTR, quem atende é a Torre. Acima de 6500 pés, o VFR está num setor T e fala com ele, se estiver aberto (ver [Setorização do APP](#setorizacao-do-app)).
+- A secundária do mundo real, 126.200, é no pacote a frequência do `SBWJ_S_APP`, e não do Setor Visual. O piloto chama a frequência da posição que estiver **on-line**, não a do mundo real.
 - Na classe C, o APP separa **IFR de IFR** e **IFR de VFR**. Entre dois VFR, dá **informação de tráfego**.
 
 ### Regras gerais para o VFR
@@ -402,7 +465,7 @@ Coordenação, PT-UQS, vertical PIRAÍ, mantendo 6500 pés, proa VASSO.
 ## :material-note-text-outline: Observações
 
 - Rio 1 é classe A entre FL145 e FL245 e classe C entre 6500 FT e FL145.
-- O pacote não separa os volumes Rio 1, 2 e 3: o mapa mostra o contorno lateral da TMA, formado pela união dos setores do APP.
+- No pacote, as camadas Rio 2 e Rio 3 são os volumes do Setor Visual; a Rio 1 é a união dos setores T do APP. O mapa mostra as três.
 - SBSC (Santa Cruz) e SBAF (Afonsos) são bases da Força Aérea: aeronaves civis dependem de autorização do comando da base. SBMI (Maricá) fica numa FIZ classe G.
 
 ---
@@ -442,8 +505,10 @@ Daqui pra baixo, é o mapa. Contornos extraídos do pacote SBCW (setores TMA_* e
 const cores = {"A": "#f87171", "C": "#fbbf24", "D": "#2dd4bf", "\u2014": "#94a3b8"};
 
 const volumes = [
-    {"tipo": "tma", "id": "SBWJ", "nome": "Rio 1", "posicao": "SBWJ_APP", "freq": "119.000", "lim": "6500 FT – FL245", "classe": "A/C", "link": "", "contorno": [[-44.03667, -23.80861], [-44.67651, -23.03083], [-44.05694, -22.45917], [-44.11417, -22.09611], [-43.69861, -21.95194], [-43.34611, -22.19417], [-42.55611, -22.03333], [-41.9927, -22.6708], [-41.91472, -22.94528], [-42.77944, -23.1775], [-43.13639, -23.56861], [-44.03667, -23.80861]]},
-    {"tipo": "ctr", "id": "SBWJ", "nome": "CTR Santa Cruz", "posicao": "SBSC_TWR", "freq": "118.800", "lim": "GND – 2500 FT", "classe": "C", "link": "", "contorno": [[-43.9037, -22.9312], [-43.6492, -22.8008], [-43.5845, -23.0672], [-43.8887, -23.0888], [-43.9037, -22.9312]]},
+    {"tipo": "tma", "id": "SBWJ", "nome": "Rio 1", "posicao": "SBWJ_APP", "freq": "120.550", "lim": "6500 FT – FL245", "classe": "A/C", "link": "", "contorno": [[-44.03667, -23.80861], [-44.67651, -23.03083], [-44.05694, -22.45917], [-44.11417, -22.09611], [-43.69861, -21.95194], [-43.34611, -22.19417], [-42.55611, -22.03333], [-41.9927, -22.6708], [-41.91472, -22.94528], [-42.77944, -23.1775], [-43.13639, -23.56861], [-44.03667, -23.80861]]},
+    {"tipo": "tma", "id": "SBWJ", "nome": "Rio 2", "posicao": "SBWJ_V_APP", "freq": "133.300", "lim": "3500 FT – 6500 FT", "classe": "C", "link": "", "contorno": [[-44.12972, -23.39111], [-43.96833, -22.8575], [-43.85583, -22.69028], [-43.65833, -22.56417], [-42.76278, -22.51528], [-42.40194, -22.65139], [-42.49833, -23.00278], [-42.49861, -23.10278], [-42.77972, -23.1775], [-42.90972, -23.32056], [-43.39194, -23.46556], [-43.45778, -23.24417]]},
+    {"tipo": "tma", "id": "SBWJ", "nome": "Rio 3", "posicao": "SBWJ_V_APP", "freq": "133.300", "lim": "1000 FT – 3500 FT", "classe": "C", "link": "", "contorno": [[-44.12972, -23.39111], [-43.96833, -22.8575], [-43.85583, -22.69028], [-43.81, -22.66083], [-43.03222, -22.60889], [-42.91833, -22.74139], [-42.63056, -22.76083], [-42.64167, -23.06167]]},
+    {"tipo": "ctr", "id": "SBWJ", "nome": "CTR Santa Cruz", "posicao": "SBSC_MIL_TWR", "freq": "118.800", "lim": "GND – 2500 FT", "classe": "C", "link": "", "contorno": [[-43.9037, -22.9312], [-43.6492, -22.8008], [-43.5845, -23.0672], [-43.8887, -23.0888], [-43.9037, -22.9312]]},
     {"tipo": "ctr", "id": "SBWJ", "nome": "CTR Galeão", "posicao": "SBGL_TWR", "freq": "118.200", "lim": "GND – 2000 FT", "classe": "D", "link": "", "contorno": [[-43.086111, -22.805833], [-43.111111, -22.72], [-43.253333, -22.755556], [-43.344167, -22.711111], [-43.373611, -22.751389], [-43.3875, -22.815556], [-43.3625, -22.840556], [-43.3425, -22.830556], [-43.311944, -22.853889], [-43.246111, -22.869722], [-43.231944, -22.884167], [-43.086111, -22.805833]]},
     {"tipo": "ctr", "id": "SBWJ", "nome": "CTR Rio (SBRJ)", "posicao": "SBRJ_TWR", "freq": "118.700", "lim": "GND – 2000 FT", "classe": "D", "link": "", "contorno": [[-43.086111, -22.805833], [-43.1025, -22.846389], [-43.064167, -22.906111], [-43.059722, -23.013056], [-43.113056, -23.024167], [-43.158333, -22.996111], [-43.164444, -22.97], [-43.175833, -22.9575], [-43.201389, -22.963611], [-43.209444, -22.910556], [-43.231944, -22.884167], [-43.086111, -22.805833]]},
     {"tipo": "ctr", "id": "SBWJ", "nome": "ATZ Jacarepaguá", "posicao": "SBJR_TWR", "freq": "118.400", "lim": "GND – 2000 FT", "classe": "—", "link": "", "contorno": [[-43.376389, -22.933889], [-43.3625, -22.932222], [-43.346389, -22.935833], [-43.330556, -22.945278], [-43.320278, -22.955], [-43.313889, -22.965556], [-43.310278, -22.98], [-43.310278, -22.993889], [-43.318333, -23.014444], [-43.326111, -23.025833], [-43.340556, -23.036944], [-43.356111, -23.041944], [-43.370556, -23.0425], [-43.383889, -23.041111], [-43.376389, -22.933889]]},
@@ -474,7 +539,7 @@ var grupoTma = L.featureGroup();
 var grupoCtr = L.featureGroup();
 
 // Setores do APP (só nas TMAs setorizadas), agrupados por posição
-const setores = [{"posicao": "SBWJ_S_APP", "freq": "126.200", "lim": "6500 FT – FL245", "contorno": [[-44.03667, -23.80861], [-44.48423, -23.26482], [-44.02642, -23.05023], [-43.57917, -22.83293], [-43.5542, -22.9169], [-43.1436, -22.8167], [-42.9275, -22.9244], [-42.8308, -22.9686], [-42.9633, -23.1164], [-42.77944, -23.1775], [-43.13639, -23.56861], [-44.03667, -23.80861]]}, {"posicao": "SBWJ_RJ_APP", "freq": "120.750", "lim": "1500 FT – FL120", "contorno": [[-43.5542, -22.9169], [-43.1436, -22.8167], [-42.9275, -22.9244], [-42.8308, -22.9686], [-42.9633, -23.1164], [-43.1644, -22.98], [-43.51278, -23.0575], [-43.4578, -23.2442], [-44.1314, -23.3969], [-43.9683, -22.8575], [-43.8558, -22.6903], [-43.65833, -22.56417], [-43.5542, -22.9169]]}, {"posicao": "SBWJ_N_APP", "freq": "125.950", "lim": "6500 FT – FL245", "contorno": [[-44.02642, -23.05023], [-44.48423, -23.26482], [-44.67651, -23.03083], [-44.05694, -22.45917], [-44.11417, -22.09611], [-43.69861, -21.95194], [-43.3253, -22.5472], [-43.03, -22.5306], [-42.9272, -22.7692], [-42.9275, -22.9244], [-43.1436, -22.8167], [-43.5542, -22.9169], [-43.57917, -22.83293], [-44.02642, -23.05023]]}, {"posicao": "SBWJ_E_APP", "freq": "133.300", "lim": "6500 FT – FL245", "contorno": [[-43.34611, -22.19417], [-42.55611, -22.03333], [-41.9927, -22.6708], [-41.91472, -22.94528], [-42.77944, -23.1775], [-42.9633, -23.1164], [-42.8308, -22.9686], [-42.9275, -22.9244], [-42.9272, -22.7692], [-43.03, -22.5306], [-43.3253, -22.5472], [-43.69861, -21.95194], [-43.34611, -22.19417]]}, {"posicao": "SBWJ_GL_APP", "freq": "128.900", "lim": "1500 FT – FL120", "contorno": [[-43.65833, -22.56417], [-43.3253, -22.5472], [-43.03, -22.5306], [-42.9272, -22.7692], [-42.9275, -22.9244], [-43.1436, -22.8167], [-43.5542, -22.9169], [-43.65833, -22.56417]]}];
+const setores = [{"posicao": "SBWJ_T1_APP", "freq": "121.250", "lim": "6500 FT – FL245", "contorno": [[-42.97688, -23.39397], [-42.77944, -23.1775], [-42.96333, -23.11639], [-43.16444, -22.98], [-43.51278, -23.0575], [-43.45778, -23.24444], [-44.33889, -23.4425], [-44.17889, -23.63639], [-44.03667, -23.80861], [-43.13639, -23.56861]]}, {"posicao": "SBWJ_T3_APP", "freq": "134.950", "lim": "6500 FT – FL245", "contorno": [[-43.57889, -22.83278], [-44.48, -23.27056], [-44.33889, -23.4425], [-43.45778, -23.24444], [-43.51278, -23.0575], [-43.5542, -22.9169]]}, {"posicao": "SBWJ_T3F_APP", "freq": "124.950", "lim": "6500 FT – FL120", "contorno": [[-44.40944, -22.78444], [-44.05694, -22.45917], [-44.11472, -22.09694], [-43.98444, -22.05139], [-43.65833, -22.56417], [-43.57889, -22.83278], [-44.48, -23.27056], [-44.48468, -23.26492], [-44.67889, -23.03111]]}, {"posicao": "SBWJ_T4F_APP", "freq": "129.825", "lim": "FL120 – FL245", "contorno": [[-44.40944, -22.78444], [-44.05694, -22.45917], [-44.11472, -22.09694], [-43.98444, -22.05139], [-43.65833, -22.56417], [-43.57889, -22.83278], [-44.48, -23.27056], [-44.48468, -23.26492], [-44.67889, -23.03111]]}, {"posicao": "SBWJ_T4_APP", "freq": "129.800", "lim": "6500 FT – FL245", "contorno": [[-43.65833, -22.56417], [-43.32528, -22.54722], [-43.69861, -21.95194], [-43.98444, -22.05139]]}, {"posicao": "SBWJ_T5_APP", "freq": "119.725", "lim": "6500 FT – FL245", "contorno": [[-42.78533, -22.08002], [-43.34611, -22.19417], [-43.69861, -21.95194], [-43.32528, -22.54722], [-43.03, -22.53056], [-42.92722, -22.76917], [-42.9275, -22.92444], [-42.83083, -22.96861], [-42.96333, -23.11639], [-42.77944, -23.1775], [-41.91472, -22.94528], [-41.935, -22.87389], [-41.99444, -22.66861], [-42.2339, -22.3978], [-42.55611, -22.03333]]}, {"posicao": "SBWJ_T6U_APP", "freq": "119.350", "lim": "FL120 – FL245", "contorno": [[-43.65833, -22.56417], [-43.32528, -22.54722], [-43.03, -22.53056], [-42.92722, -22.76917], [-42.9275, -22.92444], [-43.14361, -22.81667], [-43.5542, -22.9169], [-43.57889, -22.83278]]}, {"posicao": "SBWJ_T7U_APP", "freq": "129.200", "lim": "7000 FT – FL245", "contorno": [[-42.9275, -22.92444], [-43.14361, -22.81667], [-43.5542, -22.9169], [-43.51278, -23.0575], [-43.16444, -22.98], [-42.96333, -23.11639], [-42.83083, -22.96861]]}, {"posicao": "SBGL_F_APP", "freq": "128.900", "lim": "1000 FT – FL120", "contorno": [[-43.65833, -22.56417], [-43.32528, -22.54722], [-43.03, -22.53056], [-42.92722, -22.76917], [-42.9275, -22.92444], [-43.14361, -22.81667], [-43.5542, -22.9169], [-43.57889, -22.83278]]}, {"posicao": "SBRJ_F_APP", "freq": "120.750", "lim": "1000 FT – 7000 FT", "contorno": [[-42.9275, -22.92444], [-43.14361, -22.81667], [-43.5542, -22.9169], [-43.51278, -23.0575], [-43.16444, -22.98], [-42.96333, -23.11639], [-42.83083, -22.96861]]}, {"posicao": "SBSC_MIL_APP", "freq": "133.700", "lim": "6500 FT – FL245", "contorno": [[-43.96833, -22.8575], [-43.85583, -22.69028], [-43.65833, -22.56417], [-43.45778, -23.24417], [-44.13139, -23.39694]], "rot": "SC"}];
 const paletaSetores = ['#60a5fa', '#f472b6', '#a3e635', '#fb923c', '#a78bfa', '#2dd4bf', '#fbbf24', '#f87171', '#34d399', '#e879f9', '#38bdf8', '#fda4af', '#818cf8'];
 var grupoSetores = L.featureGroup();
 setores.forEach(function (s, k) {
@@ -486,11 +551,14 @@ setores.forEach(function (s, k) {
 
 // Posições combinadas (tabela "Posições combinadas"): cada uma vira uma camada com a área consolidada
 const combinadas = {
-    "SBWJ_APP": { "freq": "119.000", "assume": ["SBWJ_S_APP", "SBWJ_NE_APP"], "cor": "#38bdf8" },
-    "SBWJ_NE_APP": { "freq": "120.550", "assume": ["SBWJ_N_APP", "SBWJ_E_APP"], "cor": "#f472b6" }
+    "SBWJ_APP": { "freq": "120.550", "assume": ["SBWJ_S_APP", "SBWJ_NE_APP", "SBWJ_V_APP"], "cor": "#38bdf8" },
+    "SBWJ_NE_APP": { "freq": "119.000", "assume": ["SBWJ_N_APP", "SBWJ_E_APP"], "cor": "#f472b6" },
+    "SBWJ_S_APP": { "freq": "126.200", "assume": ["SBWJ_T1_APP", "SBWJ_T3_APP", "SBWJ_T7U_APP", "SBRJ_F_APP", "SBSC_MIL_APP"], "cor": "#60a5fa" },
+    "SBWJ_N_APP": { "freq": "125.950", "assume": ["SBWJ_T3F_APP", "SBWJ_T4F_APP", "SBWJ_T4_APP", "SBWJ_T6U_APP", "SBGL_F_APP"], "cor": "#a78bfa" },
+    "SBWJ_E_APP": { "freq": "132.975", "assume": ["SBWJ_T5_APP"], "cor": "#34d399" }
 };
 // Setores baixos cobertos por um setor alto quando fechados (diagrama de cobertura)
-const cobertura = { "SBWJ_N_APP": ["SBWJ_GL_APP"], "SBWJ_S_APP": ["SBWJ_RJ_APP"] };
+const cobertura = {};
 function expandir(posicao) {
     if (!combinadas[posicao]) return [posicao].concat(cobertura[posicao] || []);
     return combinadas[posicao].assume.reduce(function (r, p) { return r.concat(expandir(p)); }, []);
@@ -520,7 +588,7 @@ Object.keys(combinadas).forEach(function (nome) {
 });
 
 // Tubulão: CTA e UTA T8 do pacote SBCW, delegados pelo ACC Curitiba ao APP Rio
-const tubulao = [{"nome": "Tubulão Norte (CTA T8N)", "posicao": "SBWJ_N_APP", "freq": "125.950", "lim": "FL105 – FL245", "contorno": [[-45.605556, -23.038611], [-44.409444, -22.784444], [-44.676514, -23.030825], [-44.484227, -23.264821], [-45.4925, -23.48], [-45.539722, -23.309167], [-45.554722, -23.248056], [-45.605556, -23.038611]]}, {"nome": "Tubulão Sul (CTA T8S)", "posicao": "SBWJ_S_APP", "freq": "126.200", "lim": "FL105 – FL245", "contorno": [[-44.896944, -23.805556], [-44.178889, -23.636389], [-44.484227, -23.264821], [-45.4925, -23.48], [-45.428333, -23.712222], [-45.373333, -23.910556], [-44.896944, -23.805556]]}, {"nome": "Tubulão Norte (UTA T8N)", "posicao": "SBWJ_N_APP", "freq": "125.950", "lim": "FL245 – FL600", "contorno": [[-45.605556, -23.038611], [-44.409444, -22.784444], [-44.056944, -22.459167], [-43.730278, -22.451389], [-43.658333, -22.564167], [-43.512778, -23.0575], [-45.4925, -23.48], [-45.605556, -23.038611]]}, {"nome": "Tubulão Sul (UTA T8S)", "posicao": "SBWJ_S_APP", "freq": "126.200", "lim": "FL245 – FL600", "contorno": [[-43.512778, -23.0575], [-45.4925, -23.48], [-45.373333, -23.910556], [-44.896944, -23.805556], [-44.178889, -23.636389], [-43.645278, -23.510833], [-43.416944, -23.381944], [-43.512778, -23.0575]]}];
+const tubulao = [{"nome": "Tubulão Norte (CTA T8N)", "posicao": "SBWJ_T8_APP", "freq": "121.350", "lim": "FL105 – FL245", "contorno": [[-45.605556, -23.038611], [-44.409444, -22.784444], [-44.676514, -23.030825], [-44.484227, -23.264821], [-45.4925, -23.48], [-45.539722, -23.309167], [-45.554722, -23.248056], [-45.605556, -23.038611]]}, {"nome": "Tubulão Sul (CTA T8S)", "posicao": "SBWJ_T8_APP", "freq": "121.350", "lim": "FL105 – FL245", "contorno": [[-44.896944, -23.805556], [-44.178889, -23.636389], [-44.484227, -23.264821], [-45.4925, -23.48], [-45.428333, -23.712222], [-45.373333, -23.910556], [-44.896944, -23.805556]]}, {"nome": "Tubulão Norte (UTA T8N)", "posicao": "SBWJ_T8_APP", "freq": "121.350", "lim": "FL245 – FL600", "contorno": [[-45.605556, -23.038611], [-44.409444, -22.784444], [-44.056944, -22.459167], [-43.730278, -22.451389], [-43.658333, -22.564167], [-43.512778, -23.0575], [-45.4925, -23.48], [-45.605556, -23.038611]]}, {"nome": "Tubulão Sul (UTA T8S)", "posicao": "SBWJ_T8_APP", "freq": "121.350", "lim": "FL245 – FL600", "contorno": [[-43.512778, -23.0575], [-45.4925, -23.48], [-45.373333, -23.910556], [-44.896944, -23.805556], [-44.178889, -23.636389], [-43.645278, -23.510833], [-43.416944, -23.381944], [-43.512778, -23.0575]]}];
 var grupoTubulao = L.featureGroup();
 tubulao.forEach(function (s) {
     var cor = s.nome.indexOf('UTA') >= 0 ? '#a78bfa' : '#e879f9';

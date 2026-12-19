@@ -11,6 +11,7 @@ Scripts que geram os SVGs das páginas de aeródromo do MOP (visão geral com po
 | `sbsv/` | `docs/MOP/aerodromos/sbre-recife/twr/img/sbsv-*.svg` | OSM (`osm.json`) |
 | `sbvt/` | `docs/MOP/aerodromos/sbre-recife/twr/img/sbvt-*.svg` | OSM (`osm.json`) |
 | `sbeg/` | `docs/MOP/aerodromos/sbaz-amazonica/twr/img/sbeg-*.svg` | OSM (`osm.json`) |
+| `sbaf/` | `docs/MOP/aerodromos/sbcw-curitiba/afis/img/sbaf-*.svg` | OSM (`osm.json`, `osm_apron.json`, `osm_build.json` recortado em volta do aeródromo; não há GND_DRAW); TWY D fechada na ADC, desenhada riscada e fora das rotas; pontos de espera a 75 m do eixo |
 | `sbbe/` | `docs/MOP/aerodromos/sbaz-amazonica/twr/img/sbbe-*.svg` | OSM (`osm.json`; pátios em `osm_apron.json`) |
 | `sbbr/` | `docs/MOP/aerodromos/sbbs-brasilia/twr/img/sbbr-*.svg` | OSM (`osm.json`; pátios em `osm_apron.json`) |
 | `sbcf/` | `docs/MOP/aerodromos/sbbs-brasilia/twr/img/sbcf-*.svg` | OSM (`osm.json`; pátios em `osm_apron.json`) |
@@ -29,8 +30,10 @@ Scripts que geram os SVGs das páginas de aeródromo do MOP (visão geral com po
 | `sbfi/` | `docs/MOP/aerodromos/sbcw-curitiba/twr/img/sbfi-*.svg` | OSM (`osm.json`); pátios e prédios do GND_DRAW; pátio 3 desenhado a partir da PDC 2 |
 | `sbcy/` | `docs/MOP/aerodromos/sbaz-amazonica/twr/img/sbcy-*.svg` | GND_DRAW (com `ref`; `Charlie` vira C); pátios traçados das posições da PDC |
 | `sbjr/` | `docs/MOP/aerodromos/sbcw-curitiba/twr/img/sbjr-*.svg` | GND_DRAW (`ref` no campo `ref_2`; pistas do polígono `9.PISTA`); contorno do pátio desenhado à mão a partir da PDC |
+| `sbme/` | `docs/MOP/aerodromos/sbcw-curitiba/twr/img/sbme-*.svg` | OSM (`osm.json`, `osm_apron.json`, `osm_build.json`; não há GND_DRAW); trechos sem `ref` entre as pistas mapeados em `REF`; pátio norte completado à mão (posições 1 a 12) a partir da PDC 2 |
+| `sbcb/` | `docs/MOP/aerodromos/sbcw-curitiba/afis/img/sbcb-*.svg` | OSM (`osm.json`, `osm_build.json`); o OSM só tem pedaços do pátio 1, então o contorno (`APRON_XY`) foi traçado à mão a partir da ADC e da grama do GND_DRAW; posições de helicóptero do GND_DRAW (`6-HELIPAD`); a ligação entre as ways 9 e 3 é manual |
 | `point-merge/` | `docs/MOP/terminais/sbcw-curitiba/img/point-merge-*.svg` | Diagramas conceituais da TMA (sem geometria real) |
-| `tma-setores/` | `docs/MOP/terminais/<fir>/img/<tma>-setor-*.svg` (`--setor T1`) e `<tma>-comb-*.svg` (`--combinado SBXP_S_APP`), para SBXP, SBWJ e SBWH | Setores do APP lidos do mapa da própria página (arrays `setores` e `volumes`); ajustes por TMA em `TMAS` |
+| `tma-setores/` | `docs/MOP/terminais/<fir>/img/<tma>-setor-*.svg` (`--setor T1`) e `<tma>-comb-*.svg` (`--combinado SBXP_S_APP`), para SBXP, SBWJ, SBWE e SBWH | Setores do APP lidos do mapa da própria página (arrays `setores` e `volumes`); ajustes por TMA em `TMAS` (na SBWE, o contorno é a união dos setores) |
 | `tma-circulacao/` | `docs/MOP/terminais/<fir>/img/<tma>-circulacao-*.svg` (SBXP e SBWH; a TMA sai do nome da página) | SID e STAR do pacote (`.ese`/`.sct`, passados na linha de comando) e restrições das cartas em `restricoes.py`; configurações de pista em `TMAS` |
 | `tma-transferencias/` | `docs/MOP/terminais/<fir>/img/<tma>-transferencias.svg` e `<tma>-diretos-saidas.svg` (`--saidas`), para SBXP e SBWH | Tabela "Pontos e níveis de transferência" da página e coordenadas dos fixos no `.sct` do pacote |
 
