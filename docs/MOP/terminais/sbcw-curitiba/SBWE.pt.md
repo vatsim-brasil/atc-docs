@@ -223,7 +223,7 @@ A AIC N 30/26 trata a CTR Aldeia junto com a TMA Rio[^aic3026]. Na região dos L
 - **Helicópteros** pela REH LITORAL chamam o `SBES_APP` em **SECA** para entrar na CTR Aldeia. A REH ALDEIA (250 m de semilargura) passa por Araruama, Cabo Frio e Búzios até a foz do Rio São João: atenção aos militares de SBES e ao tráfego de SBCB.
 - Nas CTR Aldeia 1 e 2, o VFR **voa nas rotas publicadas**, com os rumos e as altitudes previstos, salvo instrução diferente do APP. Velocidade máxima de **200 kt** IAS.
 - **VFR especial** em SBES pode ser autorizado pelo `SBES_APP`, que fixa as condições.
-- Sob a CTR Aldeia 1, na classe G, o APP Aldeia presta **informação de voo e alerta** a quem pede (no mundo real, 119.450 ou 120.300).
+- Sob a CTR Aldeia 1, na classe G, o APP Aldeia presta **informação de voo e alerta** a quem pede.
 - **Transponder** ligado em toda a área, inclusive na classe G: avião usa **2000** e helicóptero **0100** entre localidades sem órgão ATS, salvo código do ATC. Na VATSIM, sem ATC on-line, a coordenação na FCA Leste vira **UNICOM 122.800**.
 - Não é aceito plano de voo por radiotelefonia.
 - SBME: altitude mínima do circuito de 600 FT para helicópteros e 1500 FT para aviões.

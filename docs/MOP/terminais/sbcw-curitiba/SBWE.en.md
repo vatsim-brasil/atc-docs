@@ -223,7 +223,7 @@ AIC N 30/26 covers the Aldeia CTR together with TMA Rio[^aic3026]. The lakes reg
 - **Helicopters** on REH LITORAL call `SBES_APP` at **SECA** to enter the Aldeia CTR. REH ALDEIA (250 m half-width) runs past Araruama, Cabo Frio and Búzios to the mouth of the Rio São João: watch for military traffic at SBES and SBCB traffic.
 - In the Aldeia 1 and 2 CTRs, VFR traffic **flies the published routes**, at the published tracks and altitudes, unless the APP instructs otherwise. Maximum speed **200 kt** IAS.
 - **Special VFR** at SBES may be cleared by `SBES_APP`, which sets the conditions.
-- Below Aldeia 1 CTR, in class G, Aldeia APP gives **flight information and alerting** on request (in the real world, 119.450 or 120.300).
+- Below Aldeia 1 CTR, in class G, Aldeia APP gives **flight information and alerting** on request.
 - **Transponder** on in the whole area, class G included: aeroplanes squawk **2000** and helicopters **0100** between places without an ATS unit, unless ATC assigns a code. On VATSIM, with no ATC online, FCA Leste coordination becomes **UNICOM 122.800**.
 - Flight plans filed by radiotelephony are not accepted.
 - SBME: minimum circuit altitude of 600 FT for helicopters and 1500 FT for aeroplanes.
