@@ -47,8 +47,8 @@
 ## :material-headset: Órgãos ATC
 | Código     | Abrev. | Indicativo de Chamada | Frequência | Observações |
 | ---------- | ------ | --------------------- | ---------- | ----------- |
-| **SBTE_ATIS** | `ATE` | ATIS | **118.800** |  |
-| **SBTE_TWR** | `TTE` | Torre Teresina | **127.800** |  |
+| **SBTE_ATIS** | `ATE` | ATIS | **127.800** |  |
+| **SBTE_TWR** | `TTE` | Torre Teresina | **118.800** |  |
 
 ## :material-airplane-takeoff: Operações
 

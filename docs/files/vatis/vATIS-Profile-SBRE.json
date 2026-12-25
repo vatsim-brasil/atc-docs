@@ -44,7 +44,7 @@
           },
           "variable": {
             "template": {
-              "text": "VRB/{wind_spd}KT",
+              "text": "WIND VRB/{wind_spd}KT",
               "voice": "WIND VARIABLE AT {wind_spd} {wind_unit}."
             }
           },
@@ -1973,7 +1973,7 @@
           ],
           "template": {
             "text": "TRL F0{trl}",
-            "voice": ". TRANSITION LEVEL {trl}."
+            "voice": ". TRANSITION LEVEL 0{trl}."
           }
         },
         "notams": {
@@ -2087,7 +2087,7 @@
           },
           "variable": {
             "template": {
-              "text": "VRB/{wind_spd}KT",
+              "text": "WIND VRB/{wind_spd}KT",
               "voice": "WIND VARIABLE AT {wind_spd} {wind_unit}."
             }
           },
@@ -4016,7 +4016,7 @@
           ],
           "template": {
             "text": "TRL F0{trl}",
-            "voice": ". TRANSITION LEVEL {trl}."
+            "voice": ". TRANSITION LEVEL 0{trl}."
           }
         },
         "notams": {
@@ -4130,7 +4130,7 @@
           },
           "variable": {
             "template": {
-              "text": "VRB/{wind_spd}KT",
+              "text": "WIND VRB/{wind_spd}KT",
               "voice": "WIND VARIABLE AT {wind_spd} {wind_unit}."
             }
           },
@@ -6059,7 +6059,7 @@
           ],
           "template": {
             "text": "TRL F0{trl}",
-            "voice": ". TRANSITION LEVEL {trl}."
+            "voice": ". TRANSITION LEVEL 0{trl}."
           }
         },
         "notams": {
@@ -6173,7 +6173,7 @@
           },
           "variable": {
             "template": {
-              "text": "VRB/{wind_spd}KT",
+              "text": "WIND VRB/{wind_spd}KT",
               "voice": "WIND VARIABLE AT {wind_spd} {wind_unit}."
             }
           },
@@ -8102,7 +8102,7 @@
           ],
           "template": {
             "text": "TRL F0{trl}",
-            "voice": ". TRANSITION LEVEL {trl}."
+            "voice": ". TRANSITION LEVEL 0{trl}."
           }
         },
         "notams": {
@@ -8216,7 +8216,7 @@
           },
           "variable": {
             "template": {
-              "text": "VRB/{wind_spd}KT",
+              "text": "WIND VRB/{wind_spd}KT",
               "voice": "WIND VARIABLE AT {wind_spd} {wind_unit}."
             }
           },
@@ -10145,7 +10145,7 @@
           ],
           "template": {
             "text": "TRL F0{trl}",
-            "voice": ". TRANSITION LEVEL {trl}."
+            "voice": ". TRANSITION LEVEL 0{trl}."
           }
         },
         "notams": {
@@ -10206,7 +10206,7 @@
         {
           "id": "b31234a5-5d60-411a-8d44-b8029b52d6f0",
           "name": "APENAS 34R",
-          "airportConditions": "EXPECT RNP RWY 34R\r\nLDG RWY 16L\r\nTKOF RWY 16L",
+          "airportConditions": "EXPECT RNP RWY 34R\r\nLDG RWY 34R\r\nTKOF RWY 34R",
           "template": "SBNT ATIS [ATIS_CODE] [TIME]\r\n[ARPT_COND]\r\n[TL]\r\n[WIND]\r\n[VIS]\r\n[RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[WS]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
@@ -10289,7 +10289,7 @@
           },
           "variable": {
             "template": {
-              "text": "VRB/{wind_spd}KT",
+              "text": "WIND VRB/{wind_spd}KT",
               "voice": "WIND VARIABLE AT {wind_spd} {wind_unit}."
             }
           },
@@ -12362,7 +12362,7 @@
           },
           "variable": {
             "template": {
-              "text": "VRB/{wind_spd}KT",
+              "text": "WIND VRB/{wind_spd}KT",
               "voice": "WIND VARIABLE AT {wind_spd} {wind_unit}."
             }
           },
@@ -14405,7 +14405,7 @@
           },
           "variable": {
             "template": {
-              "text": "VRB/{wind_spd}KT",
+              "text": "WIND VRB/{wind_spd}KT",
               "voice": "WIND VARIABLE AT {wind_spd} {wind_unit}."
             }
           },
@@ -16334,7 +16334,7 @@
           ],
           "template": {
             "text": "TRL F0{trl}",
-            "voice": ". TRANSITION LEVEL {trl}."
+            "voice": ". TRANSITION LEVEL 0{trl}."
           }
         },
         "notams": {
@@ -16380,7 +16380,7 @@
         {
           "id": "fbfcb76c-eb72-4325-940c-5077f06f0206",
           "name": "APENAS 20",
-          "airportConditions": "EXPECT RNP *D RWY 20\r\nLDG RWY 20\r\nTKOF RWY 20",
+          "airportConditions": "EXPECT RNP *A RWY 20\r\nLDG RWY 20\r\nTKOF RWY 20",
           "template": "SBVT ATIS [ATIS_CODE] [TIME]\r\n[ARPT_COND]\r\n[TL]\r\n[WIND]\r\n[VIS]\r\n[RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[WS]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,

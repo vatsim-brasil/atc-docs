@@ -14,7 +14,7 @@ tags:
 |------------------------------|-----------------------------------------------|
 | **Aerodrome name**           | Campo Grande - Ueze Elias Zahran              |
 | **Type of Operation**        | International, Public and Military            |
-| **Transition altitude**      | 5000 ft[^ad17]                                |
+| **Transition altitude**      | 10000 ft[^ad17]                               |
 | **Elevation**                | 1834 ft (559 m)                               |
 | **Largest aircraft**         | Code 4C (A320, B737)[^ad20-1]                 |
 | **Airspace**                 | Campo Grande CTR, class C, GND/4500 ft[^ad17] |

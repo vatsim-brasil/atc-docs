@@ -88,7 +88,7 @@ SBFI has **one runway**, 15/33 (2705 × 45 m, asphalt), with **no parallel taxiw
 
 | Code | Abbr. | Callsign | Frequency | Remarks |
 | :--- | :---: | :--- | :---: | :--- |
-| **SBFI_ATIS** | `AFI` | ATIS | **136.975** | |
+| **SBFI_ATIS** | `AFI` | ATIS | **136.950** | |
 | **SBFI_TWR** | `TFI` | Cataratas Tower | **118.800** | `DCL` (code `SBFI`) |
 
 - The VATSIM package only has **Tower**: there is no Ground or Clearance Delivery. The voice ATIS exists only on the network; in the real world it is **D-ATIS only**[^ad18].

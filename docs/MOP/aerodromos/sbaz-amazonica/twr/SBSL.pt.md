@@ -88,7 +88,7 @@ SBSL tem **uma pista em uso**, a **06/24** (2385 × 45 m, asfalto). A antiga **0
 
 | Código | Abrev. | Indicativo de Chamada | Frequência | Observações |
 | :--- | :---: | :--- | :---: | :--- |
-| **SBSL_ATIS** | `ASL` | Informações São Luís | **136.975** | |
+| **SBSL_ATIS** | `ASL` | Informações São Luís | **136.950** | |
 | **SBSL_TWR** | `TSL` | Torre São Luís | **118.900** | `DCL` (código `SBSL`) |
 
 - O pacote VATSIM só tem a **Torre** e o ATIS: não há Solo nem Tráfego. No mundo real, o ATIS de SBSL é só D-ATIS[^ad18].

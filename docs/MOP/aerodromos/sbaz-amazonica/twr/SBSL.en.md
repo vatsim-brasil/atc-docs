@@ -88,7 +88,7 @@ SBSL has **one runway in use**, **06/24** (2385 × 45 m, asphalt). The former **
 
 | Code | Abbr. | Callsign | Frequency | Remarks |
 | :--- | :---: | :--- | :---: | :--- |
-| **SBSL_ATIS** | `ASL` | São Luís Information | **136.975** | |
+| **SBSL_ATIS** | `ASL` | São Luís Information | **136.950** | |
 | **SBSL_TWR** | `TSL` | São Luís Tower | **118.900** | `DCL` (code `SBSL`) |
 
 - The VATSIM package only has **Tower** and the ATIS: there is no Ground or Clearance. In the real world, SBSL only has D-ATIS[^ad18].
