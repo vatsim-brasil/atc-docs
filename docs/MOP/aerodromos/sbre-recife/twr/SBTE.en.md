@@ -47,8 +47,8 @@
 ## :material-headset: ATC Units
 | Code     | Abbr. | Callsign | Frequency | Remarks |
 | ---------- | ------ | --------------------- | ---------- | ----------- |
-| **SBTE_ATIS** | `ATE` | ATIS | **118.800** |  |
-| **SBTE_TWR** | `TTE` | Teresina Tower | **127.800** |  |
+| **SBTE_ATIS** | `ATE` | ATIS | **127.800** |  |
+| **SBTE_TWR** | `TTE` | Teresina Tower | **118.800** |  |
 
 ## :material-airplane-takeoff: Operations
 

@@ -41,8 +41,8 @@ tags:
 ## :material-routes: Pistas
 | Pista | Preferencial  | ILS                                         | Circuito   |
 | :---: | :--- | :---: | :---: |
-| **06** | -             | :fontawesome-solid-circle-check:{.corok}    | Padrão     |
-| **24** | -             | :fontawesome-solid-circle-xmark:{ .cornot } | Padrão     |
+| **07** | -             | :fontawesome-solid-circle-check:{.corok}    | Padrão     |
+| **25** | -             | :fontawesome-solid-circle-xmark:{ .cornot } | Padrão     |
 
 ## :material-headset: Órgãos ATC
 | Código     | Abrev. | Indicativo de Chamada | Frequência | Observações |

@@ -14,7 +14,7 @@ tags:
 |------------------------------|-----------------------------------------------|
 | **Nome do aeródromo**        | Campo Grande - Ueze Elias Zahran              |
 | **Tipo de Operação**         | Internacional, Público e Militar              |
-| **Altitude de transição**    | 5000 pés[^ad17]                               |
+| **Altitude de transição**    | 10000 pés[^ad17]                              |
 | **Elevação**                 | 1834 pés (559 m)                              |
 | **Maior aeronave**           | Código 4C (A320, B737)[^ad20-1]               |
 | **Espaço aéreo**             | CTR Campo Grande, classe C, GND/4500 pés[^ad17] |

@@ -41,8 +41,8 @@ tags:
 ## :material-routes: Runways
 | Runway | Preferred     | ILS                                         | Pattern    |
 | :---: | :--- | :---: | :---: |
-| **06** | -             | :fontawesome-solid-circle-check:{.corok}    | Standard   |
-| **24** | -             | :fontawesome-solid-circle-xmark:{ .cornot } | Standard   |
+| **07** | -             | :fontawesome-solid-circle-check:{.corok}    | Standard   |
+| **25** | -             | :fontawesome-solid-circle-xmark:{ .cornot } | Standard   |
 
 ## :material-headset: ATC Units
 | Code       | Abbr.  | Callsign              | Frequency  | Remarks     |

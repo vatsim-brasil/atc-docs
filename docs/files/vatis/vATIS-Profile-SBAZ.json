@@ -44,7 +44,7 @@
           },
           "variable": {
             "template": {
-              "text": "VRB/{wind_spd}KT",
+              "text": "WIND VRB/{wind_spd}KT",
               "voice": "WIND VARIABLE AT {wind_spd} {wind_unit}."
             }
           },
@@ -2095,7 +2095,7 @@
           },
           "variable": {
             "template": {
-              "text": "VRB/{wind_spd}KT",
+              "text": "WIND VRB/{wind_spd}KT",
               "voice": "WIND VARIABLE AT {wind_spd} {wind_unit}."
             }
           },
@@ -4057,7 +4057,7 @@
           "name": "07",
           "airportConditions": "EXPECT ILS *W RWY 07\r\nLDG RWY 07\r\nTKOF RWY 07",
           "notams": "",
-          "template": "",
+          "template": "SBBE ATIS [ATIS_CODE] [TIME]\r\n[ARPT_COND]\r\n[TL]\r\n[WIND]\r\n[VIS]\r\n[RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[WS]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -4087,9 +4087,9 @@
         {
           "id": "62099eda-f294-49c8-86e9-1328c4242999",
           "name": "03",
-          "airportConditions": "EXPECT RNP *W RWY 03\r\nLDG RWY 03\r\nTKOF RWY 03",
+          "airportConditions": "EXPECT RNP RWY 03\r\nLDG RWY 03\r\nTKOF RWY 03",
           "notams": "",
-          "template": "",
+          "template": "SBBE ATIS [ATIS_CODE] [TIME]\r\n[ARPT_COND]\r\n[TL]\r\n[WIND]\r\n[VIS]\r\n[RVR]\r\n[PRESENT_WX]\r\n[CLOUDS]\r\n[TEMP] / [DEW]\r\n[PRESSURE]\r\n[TREND]\r\n[WS]\r\n[NOTAMS]\r\n[CLOSING]",
           "externalGenerator": {
             "enabled": false,
             "textUrl": "",
@@ -4172,7 +4172,7 @@
           },
           "variable": {
             "template": {
-              "text": "VRB/{wind_spd}KT",
+              "text": "WIND VRB/{wind_spd}KT",
               "voice": "WIND VARIABLE AT {wind_spd} {wind_unit}."
             }
           },
@@ -6244,7 +6244,7 @@
           },
           "variable": {
             "template": {
-              "text": "VRB/{wind_spd}KT",
+              "text": "WIND VRB/{wind_spd}KT",
               "voice": "WIND VARIABLE AT {wind_spd} {wind_unit}."
             }
           },
@@ -8246,18 +8246,7 @@
           "voice": "TAKEOFF"
         }
       ],
-      "airportConditionDefinitions": [
-        {
-          "text": "\r\nRWY 08\r\nBRAKING CONDITIONS NOT REPORTED\r\nTYPE OF DEPOSIT NOT REPORTED",
-          "ordinal": 1,
-          "enabled": true
-        },
-        {
-          "text": "\r\nRWY 26\r\nBRAKING CONDITIONS NOT REPORTED\r\nTYPE OF DEPOSIT NOT REPORTED",
-          "ordinal": 2,
-          "enabled": false
-        }
-      ],
+      "airportConditionDefinitions": [],
       "notamDefinitions": []
     },
     {
@@ -8284,7 +8273,7 @@
           "speakLeadingZero": true,
           "magneticVariation": {
             "enabled": true,
-            "magneticDegrees": 20
+            "magneticDegrees": 12
           },
           "standard": {
             "template": {
@@ -8300,7 +8289,7 @@
           },
           "variable": {
             "template": {
-              "text": "VRB/{wind_spd}KT",
+              "text": "WIND VRB/{wind_spd}KT",
               "voice": "WIND VARIABLE AT {wind_spd} {wind_unit}."
             }
           },
@@ -10302,18 +10291,7 @@
           "voice": "TAKEOFF"
         }
       ],
-      "airportConditionDefinitions": [
-        {
-          "text": "\r\nRWY 07\r\nBRAKING CONDITIONS NOT REPORTED\r\nTYPE OF DEPOSIT NOT REPORTED",
-          "ordinal": 1,
-          "enabled": false
-        },
-        {
-          "text": "\r\nRWY 25\r\nBRAKING CONDITIONS NOT REPORTED\r\nTYPE OF DEPOSIT NOT REPORTED",
-          "ordinal": 2,
-          "enabled": false
-        }
-      ],
+      "airportConditionDefinitions": [],
       "notamDefinitions": []
     },
     {
@@ -10356,7 +10334,7 @@
           },
           "variable": {
             "template": {
-              "text": "VRB/{wind_spd}KT",
+              "text": "WIND VRB/{wind_spd}KT",
               "voice": "WIND VARIABLE AT {wind_spd} {wind_unit}."
             }
           },
@@ -12285,7 +12263,7 @@
           ],
           "template": {
             "text": "TRL F{trl}",
-            "voice": "TRANSITION LEVEL 0{trl}."
+            "voice": "TRANSITION LEVEL {trl}."
           }
         },
         "notams": {
@@ -12358,13 +12336,7 @@
           "voice": "TAKEOFF"
         }
       ],
-      "airportConditionDefinitions": [
-        {
-          "text": "\r\nBRAKING CONDITIONS NOT REPORTED\r\nTYPE OF DEPOSIT NOT REPORTED",
-          "ordinal": 1,
-          "enabled": true
-        }
-      ],
+      "airportConditionDefinitions": [],
       "notamDefinitions": []
     },
     {
@@ -12407,7 +12379,7 @@
           },
           "variable": {
             "template": {
-              "text": "VRB/{wind_spd}KT",
+              "text": "WIND VRB/{wind_spd}KT",
               "voice": "WIND VARIABLE AT {wind_spd} {wind_unit}."
             }
           },
@@ -14336,7 +14308,7 @@
           ],
           "template": {
             "text": "TRL F{trl}",
-            "voice": "TRANSITION LEVEL 0{trl}."
+            "voice": "TRANSITION LEVEL {trl}."
           }
         },
         "notams": {
@@ -14423,11 +14395,6 @@
         {
           "text": "EXPECT VOR *W RWY 24.",
           "ordinal": 3,
-          "enabled": false
-        },
-        {
-          "text": "\r\nBRAKING CONDITIONS NOT REPORTED\r\nTYPE OF DEPOSIT NOT REPORTED",
-          "ordinal": 4,
           "enabled": false
         }
       ],

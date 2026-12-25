@@ -88,7 +88,7 @@ SBFI tem **uma pista**, a 15/33 (2705 × 45 m, asfalto), **sem pista de táxi pa
 
 | Código | Abrev. | Indicativo de Chamada | Frequência | Observações |
 | :--- | :---: | :--- | :---: | :--- |
-| **SBFI_ATIS** | `AFI` | ATIS | **136.975** | |
+| **SBFI_ATIS** | `AFI` | ATIS | **136.950** | |
 | **SBFI_TWR** | `TFI` | Torre Cataratas | **118.800** | `DCL` (código `SBFI`) |
 
 - O pacote VATSIM só tem a **Torre**: não há Solo nem Tráfego. O ATIS de voz existe só na rede; no mundo real é **somente D-ATIS**[^ad18].

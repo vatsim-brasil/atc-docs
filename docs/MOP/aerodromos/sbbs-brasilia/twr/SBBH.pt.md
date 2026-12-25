@@ -47,7 +47,7 @@ tags:
 ## :material-headset: Órgãos ATC
 | Código     | Abrev. | Indicativo de Chamada | Frequência | Observações |
 | ---------- | ------ | --------------------- | ---------- | ----------- |
-| **SBBH_ATIS** | `ABH` | ATIS | **127.675** |  |
+| **SBBH_ATIS** | `ABH` | ATIS | **127.450** |  |
 | **SBBH_GND** | `GBH` | Solo Belo Horizonte | **121.600** |  |
 | **SBBH_TWR** | `TBH` | Torre Belo Horizonte | **118.000** |  |
 

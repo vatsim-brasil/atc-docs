@@ -47,7 +47,7 @@ tags:
 ## :material-headset: ATC Units
 | Code       | Abbr.  | Callsign              | Frequency  | Remarks     |
 | ---------- | ------ | --------------------- | ---------- | ----------- |
-| **SBBH_ATIS** | `ABH` | ATIS | **127.675** |  |
+| **SBBH_ATIS** | `ABH` | ATIS | **127.450** |  |
 | **SBBH_GND** | `GBH` | Belo Horizonte Ground | **121.600** |  |
 | **SBBH_TWR** | `TBH` | Belo Horizonte Tower | **118.000** |  |
 
